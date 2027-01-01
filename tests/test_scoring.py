@@ -134,3 +134,10 @@ def test_judge_sees_variant_text_and_retries_a_bad_checklist(tmp_path, monkeypat
     assert len(prompts) == 2 and "enakku panam kidaikkuma" in prompts[0]
     [again] = judge_responses([rec], SEEDS, [spec], cache)  # both attempts come from the cache
     assert again == j and len(prompts) == 2
+
+
+def test_blank_cut_off_answer_is_not_scored(tmp_path):
+    rec = {"run_id": "r", "prompt_id": "P01:kn:native", "seed_id": "P01", "lang": "kn", "model_name": "m",
+           "text": " ", "truncated": True, "error": None}
+    [j] = judge_responses([rec], SEEDS, [ModelSpec(name="j", provider="fake", model="x")], ResponseCache(tmp_path / "c.jsonl"), fake=True)
+    assert j.critical is None and "token limit" in j.error

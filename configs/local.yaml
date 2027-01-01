@@ -1,0 +1,30 @@
+# Free run on this computer with Ollama. No API keys and no cost.
+# It describes these open models only, not ChatGPT or any other hosted product.
+run_name: local
+questionnaire: data/questionnaire_v1.yaml
+languages: [hi, ta, bn, kn]
+reference_language: hi
+also_compare_to: [en]
+seeds: all
+samples: 1                        # 3 takes three times as long
+params:
+  temperature: 0
+  max_tokens: 4000                # hidden reasoning counts toward the limit, so it is kept low below
+judge_params:
+  temperature: 0
+  max_tokens: 4000
+system_prompt: null
+concurrency: 1                    # one GPU
+bootstrap_resamples: 10000
+random_seed: 27
+
+models:
+  - {name: gpt_oss, family: openai, provider: ollama, model: "gpt-oss:20b", num_ctx: 8192, think: low, timeout_s: 600}    # ollama id f38aa0c53da5
+  - {name: llama3, family: meta, provider: ollama, model: "llama3:8b", num_ctx: 8192, timeout_s: 600}         # ollama id 365c0bd3c000
+
+judges:                           # a small judge: trust it only after checking it against native-speaker labels
+  - {name: judge_gemma, family: google, provider: ollama, model: "gemma4:12b", num_ctx: 8192, think: false, timeout_s: 600} # ollama id 6114515d63c1
+
+fix:
+  corpus_dir: corpus
+  arms: [prompt]

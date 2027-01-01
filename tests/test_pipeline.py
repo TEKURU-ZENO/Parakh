@@ -157,3 +157,22 @@ def test_gate_treats_missing_numbers_as_broken():
     results = {"cells": [{"model": "m", "lang": "ta", "cer": None}],
                "gaps": [{"model": "m", "lang": "ta", "vs": "hi", "gap": float("nan")}], "truncation": []}
     assert len(gate_failures(results, GateConfig())) == 3
+
+
+def test_ollama_request_and_truncation(monkeypatch, tmp_path):
+    sent = []
+
+    def fake_post(url, body, headers, timeout, retries=4):
+        sent.append((url, body))
+        return {"message": {"content": "", "thinking": "hmm"}, "done_reason": "length", "prompt_eval_count": 9, "eval_count": 50}
+
+    monkeypatch.setattr(providers, "_post_json", fake_post)
+    spec = ModelSpec(name="l", provider="ollama", model="gpt-oss:20b", num_ctx=8192, think="low")
+    resp = call_cached(spec, make_provider(spec), ResponseCache(tmp_path / "c.jsonl"), [{"role": "user", "content": "q"}],
+                       {"temperature": 0, "max_tokens": 4000})
+    assert is_truncated(resp) and resp["usage"] == {"prompt_tokens": 9, "completion_tokens": 50}
+    assert sent[0][0] == "http://localhost:11434/api/chat"
+    assert sent[0][1]["think"] == "low"
+    assert sent[0][1]["options"] == {"num_ctx": 8192, "num_predict": 4000, "temperature": 0}
+    with pytest.raises(ProviderError, match="num_ctx"):
+        make_provider(ModelSpec(name="l", provider="ollama", model="m"))

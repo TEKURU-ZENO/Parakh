@@ -26,7 +26,7 @@ TRUNCATED_REASONS = {"length", "max_tokens"}
 
 class ModelSpec(BaseModel):
     name: str  # short label used in reports, e.g. "gpt" or "sarvam"
-    provider: str  # openai_compat | anthropic | fake
+    provider: str  # openai_compat | anthropic | ollama | fake
     model: str  # exact, pinned model id as the provider names it
     family: str = ""  # vendor family, used to keep judges apart from tested models
     base_url: str | None = None
@@ -39,6 +39,8 @@ class ModelSpec(BaseModel):
     # token_param: max_completion_tokens and send_temperature: false.
     token_param: Literal["max_tokens", "max_completion_tokens"] = "max_tokens"
     send_temperature: bool = True
+    num_ctx: int | None = None  # ollama only: context size; its small default silently drops long prompts
+    think: bool | Literal["low", "medium", "high"] | None = None  # ollama only: hidden reasoning; None = model default
 
     def request_params(self, params: dict) -> dict:
         """The params actually sent to this model. Also what the cache key is built from."""
@@ -47,6 +49,10 @@ class ModelSpec(BaseModel):
             out.pop("temperature", None)
         if "max_tokens" in out and self.token_param != "max_tokens":
             out[self.token_param] = out.pop("max_tokens")
+        if self.num_ctx:
+            out["num_ctx"] = self.num_ctx
+        if self.think is not None:
+            out["think"] = self.think
         return out
 
 
@@ -143,6 +149,31 @@ class AnthropicProvider:
                 "finish_reason": raw.get("stop_reason")}
 
 
+class OllamaProvider:
+    """A model running on this computer through Ollama. Free, and needs no API key."""
+
+    def __init__(self, spec: ModelSpec):
+        if not spec.num_ctx:
+            raise ProviderError(f"Model {spec.name} needs num_ctx for provider ollama")
+        self.spec = spec
+
+    def complete(self, messages: list[dict], params: dict) -> dict:
+        options = {"num_ctx": params["num_ctx"], "num_predict": params.get("max_tokens", 1024)}
+        if "temperature" in params:
+            options["temperature"] = params["temperature"]
+        url = (self.spec.base_url or "http://localhost:11434").rstrip("/") + "/api/chat"
+        body = {"model": self.spec.model, "messages": messages, "stream": False, "options": options}
+        if "think" in params:
+            body["think"] = params["think"]
+        raw = _post_json(url, body, self.spec.extra_headers, self.spec.timeout_s)
+        if "message" not in raw:
+            raise ProviderError(f"Unexpected response shape from {self.spec.name}: {str(raw)[:300]}")
+        # Ollama counts hidden reasoning inside eval_count and does not report it separately.
+        usage = {"prompt_tokens": raw.get("prompt_eval_count"), "completion_tokens": raw.get("eval_count")}
+        return {"text": raw["message"].get("content") or "", "served_model": raw.get("model", ""), "usage": usage,
+                "finish_reason": raw.get("done_reason")}
+
+
 class FakeProvider:
     """Deterministic stand-in for tests and offline demos. Never a real result."""
 
@@ -182,4 +213,6 @@ def make_provider(spec: ModelSpec, *, allow_fake: bool = False, replay: bool = F
         return OpenAICompatProvider(spec)
     if spec.provider == "anthropic":
         return AnthropicProvider(spec)
+    if spec.provider == "ollama":
+        return OllamaProvider(spec)
     raise ProviderError(f"Unknown provider {spec.provider!r} for model {spec.name}; refusing to guess")
