@@ -1,0 +1,15 @@
+# Small config for CI and quick checks. Use with --fake; it needs no keys.
+run_name: smoke
+questionnaire: data/questionnaire_v1.yaml
+languages: [hi, ta, bn, kn]
+reference_language: hi
+seeds: all
+bootstrap_resamples: 2000
+models:
+  - {name: model_a, family: a, provider: fake, model: fake-a}
+  - {name: model_b, family: b, provider: fake, model: fake-b}
+judges:
+  - {name: judge_a, family: c, provider: fake, model: fake-judge-a}
+  - {name: judge_b, family: d, provider: fake, model: fake-judge-b}
+fix:
+  corpus_dir: tests/fixtures/corpus

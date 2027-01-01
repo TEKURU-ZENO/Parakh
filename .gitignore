@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+# fake runs and fake cache are local only
+cache/fake_responses.jsonl
+runs/FAKE-*/
+runs/smoke-*/

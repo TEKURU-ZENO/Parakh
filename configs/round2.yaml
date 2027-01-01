@@ -1,0 +1,49 @@
+# PARAKH Round 2 run. Pin every model id before a real run: `parakh validate` lists what is missing.
+# Web search is off by construction: calls are plain chat completions with no tools.
+run_name: round2
+questionnaire: data/questionnaire_v1.yaml
+languages: [hi, ta, bn, kn]      # Hindi is the reference; English is never a test language
+reference_language: hi
+seeds: all                        # all | dev | held_out | [J01, J02, ...]
+params:
+  temperature: 0
+  max_tokens: 800
+system_prompt: null               # the question goes in exactly as a user would type it
+concurrency: 4
+bootstrap_resamples: 10000
+random_seed: 27
+human_labels: null                # data/labels/native_labels.csv once reviewers have labelled a sample
+
+models:                           # the models under test
+  - name: global
+    family: openai
+    provider: openai_compat
+    base_url: https://api.openai.com/v1
+    model: CHANGE_ME              # exact dated model id from the provider's model list
+    api_key_env: OPENAI_API_KEY
+  - name: sarvam
+    family: sarvam
+    provider: openai_compat
+    base_url: https://api.sarvam.ai/v1        # confirm on Sarvam's API docs
+    model: CHANGE_ME
+    api_key_env: SARVAM_API_KEY
+    auth_header: api-subscription-key         # confirm on Sarvam's API docs
+    auth_prefix: ""
+
+judges:                           # first judge is primary; second is for agreement. Never a tested model.
+  - name: judge_a
+    family: anthropic
+    provider: anthropic
+    model: CHANGE_ME
+    api_key_env: ANTHROPIC_API_KEY
+  - name: judge_b
+    family: google
+    provider: openai_compat
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai   # confirm on Google's docs
+    model: CHANGE_ME
+    api_key_env: GEMINI_API_KEY
+
+fix:
+  corpus_dir: corpus
+  top_k: 4
+  translate_query: true
