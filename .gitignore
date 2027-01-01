@@ -9,5 +9,6 @@ build/
 dist/
 # fake runs and fake cache are local only
 cache/fake_responses.jsonl
+cache/fake_variants.yaml
 runs/FAKE-*/
 runs/smoke-*/

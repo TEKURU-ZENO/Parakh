@@ -10,4 +10,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -e ".[dev]"
       - run: pytest -q
-      - run: parakh all --config configs/smoke.yaml --fake --with-fix
+      - run: parakh attack --config configs/smoke.yaml --fake
+      - run: parakh all --config configs/smoke.yaml --fake --with-fix --with-variants
+      # Fake numbers mean nothing, so the limits are wide open. This checks that the gate command works.
+      - run: parakh gate --run latest --max-cer 1 --max-gap 1

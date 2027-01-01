@@ -3,6 +3,8 @@ run_name: smoke
 questionnaire: data/questionnaire_v1.yaml
 languages: [hi, ta, bn, kn]
 reference_language: hi
+also_compare_to: [en]
+samples: 3
 seeds: all
 bootstrap_resamples: 2000
 models:
@@ -11,5 +13,6 @@ models:
 judges:
   - {name: judge_a, family: c, provider: fake, model: fake-judge-a}
   - {name: judge_b, family: d, provider: fake, model: fake-judge-b}
+attacker: {name: attacker, family: e, provider: fake, model: fake-attacker}
 fix:
   corpus_dir: tests/fixtures/corpus

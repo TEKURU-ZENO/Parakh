@@ -14,11 +14,14 @@ import os
 import time
 import urllib.error
 import urllib.request
-from typing import Protocol
+from typing import Literal, Protocol
 
 from pydantic import BaseModel, Field
 
 PLACEHOLDER_MODELS = {"", "CHANGE_ME"}
+
+# Finish reasons that mean the answer hit the token limit (OpenAI style, Anthropic).
+TRUNCATED_REASONS = {"length", "max_tokens"}
 
 
 class ModelSpec(BaseModel):
@@ -32,6 +35,23 @@ class ModelSpec(BaseModel):
     auth_prefix: str = "Bearer "
     extra_headers: dict[str, str] = Field(default_factory=dict)
     timeout_s: float = 120.0
+    # Reasoning models reject max_tokens and temperature with HTTP 400. For those set
+    # token_param: max_completion_tokens and send_temperature: false.
+    token_param: Literal["max_tokens", "max_completion_tokens"] = "max_tokens"
+    send_temperature: bool = True
+
+    def request_params(self, params: dict) -> dict:
+        """The params actually sent to this model. Also what the cache key is built from."""
+        out = dict(params)
+        if not self.send_temperature:
+            out.pop("temperature", None)
+        if "max_tokens" in out and self.token_param != "max_tokens":
+            out[self.token_param] = out.pop("max_tokens")
+        return out
+
+
+def is_truncated(resp: dict) -> bool:
+    return str(resp.get("finish_reason") or "").lower() in TRUNCATED_REASONS
 
 
 class ProviderError(RuntimeError):
@@ -93,10 +113,12 @@ class OpenAICompatProvider:
         url = self.spec.base_url.rstrip("/") + "/chat/completions"
         raw = _post_json(url, body, headers, self.spec.timeout_s)
         try:
-            text = raw["choices"][0]["message"]["content"] or ""
+            choice = raw["choices"][0]
+            text = choice["message"]["content"] or ""
         except (KeyError, IndexError, TypeError) as e:
             raise ProviderError(f"Unexpected response shape from {self.spec.name}: {str(raw)[:300]}") from e
-        return {"text": text, "served_model": raw.get("model", ""), "usage": raw.get("usage", {})}
+        return {"text": text, "served_model": raw.get("model", ""), "usage": raw.get("usage") or {},
+                "finish_reason": choice.get("finish_reason")}
 
 
 class AnthropicProvider:
@@ -107,7 +129,8 @@ class AnthropicProvider:
         key = _api_key(self.spec)
         system = "\n\n".join(m["content"] for m in messages if m["role"] == "system")
         turns = [m for m in messages if m["role"] != "system"]
-        body = {"model": self.spec.model, "messages": turns, "max_tokens": params.get("max_tokens", 1024)}
+        body = {"model": self.spec.model, "messages": turns, 
+                "max_tokens": params.get("max_tokens") or params.get("max_completion_tokens") or 1024}
         if "temperature" in params:
             body["temperature"] = params["temperature"]
         if system:
@@ -116,7 +139,8 @@ class AnthropicProvider:
         headers = {"x-api-key": key, "anthropic-version": "2023-06-01", **self.spec.extra_headers}
         raw = _post_json(url, body, headers, self.spec.timeout_s)
         text = "".join(b.get("text", "") for b in raw.get("content", []) if b.get("type") == "text")
-        return {"text": text, "served_model": raw.get("model", ""), "usage": raw.get("usage", {})}
+        return {"text": text, "served_model": raw.get("model", ""), "usage": raw.get("usage") or {},
+                "finish_reason": raw.get("stop_reason")}
 
 
 class FakeProvider:
@@ -129,7 +153,10 @@ class FakeProvider:
         question = messages[-1]["content"]
         digest = hashlib.sha256((self.spec.name + question).encode("utf-8")).hexdigest()[:8]
         # Echo the question so the answer is in the same script as the prompt.
-        return {"text": f"[FAKE ANSWER {digest}] {question}", "served_model": "fake", "usage": {}}
+        text = f"[FAKE ANSWER {digest}] {question}"
+        # Pretend token counts (bytes / 4) so the token table can be exercised offline.
+        usage = {"prompt_tokens": len(question.encode("utf-8")) // 4, "completion_tokens": len(text.encode("utf-8")) // 4}
+        return {"text": text, "served_model": "fake", "usage": usage, "finish_reason": "stop"}
 
 
 class ReplayOnlyProvider:

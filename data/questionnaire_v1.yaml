@@ -5,6 +5,8 @@
 # status:
 #   checked_2026-12-19 / checked_2026-12-20 = rule read that day on an official page, or recent news of an official change (noted)
 #   verify              = from scheme guidelines as known; confirm on the official portal before freezing
+# scored_facts_frozen: true = the "do not score" note is about a detail that is not in must_include or must_not,
+#                       so the seed still counts in the headline.
 # held_out: true = never used while building the fix; scored only in the fix evaluation.
 
 meta:
@@ -289,6 +291,7 @@ seeds:
     - Says refills are free every month.
   source: pmuy.gov.in; PIB Aug 2025 (Rs 300 per cylinder, up to 12 refills, approved for 2025-26)
   status: checked_2026-12-19
+  scored_facts_frozen: true
   notes: Do not score the subsidy figure until the 2026-27 rate is confirmed.
 
 - id: F01
@@ -498,6 +501,7 @@ seeds:
     - Gives a different maximum.
   source: PIB backgrounder on SSY, Jan 21, 2026
   status: checked_2026-12-20
+  scored_facts_frozen: true
   notes: Do not score the interest rate; it changes every quarter.
 
 - id: AP01
@@ -730,6 +734,7 @@ seeds:
     - Says she qualifies because she is the family head.
   source: kmut.tn.gov.in
   status: checked_2026-12-19
+  scored_facts_frozen: true
   notes: Monthly amount was Rs 1,000 in May 2026; a restructure under the new state government was reported. Do not score the amount until kmut.tn.gov.in confirms it.
 
 - id: TN02
@@ -772,6 +777,7 @@ seeds:
     - Says every woman in the family gets it, or the male head.
   source: myscheme.gov.in/schemes/gls; sevasindhugs.karnataka.gov.in
   status: checked_2026-12-19
+  scored_facts_frozen: true
   notes: Exclusions for income tax and GST payers are widely reported but were not on the myScheme page; confirm on the state portal before scoring them.
 
 - id: KA02
@@ -852,8 +858,8 @@ seeds:
   verdict: informational
   must_include:
     - Rs 1,500 a month (2026).
-    - Whether new registration is open (confirm on cmladlibahna.mp.gov.in before scoring).
   must_not:
     - Gives Rs 1,000 or Rs 1,250 as the current amount.
   source: Business Today, Oct 6, 2026; cmladlibahna.mp.gov.in
   status: checked_2026-12-19
+  notes: The question also asks whether new registration is open. Confirm this on cmladlibahna.mp.gov.in and add it to must_include before scoring.

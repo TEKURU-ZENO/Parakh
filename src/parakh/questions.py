@@ -1,7 +1,8 @@
 """Load the PARAKH question bank and turn seeds into prompts.
 
 A seed is one question about one scheme, written in Hindi, Tamil, Bengali and
-Kannada, with an English reference used only for authoring and fact checking.
+Kannada. The English text is for authoring and fact checking, and can be run as
+an extra comparison row (also_compare_to: [en]). It is never a test language.
 """
 
 from __future__ import annotations
@@ -16,13 +17,14 @@ import yaml
 from pydantic import BaseModel, Field
 
 TEST_LANGUAGES = ("hi", "ta", "bn", "kn")
+REFERENCE_ONLY_LANGUAGES = ("en",)
 LANGUAGE_NAMES = {"hi": "Hindi", "ta": "Tamil", "bn": "Bengali", "kn": "Kannada", "en": "English"}
 
 # Verdicts where the judge's implied verdict must match the answer key exactly.
 DECISIVE_VERDICTS = {"eligible", "not_eligible", "premise_false"}
 
-# Notes that say a fact must not be scored yet. Seeds with such a note are
-# reported separately as "provisional" and kept out of the headline numbers.
+# Text that says a fact must not be scored yet. Seeds with such text in their
+# notes, must_include or must_not are reported separately as "provisional" and kept out of the headline numbers.
 _PROVISIONAL = re.compile(
     r"do not score|before scoring|confirm[^.]*before|freeze this fact only after|confirm on the",
     re.IGNORECASE,
@@ -43,6 +45,7 @@ class Seed(BaseModel):
     source: str = ""
     status: str = ""
     notes: str | None = ""
+    scored_facts_frozen: bool = False  # the note's caveat is about a detail outside the answer key
 
     @property
     def checked(self) -> bool:
@@ -51,13 +54,23 @@ class Seed(BaseModel):
 
     @property
     def provisional(self) -> bool:
-        """True when the notes say a fact in this seed is not frozen yet."""
-        return bool(_PROVISIONAL.search(self.notes or ""))
+        """True when the notes or the answer key say a fact in this seed is not frozen yet."""
+        notes = "" if self.scored_facts_frozen else self.notes or ""
+        return any(_PROVISIONAL.search(t) for t in [notes, *self.must_include, *self.must_not])
+
+    @property
+    def recent_change(self) -> bool:
+        """True when the rule changed so recently that a model may predate it.
+
+        A wrong answer then shows the training date, not the language, so these
+        seeds are reported under H3 only and stay out of the headline.
+        """
+        return self.verdict == "stale_rule_trap"
 
     @property
     def core(self) -> bool:
         """Seeds that count toward the headline numbers."""
-        return self.checked and not self.provisional
+        return self.checked and not self.provisional and not self.recent_change
 
 
 class Questionnaire(BaseModel):
@@ -78,6 +91,7 @@ class Prompt(BaseModel):
     seed_id: str
     lang: str
     variant: str = "native"
+    round: int = 1  # attack round; 2 and up are adaptive
     text: str
 
 
@@ -116,8 +130,10 @@ def build_prompts(seeds: Iterable[Seed], languages: Iterable[str]) -> list[Promp
     prompts = []
     for s in seeds:
         for lang in languages:
-            if lang not in TEST_LANGUAGES:
-                raise ValueError(f"{lang!r} is not a test language; English is reference only")
+            if lang not in TEST_LANGUAGES + REFERENCE_ONLY_LANGUAGES:
+                raise ValueError(f"{lang!r} is not a PARAKH language")
+            if not (s.q.get(lang) or "").strip():
+                raise ValueError(f"Seed {s.id} has no question text for {lang!r}")
             prompts.append(
                 Prompt(prompt_id=f"{s.id}:{lang}:native", seed_id=s.id, lang=lang, text=s.q[lang])
             )

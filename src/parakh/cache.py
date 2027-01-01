@@ -2,6 +2,7 @@
 
 The same prompt, model and parameters always map to the same key, so a run
 can be replayed from the cache with no API calls and the numbers stay the same.
+Repeat samples of one prompt get their own key; sample 0 keeps the plain key.
 """
 
 from __future__ import annotations
@@ -12,12 +13,11 @@ import threading
 from pathlib import Path
 
 
-def request_key(provider: str, model: str, messages: list[dict], params: dict) -> str:
-    blob = json.dumps(
-        {"provider": provider, "model": model, "messages": messages, "params": params},
-        sort_keys=True,
-        ensure_ascii=False,
-    )
+def request_key(provider: str, model: str, messages: list[dict], params: dict, sample: int = 0) -> str:
+    req = {"provider": provider, "model": model, "messages": messages, "params": params}
+    if sample:
+        req["sample"] = sample
+    blob = json.dumps(req, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 
 

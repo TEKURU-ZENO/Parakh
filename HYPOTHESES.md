@@ -11,3 +11,16 @@ Written down before the Round 2 run, so the results can be checked against them.
 **H4.** Retrieval from dated official text plus a condition check lowers the critical error rate and the language gap on the 13 held-out seeds.
 
 A result that goes against a hypothesis is reported the same way as one that supports it.
+
+## Amendment, 2027-01-01
+
+Made before the Round 2 run. The text above is left as it was written.
+
+- **H1** is unchanged. Hindi stays the pre-registered reference. The gap against English is added as a secondary table with its own Holm adjustment.
+- **H2** is now tested, as exploratory. Model-written romanised and colloquial variants are compared with the native-script question on the same core seeds, with exact McNemar tests, Holm-adjusted within each model. Adaptive rounds are described but not tested, because their seeds were chosen for having failed.
+- **H3** seeds on rules that changed in mid-2026 (N01, WB01) no longer count toward the critical error rate. They are reported only under the stale-rule rate, which counts answers that give the old rule. WB01 stays out of that too until an official page confirms it, so H3 rests on N01 and P05 for now.
+- **H4** gains a prompt-only arm, with the same instructions and self-check but no passages. It is scored on the held-out seeds that are core, 11 of the 13 today.
+- **Sampling.** Each prompt is asked three times. A seed is critical if most of its judged answers are.
+- **Critical rule.** The judge no longer sees the expected verdict. So that labels with the same meaning are not counted as errors, "not eligible" and "premise false" now match each other, and an amount question whose key is "eligible" is a wrong verdict only if the answer says no. An incomplete judge checklist is a judge error and not a critical answer.
+- **TN01, KA01, U02 and S02** now count in the headline. Their notes hold back a detail, such as an amount or an interest rate, that is not in their answer keys. The facts they are scored on were already checked.
+- **MP01** is provisional until it is confirmed whether registration is open.
