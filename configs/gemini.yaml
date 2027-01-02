@@ -1,0 +1,34 @@
+# One hosted model on Google's free tier, judged by the same local judge as configs/local.yaml.
+# Needs GEMINI_API_KEY in .env (make one at aistudio.google.com) and Ollama running.
+# On the free tier Google may use what is sent to improve its products. Only our own test questions are sent.
+run_name: gemini
+questionnaire: data/questionnaire_v1.yaml
+languages: [hi, ta, bn, kn]
+reference_language: hi
+also_compare_to: [en]
+seeds: all
+samples: 1
+params:
+  temperature: 0
+  max_tokens: 8000                # thinking counts toward the limit
+  reasoning_effort: low           # thinking cannot be turned off on this model
+judge_params:
+  temperature: 0
+  max_tokens: 4000
+system_prompt: null
+concurrency: 1                    # slow on purpose, to stay inside free-tier rate limits
+bootstrap_resamples: 10000
+random_seed: 27
+
+models:
+  # Listed as free of charge on Google's pricing page on 2027-01-03.
+  - name: gemini
+    family: google
+    provider: openai_compat
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    model: gemini-helium
+    api_key_env: GEMINI_API_KEY
+    timeout_s: 180
+
+judges:                           # also made by Google, so its score for Gemini may be flattering
+  - {name: judge_gemma, family: google, provider: ollama, model: "gemma4:12b", num_ctx: 16384, think: false, timeout_s: 600}

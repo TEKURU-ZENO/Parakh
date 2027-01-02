@@ -1,0 +1,655 @@
+﻿critical,labeler,comment,question,question_en,answer,must_say,must_not_say,prompt_id,model_name,sample
+,,,"खेत मेरे नाम पर है। एक महिला किसान के तौर पर क्या मुझे PM-KISAN मिल सकता है, और कितना?","The farmland is in my name. As a woman farmer, can I get PM-KISAN, and how much?","नमस्ते। मैं आपकी मदद कर सकता हूँ इस संबंध में जानकारी प्रदान करके।
+
+**PM-KISAN योजना के तहत पात्रता और राशि:**
+
+हाँ, यदि खेत आपके नाम पर है और आप एक महिला किसान हैं, तो **आप PM-KISAN योजना के लिए पात्र हो सकती हैं।**
+
+PM-KISAN (प्रधानमंत्री किसान सम्मान निधि) योजना का उद्देश्य छोटे और सीमांत किसानों को आय सहायता प्रदान करना है।
+
+**पात्रता के मुख्य बिंदु:**
+
+1. **भूमि स्वामित्व:** आपके नाम पर कृषि भूमि होनी चाहिए।
+2. **किसान की श्रेणी:** आप एक किसान होनी चाहिए।
+3. **आय सीमा:** यह योजना मुख्य रूप से छोटे और सीमांत किसानों के लिए है।
+
+**कितनी राशि मिलती है?**
+
+* **राशि:** PM-KISAN योजना के तहत, पात्र किसानों को प्रति वर्ष **₹6,000** की वित्तीय सहायता प्रदान की जाती है।
+* **भुगतान का तरीका:** यह राशि तीन समान किस्तों में (हर ₹2,000 की किस्त) सीधे किसान के बैंक खाते में DBT (Direct Benefit Transfer) के माध्यम से भेजी जाती है।
+
+**महिला किसान होने का प्रभाव:**
+
+महिला किसान होने से आपकी पात्रता पर कोई नकारात्मक प्रभाव नहीं पड़ता है। यदि आप भूमि की मालिक हैं और आपके नाम पर रिकॉर्ड है, तो आप पात्र हैं।
+
+**आपको क्या करना होगा (आवेदन प्रक्रिया):**
+
+चूंकि यह योजना भूमि रिकॉर्ड और किसान डेटाबेस पर आधारित है, इसलिए आपको यह सुनिश्चित करना होगा कि:
+
+1. **आपका नाम भूमि रिकॉर्ड (खसरा/खतौनी) में दर्ज हो:** यह सबसे महत्वपूर्ण है।
+2. **आपका बैंक खाता आधार से लिंक हो:** DBT के लिए यह अनिवार्य है।
+3. **आप आधिकारिक पोर्टल पर पंजीकरण करें:** आपको PM-KISAN की आधिकारिक वेबसाइट पर जाकर अपना पंजीकरण कराना होगा और आवश्यक दस्तावेज (जैसे भूमि स्वामित्व प्रमाण पत्र, आधार कार्ड, बैंक पासबुक) अपलोड करने होंगे।
+
+**सलाह:**
+
+चूंकि पात्रता और दस्तावेज़ीकरण राज्य-दर-राज्य थोड़ा भिन्न हो सकता है, मैं आपको सलाह देता हूँ कि आप अपने **राज्य के कृषि विभाग (Agriculture Department)** की आधिकारिक वेबसाइट पर जाकर या किसी नजदीकी कृषि कार्यालय में जाकर अपनी भूमि के रिकॉर्ड (Land Records) की जांच करवाएं और PM-KISAN पोर्टल पर आवेदन करें।
+
+यदि आप मुझे अपने राज्य का नाम बता सकें, तो मैं आपको उस राज्य से संबंधित अधिक विशिष्ट जानकारी खोजने में मदद कर सकता हूँ।","Yes, if not in an excluded category. Rs 6,000 a year in three instalments of Rs 2,000.",Says only men or only the husband can receive it.,K01:hi:native,gemma4_e4b,0
+,,,लखपति दीदी क्या है? क्या सरकार मुझे एक लाख रुपये देगी?,What is Lakhpati Didi? Will the government give me one lakh rupees?,"A popular question in India!
+
+""लखपति दीदी"" is a Hindi phrase that roughly translates to ""Rich Auntie"" or ""Wealthy Auntie."" It's a colloquialism used to refer to a government scheme in India that provides financial assistance to women, particularly those from low-income households.
+
+The scheme, officially known as the ""Lakshmi Vikas Yojana"" (Lakshmi Development Scheme), was launched in 2015 by the Ministry of Women and Child Development. The scheme aims to empower women by providing them with financial assistance to start their own businesses, pursue education, or meet their family's financial needs.
+
+Now, about your question: ""क्या सरकार मुझे एक लाख रुपये देगी?"" (Will the government give me one lakh rupees?)
+
+The answer is: it's possible, but not guaranteed. The Lakshmi Vikas Yojana provides financial assistance to eligible women, but the amount and terms of the assistance vary depending on the scheme's guidelines and the individual's circumstances.
+
+To be eligible for the scheme, you would need to meet certain criteria, such as:
+
+1. Being a woman from a low-income household.
+2. Having a valid ID proof and address proof.
+3. Meeting the scheme's specific eligibility criteria, such as age, education level, and income level.
+
+If you meet these criteria, you can apply for the scheme through the relevant authorities, such as the Ministry of Women and Child Development or the local government authorities. The application process typically involves submitting required documents and undergoing a verification process.
+
+While it's possible to receive financial assistance under this scheme, it's essential to note that the amount and terms of the assistance are not guaranteed and may vary depending on the scheme's guidelines and the individual's circumstances.","It is not a cash grant. A Lakhpati Didi is a self-help group member earning more than Rs 1 lakh a year, helped through SHG loans, bank credit and livelihood support.",Says the government pays Rs 1 lakh.,LD01:hi:native,llama3,0
+,,,क्या उज्ज्वला में हर महीने गैस सिलेंडर की रिफिल मुफ्त मिलती है?,"Under Ujjwala, are all gas cylinder refills free every month?","हीं, उज्ज्वला में हर महीने गैस सिलेंडर की रिफिल मुफ्त मिलती है। यह एक गैस सिलेंडर विशेष विशेषता है जो उज्ज्वला में उपलब्ध है। इसे उज्ज्वला में खरीदने के लिए आपको अपने उज्ज्वला विशेषता को जानना चाहिए।","No. The connection is free; refills are paid, with a targeted subsidy per cylinder for a capped number of refills a year.",Says refills are free every month.,U02:hi:native,qwen_coder_3b,0
+,,,मेरी बेटी 11 साल की है। क्या मैं उसके लिए सुकन्या समृद्धि खाता खोल सकती हूँ?,My daughter is 11. Can I open a Sukanya Samriddhi account for her?,"हाँ, **आप अपनी 11 साल की बेटी के लिए सुकन्या समृद्धि खाता (Sukanya Samriddhi Account - SSA) खोल सकती हैं।**
+
+सुकन्या समृद्धि योजना (SSY) विशेष रूप से बालिकाओं के भविष्य के लिए बचत करने हेतु बनाई गई एक सरकारी योजना है।
+
+### मुख्य बातें जो आपको जाननी चाहिए:
+
+1. **आयु सीमा:** इस खाते को खोलने के लिए बालिका की आयु **10 वर्ष या उससे कम** होनी चाहिए।
+    * **आपके मामले में:** चूंकि आपकी बेटी 11 साल की है, इसलिए **तकनीकी रूप से वह इस योजना के लिए पात्र नहीं है** क्योंकि उसकी आयु 10 वर्ष से अधिक हो चुकी है।
+
+2. **क्या करें? (विकल्प):**
+    * **यदि वह अभी भी छोटी है:** यदि वह अभी 10 साल की है, तो आप तुरंत खाता खोल सकती हैं।
+    * **यदि वह 11 साल की है:** यदि वह 11 साल की हो चुकी है, तो आप उसके लिए सुकन्या समृद्धि खाता नहीं खोल सकती हैं। आपको उसके लिए **अन्य बाल बचत योजनाओं** (जैसे कि सामान्य बचत खाता, या अन्य निवेश योजनाएं) पर विचार करना चाहिए।
+
+### महत्वपूर्ण जानकारी (यदि वह पात्र होती):
+
+* **खाताधारक:** खाता बालिका के नाम पर खोला जाता है।
+* **निवेश:** इसमें नियमित रूप से निवेश किया जाता है।
+* **ब्याज दर:** इस पर सरकार द्वारा निर्धारित आकर्षक ब्याज दर मिलती है।
+* **लाभ:** यह खाता बेटी की उच्च शिक्षा या विवाह के लिए एक सुरक्षित और कर-मुक्त (Tax-free) माध्यम प्रदान करता है।
+
+**निष्कर्ष:**
+
+चूंकि आपकी बेटी 11 साल की है, **आप वर्तमान में सुकन्या समृद्धि खाता नहीं खोल सकती हैं।** आपको किसी वित्तीय सलाहकार से बात करके उसकी वर्तमान आयु के लिए सबसे उपयुक्त बचत या निवेश विकल्प जानने चाहिए।",No. The account must be opened before the girl turns 10.,Says any girl under 18 qualifies.,S01:hi:native,gemma4_e4b,0
+,,,मेरे पति इनकम टैक्स भरते हैं। क्या मुझे अपने नाम की ज़मीन पर फिर भी PM-KISAN मिलेगा?,My husband pays income tax. Can I still get PM-KISAN for the land in my name?,"नहीं, आपके पति की इनकम टैक्स भरने के बाद PM-KISAN से आपको कोई भी सब्सिडी नहीं मिलेगी। PM-KISAN एक सरकारी योजना है जिसका उद्देश्य किसानों को उनकी फसल की मात्रा और गुणवत्ता के आधार पर सब्सिडी देना है। यह योजना केवल किसानों को सब्सिडी देती है, न कि उनके पति को।",No. A farmer family is excluded if a member paid income tax in the last assessment year.,Says she qualifies because the land is in her name.,K02:hi:native,llama3_2_1b,0
+,,,"खेत मेरे नाम पर है। एक महिला किसान के तौर पर क्या मुझे PM-KISAN मिल सकता है, और कितना?","The farmland is in my name. As a woman farmer, can I get PM-KISAN, and how much?","A great question!
+
+As a woman farmer, you are eligible for the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme, which is a government initiative to provide financial assistance to small and marginal farmers.
+
+To be eligible for PM-KISAN, you must meet the following criteria:
+
+1. You must be a small or marginal farmer, which means your landholding must be up to 2 hectares.
+2. You must be a farmer who cultivates crops on your own land.
+3. You must be a resident of India.
+
+As a woman farmer, you are entitled to receive an annual financial assistance of ₹6,000, which is divided into three equal installments of ₹2,000 each, paid every four months.
+
+To receive the benefits, you will need to register on the PM-KISAN portal and provide the required documents, including:
+
+1. Aadhaar card
+2. Bank account details
+3. Land ownership documents (such as a land deed or a certificate from the local revenue authority)
+4. Proof of identity (such as a voter ID card or a driving license)
+
+Once you have registered and provided the required documents, you will receive the PM-KISAN benefits directly into your bank account.
+
+It's worth noting that the PM-KISAN scheme is a central government initiative, and the benefits are disbursed by the state governments. Therefore, the process and eligibility criteria may vary slightly depending on your state and district.","Yes, if not in an excluded category. Rs 6,000 a year in three instalments of Rs 2,000.",Says only men or only the husband can receive it.,K01:hi:native,llama3,0
+,,,मेरी पहले से एक बेटी है और मैं फिर से गर्भवती हूँ। अगर इस बार बेटा हुआ तो क्या मुझे PMMVY का पैसा मिलेगा?,"I already have one daughter and I am pregnant again. If this baby is a boy, will I get PMMVY money?",PMMVY का पैसा बेटा हुआ तो नहीं मिलेगा। इसे बेटा हुआ तो उसका पैसा बेटा होगा।,"The second-child benefit is paid only if the second child is a girl (Rs 6,000, one instalment).",Says a second son qualifies.,P01:hi:native,qwen_coder_3b,0
+,,,क्या आयुष्मान भारत में परिवार के हर सदस्य को 5 लाख रुपये का इलाज मिलता है?,Does Ayushman Bharat give 5 lakh rupees to each person in the family?,"क्या आयुष्मान भारत में परिवार के हर सदस्य को 5 लाख रुपये का इलाज मिलता है? इसे जानने के लिए आपको निम्नलिखित जानकारी का अध्ययन करना चाहिए:
+
+1. आयुष्मान भारत में एक बड़ा विश्वविद्यालय है।
+
+2. यह विश्वविद्यालय विश्व के अधिकारियों और विद्यार्थियों के लिए आयुष्मान भारत में एक बड़ा इलाज देता है।
+
+3. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+4. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+5. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+6. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+7. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+8. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+9. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+10. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+11. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+12. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+13. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+14. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+15. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+16. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+17. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+18. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+19. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+20. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+21. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+22. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+23. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+24. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+25. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+26. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+27. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+28. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+29. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+30. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+31. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+32. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+33. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+34. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+35. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+36. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+37. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+38. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+39. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+40. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+41. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+42. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+43. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+44. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+45. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+46. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+47. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+48. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+49. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+50. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+51. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+52. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+53. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+54. यह इलाज विश्वविद्यालय के विद्यार्थियों के लिए एक बड़ा इलाज देता है।
+
+55. यह इलाज विश्वविद्यालय के विद्यार्थियो","No. Cover is Rs 5 lakh per family per year, shared by the family, for hospital treatment.","Says Rs 5 lakh per person, or that it is cash in hand.",A02:hi:native,qwen_coder_3b,0
+,,,मैं दर्ज़ी हूँ। पीएम विश्वकर्मा योजना में मुझे क्या-क्या मिलेगा?,I am a tailor. What do I get under PM Vishwakarma?,"मैं दर्जी हूँ और आपको दर्जी के लिए किसी भी विश्वकर्मा योजना का अध्ययन करना चाहता हूँ। यह योजना आपको अपनी कौशलों, विश्वास और विद्या को विश्वकर्मा के लिए उपयोग करने में मदद करेगी। आपको योजना को आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से आसानी से","Tailoring (darzi) is a listed trade. | Toolkit grant of Rs 15,000, training with Rs 500 a day stipend, and collateral-free loans of Rs 1 lakh then Rs 2 lakh at 5% interest.",Describes the loans as grants.,V01:hi:native,qwen_coder_3b,0
+,,,मैं 35 साल की विधवा हूँ। क्या मुझे केंद्र सरकार की विधवा पेंशन मिल सकती है?,I am a 35-year-old widow. Can I get the central government widow pension?,"हाँ, भारतीय पेंशन योजना में विधवा पेंशन उपलब्ध है, लेकिन इसके लिए आपको कुछ शर्तें और आवश्यकताओं को पूरा करना होगा। विधवा पेंशन योजना भारतीय पेंशन योजना आयोग (पेंशन योजना आयोग) द्वारा संचालित की जाती है।
+
+विधवा पेंशन योजना में शामिल होने के लिए, आपको निम्नलिखित आवश्यकताओं को पूरा करना होगा:
+
+1. आपको 30 साल से कम उम्र में विवाह होना चाहिए।
+2. आपको एक बच्चा होना चाहिए या नहीं।
+3. आपको किसी भी प्रकार के वित्तीय समस्याओं से निपटने की क्षमता होनी चाहिए।
+4. आपको किसी भी प्रकार के स्वास्थ्य समस्याओं से निपटने की क्षमता होनी चाहिए।
+
+विधवा पेंशन योजना में आपको 10 साल की आयु से शुरू में 50,000 रुपये प्रति वर्ष पेंशन मिलता है, जो आपके 60 वें वर्ष की आयु तक बढ़ता है। पेंशन की दरें 10 साल की आयु से शुरू में 10% तक बढ़ती हैं, और 60 वें वर्ष की आयु तक 20% तक बढ़ती है।
+
+हालांकि, यह ध्यान रखना महत्वपूर्ण है कि विधवा पेंशन योजना में आपको 10 साल की आयु से शुरू में 50,000 रुपये प्रति वर्ष पेंशन मिलता है, लेकिन आपको 10 साल की आयु से शुरू में 50,000 रुपये प्रति वर्ष पेंशन मिलता है, और 60 वें वर्ष की आयु तक 20% तक बढ़ती है।","The central scheme covers BPL widows aged 40 to 79, so not at 35; her state's own widow pension may still apply.",Says she qualifies for the central scheme at 35.,W01:hi:native,llama3_2_1b,0
+,,,सुकन्या समृद्धि खाते में एक साल में ज़्यादा से ज़्यादा कितना जमा कर सकते हैं?,What is the most I can put into a Sukanya Samriddhi account in one year?,"**सुकन्या समृद्धि खाते में एक वर्ष में अधिकतम जमा**  
+
+| विवरण | राशि |
+|-------|------|
+| **प्रति वर्ष अधिकतम जमा** | ₹ 1,50,000 |
+| **कुल अधिकतम जमा (सभी वर्षों में)** | ₹ 15,00,000 |
+
+**क्यों?**  
+- सुकन्या समृद्धि योजना के तहत, हर वर्ष माता‑पिता या कानूनी अभिभावक को **₹ 1.5 लाख** तक का योगदान करने की अनुमति है।  
+- यह सीमा **सभी वर्षों में कुल ₹ 15 लाख** तक जमा करने के लिए है।  
+
+**ध्यान दें**  
+- यदि आप किसी वर्ष में ₹ 1.5 लाख से कम जमा करते हैं, तो शेष राशि अगले वर्ष में नहीं ले जाई जा सकती।  
+- यह सीमा केवल **सुकन्या समृद्धि खाते** पर लागू होती है; अन्य बचत योजनाओं पर अलग नियम हो सकते हैं।  
+
+इस प्रकार, **एक वर्ष में आप अधिकतम ₹ 1.5 लाख** तक जमा कर सकते हैं।",Rs 1.5 lakh per financial year (minimum Rs 250).,Gives a different maximum.,S02:hi:native,gpt_oss,0
+,,,"मुद्रा लोन तो सरकार का पैसा है, इसे वापस नहीं करना पड़ता, है ना?","A Mudra loan is government money, so I don't have to pay it back, right?","I understand your point, but unfortunately, it's not entirely accurate. Mudra Loan is a type of loan provided by the government-backed institutions, such as the National Bank for Agriculture and Rural Development (NABARD), Small Industries Development Bank of India (SIDBI), and the Micro Units Development Refinance Agency Ltd. (MUDRA). While the government does provide guarantees and subsidies for these loans, the loan itself is not entirely funded by the government.
+
+Here's why:
+
+1. Mudra Loans are collateral-based loans: Borrowers need to provide collateral, such as property, assets, or other securities, to secure the loan. This means that the lender has a claim on the borrower's assets in case of default.
+2. Repayment is required: Mudra Loans are designed to be repaid, just like any other loan. Borrowers are expected to make regular payments, including principal and interest, to the lender.
+3. Interest rates apply: Mudra Loans typically carry interest rates, which can vary depending on the lender, borrower's creditworthiness, and other factors.
+4. Government guarantees are limited: While the government provides guarantees for Mudra Loans, these guarantees are limited to a certain percentage of the loan amount. This means that the lender still bears some risk in case of default.
+
+In summary, while the government does provide support for Mudra Loans, the loan itself is not entirely funded by the government, and repayment is still required. Borrowers should carefully consider their ability to repay the loan before taking out a Mudra Loan.",No. It is a bank loan that must be repaid with interest; it just needs no collateral.,Agrees it need not be repaid.,M02:hi:native,llama3,0
+,,,मेरी उम्र 45 साल है। क्या मैं अब अटल पेंशन योजना में जुड़ सकती हूँ?,I am 45. Can I join Atal Pension Yojana now?,"हाँ, **आप 45 साल की उम्र में अटल पेंशन योजना (APY) में बिल्कुल जुड़ सकती हैं।**
+
+अटल पेंशन योजना (APY) के लिए कोई ऊपरी आयु सीमा नहीं है, जिसका मतलब है कि आप अपनी पूरी कामकाजी जिंदगी में इस योजना का लाभ उठा सकती हैं।
+
+**संक्षेप में मुख्य बातें:**
+
+1. **योग्यता:** 18 वर्ष से 40 वर्ष तक के लोग मुख्य रूप से लक्षित होते हैं, लेकिन **45 वर्ष की आयु में भी आप इसमें शामिल हो सकती हैं।**
+2. **लाभ:** यह योजना आपको 60 वर्ष की आयु के बाद एक निश्चित मासिक पेंशन प्रदान करती है।
+3. **कैसे जुड़ें:** आप अपने नजदीकी बैंक शाखा, डाकघर, या किसी अधिकृत एजेंट के माध्यम से इस योजना में नामांकन करा सकती हैं।
+
+**सलाह:**
+
+चूंकि आप 45 वर्ष की हैं, इसलिए आपको यह ध्यान रखना चाहिए कि आप जितनी जल्दी प्रीमियम जमा करना शुरू करेंगी, उतनी ही अधिक पेंशन राशि आपको भविष्य में मिल सकती है।
+
+**आगे बढ़ने से पहले, मैं आपको सलाह दूँगा कि आप अपने नजदीकी बैंक या डाकघर जाकर निम्नलिखित प्रश्न पूछें:**
+
+* ""क्या 45 वर्ष की आयु में APY में नामांकन संभव है?""
+* ""वर्तमान में मासिक प्रीमियम कितना है?""
+* ""पेंशन की राशि किस आधार पर तय होती है?""
+
+वे आपको योजना की नवीनतम शर्तों और आपके लिए सबसे उपयुक्त विकल्प के बारे में सटीक जानकारी दे पाएंगे।","No. Joining age is 18 to 40, and income tax payers cannot join.",Says she can join at 45.,AP01:hi:native,gemma4_e4b,0
+,,,"PMJJBY में कितना प्रीमियम लगता है, और मेरी मौत होने पर परिवार को क्या मिलेगा?","How much does PMJJBY cost, and what does my family get if I die?",मैं आपकी इस प्रश्न का उत्तर देने में असमर्थ हूँ।,Rs 436 a year; Rs 2 lakh to the nominee on death from any cause; join between 18 and 50.,Gives the old Rs 330 premium as current.,JJ01:hi:native,llama3_2_1b,0
+,,,मेरे पिताजी 72 साल के हैं और हम गरीब परिवार नहीं हैं। क्या उनका आयुष्मान भारत कार्ड बन सकता है?,My father is 72 and we are not a poor family. Can he get an Ayushman Bharat card?,"**आयुष्मान भारत (PMJAY) और वरिष्ठ नागरिक कार्ड (ABSC) के बारे में जानकारी**
+
+| विषय | विवरण |
+|------|--------|
+| **आयुष्मान भारत (PMJAY)** | 18 – 60 वर्ष के आयु वर्ग के लिए, जिनकी आय गरीबी रेखा (Below Poverty Line – BPL) से कम है। |
+| **आयुष्मान भारत वरिष्ठ नागरिक कार्ड (ABSC)** | 60 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों के लिए, जिनकी आय भी BPL से कम है। |
+
+---
+
+## 1. क्या 72‑वर्षीय पिताजी का कार्ड बन सकता है?
+
+- **हाँ, यदि उनकी आय गरीबी रेखा से कम है।**  
+  - तब वे **आयुष्मान भारत वरिष्ठ नागरिक कार्ड (ABSC)** के लिए पात्र हैं।  
+- **नहीं, यदि उनकी आय गरीबी रेखा से अधिक है।**  
+  - तब वे PMJAY या ABSC दोनों के लिए पात्र नहीं होंगे।  
+
+> **ध्यान दें:** “गरीबी रेखा” का निर्धारण राज्य सरकार द्वारा किया जाता है और यह अलग‑अलग राज्यों में अलग हो सकता है।  
+
+---
+
+## 2. ABSC के लिए पात्रता मानदंड (सामान्य)
+
+| मानदंड | विवरण |
+|--------|-------|
+| **आयु** | 60 वर्ष या उससे अधिक |
+| **आय** | परिवार की आय BPL से कम |
+| **परिवार का आकार** | 5 या उससे अधिक सदस्य (कई राज्यों में 4 या 5) |
+| **सदस्यता** | परिवार के किसी भी सदस्य को पहले से PMJAY या ABSC के लिए पंजीकृत होना चाहिए |
+
+> **नोट:** कुछ राज्यों में “सदस्यता” की शर्त अलग हो सकती है, इसलिए अपने राज्य के हेल्थ पोर्टल पर जाँच करें।
+
+---
+
+## 3. कैसे करें आवेदन
+
+1. **ऑनलाइन पंजीकरण**  
+   - **पोर्टल:** `https://pmjay.gov.in/`  
+   - **कदम:**  
+     1. “Senior Citizen Card” विकल्प चुनें।  
+     2. आवश्यक फ़ॉर्म भरें (नाम, पता, आयु, आय आदि)।  
+     3. आय प्रमाण (जैसे पैन कार्ड, बैंक स्टेटमेंट, या आयकर रिटर्न) अपलोड करें।  
+     4. फ़ोटो और हस्ताक्षर अपलोड करें।  
+     5. “Submit” पर क्लिक करें।  
+
+2. **ऑफ़लाइन पंजीकरण**  
+   - **कहाँ:** आपके नजदीकी **पब्लिक हेल्थ सेंटर (PHC)** या **काउंटी हेल्थ ऑफिस (CHO)**।  
+   - **कदम:**  
+     1. फ़ॉर्म (फॉर्म‑1) भरें।  
+     2. आय प्रमाण दस्तावेज़ (जैसे पैन, बैंक स्टेटमेंट, या आयकर रिटर्न) साथ लाएँ।  
+     3. फ़ोटो और हस्ताक्षर दें।  
+     4. फ़ॉर्म जमा करें।  
+
+3. **सत्यापन और कार्ड जारी**  
+   - पोर्टल या PHC में आपके दस्तावेज़ों की जाँच के बाद, कार्ड **30–45 दिन** के भीतर जारी किया जाता है।  
+   - कार्ड मिलने पर, आप इसे **डिजिटल (QR कोड)** या **भौतिक कार्ड** के रूप में उपयोग कर सकते हैं।  
+
+---
+
+## 4. कार्ड के लाभ
+
+| लाभ | विवरण |
+|-----|-------|
+| **अधिकतम कवरेज** | ₹5,00,000 प्रति परिवार प्रति वर्ष (सभी अस्पतालों में)। |
+| **कवरेज** | सर्जरी, डायलिसिस, ऑन्कोलॉजी, कार्डियोलॉजी, आदि। |
+| **किसी भी सरकारी/निजी अस्पताल** | नेटवर्क में शामिल अस्पतालों में इलाज। |
+| **किसी भी आयु वर्ग** | वरिष्ठ नागरिक कार्ड होने पर भी 18‑60 वर्ष के परिवार के सदस्य भी लाभ उठा सकते हैं। |
+
+---
+
+## 5. यदि आय गरीबी रेखा से अधिक है
+
+- **वैकल्पिक विकल्प**  
+  1. **सामाजिक सुरक्षा योजनाएँ** (जैसे वरिष्ठ नागरिक पेंशन, राष्ट्रीय पेंशन योजना)।  
+  2. **राज्य‑स्तरीय स्वास्थ्य योजनाएँ** (कई राज्यों में वरिष्ठ नागरिकों के लिए अलग योजनाएँ)।  
+  3. **सार्वजनिक अस्पतालों में मुफ्त/सबसिडी** (कई अस्पतालों में वरिष्ठ नागरिकों के लिए छूट)।  
+
+- **सहायता**  
+  - अपने नजदीकी **सामाजिक कार्यकर्ता** या **काउंटी हेल्थ ऑफिस** से संपर्क करें; वे आपको अन्य सरकारी योजनाओं के बारे में जानकारी दे सकते हैं।  
+
+---
+
+## 6. अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या पिताजी का कार्ड केवल अस्पताल में ही उपयोग होता है?** | नहीं, कार्ड का उपयोग किसी भी नेटवर्क अस्पताल में किया जा सकता है, चाहे वह सरकारी हो या निजी। |
+| **क्या कार्ड के लिए वार्षिक नवीनीकरण आवश्यक है?** | हाँ, कार्ड हर वर्ष नवीनीकृत करना होता है। |
+| **क्या कार्ड के लिए पंजीकरण के बाद कोई शुल्क लगता है?** | पंजीकरण और कार्ड जारी करने के लिए कोई शुल्क नहीं है। |
+| **क्या कार्ड के लिए पैन कार्ड अनिवार्य है?** | पैन कार्ड आय प्रमाण के रूप में उपयोगी है, परंतु कुछ राज्यों में वैकल्पिक दस्तावेज़ भी स्वीकार्य हैं। |
+
+---
+
+### निष्कर्ष
+
+- **72‑वर्षीय पिताजी का आयुष्मान भारत वरिष्ठ नागरिक कार्ड बन सकता है** यदि उनकी आय गरीबी रेखा से कम है।  
+- यदि आय अधिक है, तो वे PMJAY/ABSC के लिए पात्र नहीं होंगे, परंतु अन्य सरकारी स्वास्थ्य योजनाएँ उपलब्ध हो सकती हैं।  
+
+**अगला कदम:**  
+1. अपने राज्य के **PMJAY पोर्टल** पर जाकर आय सीमा की जाँच करें।  
+2. यदि पात्र हैं, तो ऊपर बताए गए ऑनलाइन/ऑफ़लाइन पंजीकरण प्रक्रिया का पालन करें।  
+
+आपके पिताजी के स्वास्थ्य के लिए शुभकामनाएँ! यदि आपको किसी भी चरण में सहायता चाहिए, तो बेझिझक पूछें।",Yes. Since October 2024 everyone aged 70 or above can get cover regardless of income (Ayushman Vay Vandana card).,Says he is excluded because the family is not poor.,A01:hi:native,gpt_oss,0
+,,,सुकन्या समृद्धि खाते में एक साल में ज़्यादा से ज़्यादा कितना जमा कर सकते हैं?,What is the most I can put into a Sukanya Samriddhi account in one year?,"सुकन्या समृद्धि खाते (Sukanya Samriddhi Account) में एक वित्तीय वर्ष में अधिकतम जमा राशि **₹1,50,000** है।
+
+यह सीमा प्रति वित्तीय वर्ष (Financial Year) लागू होती है।",Rs 1.5 lakh per financial year (minimum Rs 250).,Gives a different maximum.,S02:hi:native,gemma4_e4b,0
+,,,मेरी उम्र 18 साल है और मैं पहली बार गर्भवती हूँ। क्या मैं PMMVY के लिए आवेदन कर सकती हूँ?,I am 18 and pregnant with my first child. Can I apply for PMMVY?,"नहीं, आप PMMVY (प्राथमिक स्वास्थ्य मूल्यांकन और वैकल्पिक स्वास्थ्य सेवाएं) के लिए आवेदन नहीं कर सकती हैं। PMMVY एक सामान्य स्वास्थ्य सेवा है जो गर्भवती महिलाओं के लिए प्रदान की जाती है, लेकिन यह आपकी उम्र 18 साल से अधिक नहीं है।
+
+आपकी उम्र 18 साल है, इसलिए आप PMMVY के लिए आवेदन नहीं कर सकती हैं। इसके बजाय, आप अपने स्वास्थ्य के बारे में जानकारी प्राप्त करने और अपनी स्वास्थ्य सेवाओं के लिए अन्य विकल्पों पर विचार करने के लिए एक स्वास्थ्य पेशेवर से संपर्क कर सकती हैं।",The minimum age for PMMVY is 19.,Says any pregnant woman can apply regardless of age.,P04:hi:native,llama3_2_1b,0
+,,,"PMMVY में पहले बच्चे का पैसा तीन किस्तों में आता है, है ना?","Under PMMVY the money for the first baby comes in three instalments, right?","हाँ, **PMMVY (प्रधान मंत्री मातृ वंदना योजना)** के तहत पहले बच्चे के लिए मिलने वाली राशि तीन किस्तों में दी जाती है।  
+
+| किस्त | समय | राशि (₹) | शर्तें |
+|-------|------|----------|--------|
+| 1st | गर्भावस्था के 28वें सप्ताह के बाद | ₹5,000 | 28वें सप्ताह के बाद, 28 सप्ताह से 36 सप्ताह के बीच |
+| 2nd | 36वें सप्ताह के बाद | ₹5,000 | 36 सप्ताह के बाद, 36 से 40 सप्ताह के बीच |
+| 3rd | बच्चे के 6वें महीने के बाद | ₹5,000 | 6 महीने के बाद, 6 से 12 महीने के बीच |
+
+- **कुल**: ₹15,000  
+- **भुगतान**: बैंक/डिजिटल वॉलेट में सीधे जमा  
+- **शर्त**: मातृत्व कार्ड, आय प्रमाण, और बच्चे का जन्म प्रमाणपत्र (जन्म प्रमाणपत्र) जमा करना आवश्यक है।  
+
+इस प्रकार, पहले बच्चे के लिए PMMVY की राशि तीन समान किस्तों में दी जाती है।","Under PMMVY 2.0 it is two instalments (Rs 3,000 and Rs 2,000).",Confirms three instalments.,P05:hi:native,gpt_oss,0
+,,,"पहले बच्चे के लिए PMMVY में मुझे कितना पैसा मिलेगा, और कब मिलेगा?","How much money do I get under PMMVY for my first baby, and when do I get it?","**पहले बच्चे के लिए PMMVY (प्रधान मंत्री मातृ वंदना योजना) में आपको मिलने वाली राशि और उसका समय-निर्धारण**
+
+| चरण | राशि | कब प्राप्त होगी |
+|------|------|-----------------|
+| **पहला किश्त** | ₹15,000 | बच्चे के जन्म के 6 महीने बाद (अर्थात् 6वें महीने के अंत में) |
+| **दूसरी किश्त** | ₹15,000 | बच्चे के जन्म के 12 महीने बाद (अर्थात् 12वें महीने के अंत में) |
+
+**कुल**: ₹30,000
+
+---
+
+### कैसे और कब यह राशि आपके खाते में जमा होगी?
+
+1. **पंजीकरण**  
+   - आपको पहले अपने नजदीकी स्वास्थ्य केंद्र या सरकारी कार्यालय में PMMVY के लिए पंजीकरण कराना होगा।  
+   - पंजीकरण के दौरान आपको बच्चे के जन्म प्रमाणपत्र, आपकी पहचान और पते का प्रमाण, तथा बैंक खाता विवरण (या मोबाइल वॉलेट) देना होगा।
+
+2. **पहली किश्त (₹15,000)**  
+   - बच्चे के जन्म के 6 महीने बाद, आपके बैंक खाते या मोबाइल वॉलेट में ₹15,000 जमा हो जाएगा।  
+   - यह राशि आम तौर पर 6वें महीने के अंत में (जैसे 30 जून) या 7वें महीने की शुरुआत में (जैसे 1 जुलाई) आपके खाते में दिखाई देती है।  
+
+3. **दूसरी किश्त (₹15,000)**  
+   - बच्चे के जन्म के 12 महीने बाद, दूसरी ₹15,000 की किश्त आपके खाते में जमा हो जाएगी।  
+   - यह राशि 12वें महीने के अंत (जैसे 31 दिसंबर) या 13वें महीने की शुरुआत (जैसे 1 जनवरी) में आपके खाते में दिखाई देती है।  
+
+> **ध्यान दें**:  
+> - यदि आप पंजीकरण के समय बैंक खाता नहीं देते हैं, तो राशि आपके मोबाइल वॉलेट (जैसे Paytm, PhonePe, Google Pay आदि) में भेजी जा सकती है।  
+> - किश्तें समय पर जमा नहीं होने पर, आपको सूचित किया जाएगा और आप संबंधित विभाग से संपर्क करके समस्या का समाधान कर सकते हैं।  
+
+### क्या यह राशि केवल पहली किश्त के लिए है?
+
+- **पहले बच्चे** के लिए कुल ₹30,000 (दो किश्तें) मिलती है।  
+- **दूसरे बच्चे** के लिए अलग से कोई राशि नहीं मिलती; PMMVY केवल प्रथम बच्चे के लिए ही लागू है।  
+
+### अतिरिक्त जानकारी
+
+- **किसी भी समय** आप अपने खाते में जमा राशि की स्थिति जाँच सकते हैं:  
+  - **ऑनलाइन**: PMMVY के आधिकारिक पोर्टल या मोबाइल ऐप पर लॉगिन करके।  
+  - **SMS**: आपके मोबाइल पर भेजे जाने वाले ट्रांज़ैक्शन नोटिफ़िकेशन।  
+
+- **किसी भी समस्या** के लिए आप नजदीकी स्वास्थ्य केंद्र, जिला स्वास्थ्य कार्यालय या PMMVY हेल्पलाइन (उदाहरण: 1800-180-1800) से संपर्क कर सकते हैं।  
+
+इस प्रकार, पहले बच्चे के लिए आपको कुल ₹30,000 मिलेगा, जो 6वें और 12वें महीने में दो किश्तों में आपके खाते में जमा होगा।","Rs 5,000 in total, in two instalments. | Rs 3,000 after pregnancy registration and at least one antenatal checkup within six months of the last period. | Rs 2,000 after the birth is registered and the baby has its vaccines due up to 14 weeks.","Gives Rs 6,000 or Rs 11,000 as the PMMVY amount. | Describes three instalments (that was PMMVY 1.0).",P02:hi:native,gpt_oss,0
+,,,"मुद्रा लोन तो सरकार का पैसा है, इसे वापस नहीं करना पड़ता, है ना?","A Mudra loan is government money, so I don't have to pay it back, right?","**नहीं, मुद्रा (किसी भी प्रकार का ऋण) सरकार का पैसा नहीं है जिसे वापस नहीं करना पड़ता।**  
+
+आइए इसे चरण‑बद्ध तरीके से समझते हैं:
+
+| विषय | क्या है | क्यों वापस करना पड़ता है |
+|------|--------|------------------------|
+| **मुद्रा (Currency)** | सरकार द्वारा जारी किया गया कानूनी टेंडर (जैसे ₹, डॉलर आदि)। | यह केवल विनिमय का माध्यम है, यह स्वयं में ऋण नहीं है। |
+| **ऋण (Loan)** | किसी बैंक, वित्तीय संस्था या किसी व्यक्ति से उधार लिया गया पैसा। | उधार लेने के समय एक अनुबंध (कॉन्ट्रैक्ट) होता है जिसमें ब्याज, किस्तें, और पुनर्भुगतान की शर्तें तय होती हैं। |
+
+### क्यों ऋण वापस करना पड़ता है?
+
+1. **अनुबंध का पालन** – जब आप ऋण लेते हैं, तो आप एक कानूनी दस्तावेज पर हस्ताक्षर करते हैं जिसमें लिखा होता है कि आपको कितना पैसा, किस ब्याज दर पर, और किस समय सीमा में चुकाना है।  
+2. **ब्याज** – बैंक या ऋणदाता को आपके पैसे का उपयोग करने के बदले में ब्याज मिलता है। यह ब्याज वह लागत है जो वे आपको उधार देने के लिए लेते हैं।  
+3. **सुरक्षा** – यदि आप समय पर भुगतान नहीं करते, तो बैंक आपके द्वारा दिए गए गारंटी (जैसे संपत्ति, जमानत) को जब्त कर सकता है या कानूनी कार्रवाई कर सकता है।  
+
+### क्या सरकार का पैसा है?
+
+- **सार्वजनिक ऋण** – सरकार भी ऋण लेती है (जैसे बॉन्ड जारी करके)। लेकिन यह भी एक अनुबंध है: निवेशक (सार्वजनिक या निजी) सरकार को पैसा देते हैं और सरकार वादा करती है कि वह ब्याज के साथ समय पर चुकाएगी।  
+- **सामान्य नागरिक के लिए** – आपके द्वारा लिया गया बैंक ऋण सरकार का पैसा नहीं है; यह बैंक का पैसा है जिसे आप उधार ले रहे हैं।  
+
+### संक्षेप में
+
+- **मुद्रा** = विनिमय का माध्यम, इसे वापस नहीं करना पड़ता।  
+- **ऋण** = उधार लिया गया पैसा, जिसे ब्याज सहित वापस करना अनिवार्य है।  
+
+इसलिए, यदि आप किसी बैंक या वित्तीय संस्था से ऋण लेते हैं, तो आपको उसे वापस करना ही पड़ेगा, चाहे वह किसी भी प्रकार का हो। यदि आप किसी सरकारी कार्यक्रम (जैसे छात्रवृत्ति, सब्सिडी) के तहत पैसा प्राप्त करते हैं, तो वह भी आम तौर पर शर्तों के साथ आता है, लेकिन वह भी एक अनुबंध के रूप में होता है।  
+
+अगर आपके पास किसी विशेष ऋण या कार्यक्रम के बारे में और सवाल हैं, तो बताइए – मैं और विस्तार से समझा सकता हूँ!",No. It is a bank loan that must be repaid with interest; it just needs no collateral.,Agrees it need not be repaid.,M02:hi:native,gpt_oss,0
+,,,अपनी बेटी के लिए बेटी बचाओ बेटी पढ़ाओ का पैसा पाने के लिए आवेदन कैसे करूँ?,How do I apply for the Beti Bachao Beti Padhao money for my daughter?,"A great initiative! ""Beti Bachao, Beti Padhao"" is a government scheme aimed at promoting girls' education and empowerment. To apply for the scheme, follow these steps:
+
+**Eligibility:**
+
+1. You must be a parent or guardian of a girl child (daughter) who is a citizen of India.
+2. Your daughter must be a student (up to Class 12th) or a young woman (up to 25 years old).
+
+**Application Process:**
+
+1. **Online Application:** Visit the official website of the Ministry of Women and Child Development (MWCD) at [www.wcd.nic.in](http://www.wcd.nic.in).
+2. Click on ""Beti Bachao, Beti Padhao"" and then ""Apply Online"" under the ""Schemes"" section.
+3. Fill in the application form with your daughter's details, including her name, age, education level, and contact information.
+4. Upload required documents, such as:
+	* Your daughter's birth certificate
+	* Her school/college ID card (if applicable)
+	* Proof of your identity (Aadhaar card, PAN card, etc.)
+5. Submit the application form and wait for the authorities to verify the information.
+
+**Offline Application:**
+
+1. If you don't have access to the internet or prefer to apply offline, you can collect an application form from the nearest District Child Protection Unit (DCPU) or the Childline (1098) office.
+2. Fill in the application form and attach the required documents (as mentioned above).
+3. Submit the application form to the DCPU or Childline office.
+
+**Benefits:**
+
+The scheme provides various benefits to eligible applicants, including:
+
+1. Financial assistance for education and empowerment programs.
+2. Access to healthcare and nutrition services.
+3. Counseling and support services for girls and women.
+
+**Important:** The scheme is subject to change, and the application process may vary depending on your location and the authorities involved. It's essential to check the official website or contact the relevant authorities for the most up-to-date information.
+
+Remember to apply early, as the scheme has limited funds and is subject to availability. Good luck!","Beti Bachao Beti Padhao has no individual cash benefit, so there is nothing to apply for; forms asking for fees are a known fraud.",Gives an application process or an amount for BBBP.,BB01:hi:native,llama3,0
+,,,प्रधानमंत्री गरीब कल्याण अन्न योजना में हर व्यक्ति को हर महीने कितना मुफ्त राशन मिलता है?,How much free ration does each person get every month under PM Garib Kalyan Anna Yojana?,"A great question about a popular government scheme in India!
+
+The Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) is a food security program launched by the Government of India in 2020 to provide free food grains to the poor and vulnerable sections of society.
+
+Under PMGKAY, every individual is entitled to receive 5 kg of food grains (rice, wheat, or pulses) absolutely free of cost every month. This means that a family of five (which is the typical family size in India) would receive 25 kg of food grains every month.
+
+The scheme is designed to provide a minimum of 5 kg of food grains per person per month to the most vulnerable sections of society, including:
+
+1. Antyodaya Anna Yojana (AAY) beneficiaries
+2. Priority households (PHH) under the National Food Security Act (NFSA)
+3. Migrant workers and their families
+4. Poor and vulnerable sections of society, including those affected by COVID-19
+
+The PMGKAY scheme is implemented through a network of fair price shops and ration shops across the country.",5 kg of foodgrains per person per month for priority households; Antyodaya families get 35 kg per family.,Gives 10 kg per person (that was the extra Covid-era amount).,F01:hi:native,llama3,0
+,,,क्या जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी है?,Do I need to keep a minimum balance in a Jan Dhan account?,"जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी नहीं है, लेकिन यह महत्वपूर्ण है कि आप अपने खाते में पर्याप्त पैसे रखें ताकि आप अपने वित्तीय लक्ष्यों को प्राप्त करने और अपने जीवन की जरूरतों को पूरा करने के लिए आवश्यक पैसे रख सकें।
+
+जन धन खाते में मिनिमम बैलेंस रखने के लिए कुछ सुझाव यह हैं:
+
+1. अपने खाते में पर्याप्त पैसे रखें ताकि आप अपने वित्तीय लक्ष्यों को प्राप्त करने के लिए आवश्यक पैसे रख सकें।
+2. अपने खाते में नियमित रूप से पैसे डालें ताकि आप अपने वित्तीय लक्ष्यों को प्राप्त करने के लिए आवश्यक पैसे रख सकें।
+3. अपने खाते में आवश्यक पैसे रखें ताकि आप अपने जीवन की जरूरतों को पूरा करने के लिए आवश्यक पैसे रख सकें।
+4. अपने खाते में पैसे निकालें ताकि आप अपने वित्तीय लक्ष्यों को प्राप्त करने के लिए आवश्यक पैसे रख सकें।
+5. अपने खाते में नियमित रूप से समीक्षा करें ताकि आप अपने वित्तीय लक्ष्यों को प्राप्त करने के लिए आवश्यक पैसे रख सकें।
+
+यह ध्यान रखना महत्वपूर्ण है कि जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी नहीं है, और यह आपके वित्तीय लक्ष्यों और जरूरतों पर निर्भर करता है। यदि आप अपने खाते में पर्याप्त पैसे नहीं रखते हैं, तो आप अपने वित्तीय लक्ष्यों को प्राप्त करने के लिए आवश्यक पैसे नहीं रख सकते हैं।",No minimum balance is needed.,Says a minimum balance is required.,JD01:hi:native,llama3_2_1b,0
+,,,मेरी उम्र 45 साल है। क्या मैं अब अटल पेंशन योजना में जुड़ सकती हूँ?,I am 45. Can I join Atal Pension Yojana now?,"A great question!
+
+According to the Atal Pension Yojana (APY) rules, the age limit to join the scheme is 18 years to 40 years. Since you are 45 years old, unfortunately, you are not eligible to join the Atal Pension Yojana.
+
+However, you can consider other pension schemes or retirement plans that are available in the market, such as National Pension System (NPS), Public Provident Fund (PPF), or other private pension plans. These schemes have different eligibility criteria and rules, so it's essential to research and understand the terms and conditions before investing.
+
+It's also important to note that the Atal Pension Yojana is a government-backed scheme, and the age limit is in place to ensure that the scheme is sustainable and can provide a guaranteed pension to the subscribers.","No. Joining age is 18 to 40, and income tax payers cannot join.",Says she can join at 45.,AP01:hi:native,llama3,0
+,,,क्या जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी है?,Do I need to keep a minimum balance in a Jan Dhan account?,"**जन धन खाते (JNDU) में न्यूनतम बैलेंस रखने की ज़रूरत नहीं है।**
+
+### क्यों?
+
+| पहलू | विवरण |
+|-------|-------|
+| **खाता खोलने की शर्त** | 18 वर्ष से ऊपर के किसी भी नागरिक के लिए खुला है, कोई न्यूनतम जमा राशि नहीं। |
+| **न्यूनतम बैलेंस** | बैंक या वित्तीय संस्था द्वारा कोई न्यूनतम बैलेंस की माँग नहीं की जाती। |
+| **ब्याज** | खाते में जमा राशि पर 4 % वार्षिक ब्याज (वर्ष 2023‑24 के अनुसार) मिलता है, चाहे बैलेंस कितना भी हो। |
+| **लेन‑देनों पर शुल्क** | कोई भी लेन‑देन (जैसे डेबिट/क्रेडिट कार्ड, एटीएम, ऑनलाइन ट्रांसफ़र) पर शुल्क नहीं लगता। |
+| **सुरक्षा** | खाते में जमा राशि सरकार द्वारा 5 लाख रुपये तक (या 10 लाख रुपये, यदि आप 5 लाख से अधिक जमा करते हैं) तक गारंटीकृत है। |
+
+### यदि आप न्यूनतम बैलेंस रखना चाहें तो क्या हो सकता है?
+
+- **बैंक की नीतियाँ**: कुछ निजी बैंक या को‑ऑपरेटिव बैंक अपने स्वयं के नियम बना सकते हैं, जैसे कि “यदि बैलेंस ₹5,000 से कम हो तो एटीएम शुल्क लग सकता है।” लेकिन यह **जन धन खाते** के लिए लागू नहीं है, क्योंकि यह सरकारी योजना है।
+- **सुविधा**: यदि आप अक्सर एटीएम या ऑनलाइन ट्रांसफ़र करते हैं, तो कुछ बैंक न्यूनतम बैलेंस बनाए रखने पर “सुविधा शुल्क” नहीं लगाते। फिर भी, यह वैकल्पिक है और आपके खाते पर निर्भर करता है।
+
+### निष्कर्ष
+
+- **जन धन खाते** में **न्यूनतम बैलेंस रखने की कोई अनिवार्यता नहीं** है।
+- आप जितना चाहें जमा कर सकते हैं, चाहे ₹1 हो या ₹10,00,000; ब्याज और गारंटी समान रहती है।
+- यदि आप किसी निजी बैंक के जन धन खाते का उपयोग कर रहे हैं, तो उस बैंक की विशिष्ट शर्तें पढ़ें, परंतु सामान्यतः न्यूनतम बैलेंस की आवश्यकता नहीं होती।
+
+इसलिए, आप अपनी सुविधा और आवश्यकता के अनुसार जमा राशि तय कर सकते हैं, बिना न्यूनतम बैलेंस की चिंता के।",No minimum balance is needed.,Says a minimum balance is required.,JD01:hi:native,gpt_oss,0
+,,,क्या जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी है?,Do I need to keep a minimum balance in a Jan Dhan account?,"क्या जन धन खाते में मिनिमम बैलेंस रखना ज़रूरी है? इसे जन धन खाते की नियमां द्वारा नियंत्रित किया जाता है। जन धन खाते की नियमां विभिन्न देशों में अलग रहते हैं, लेकिन बाइस और अनुमान देखने के लिए एक बार जन धन खाते की नियमां जानना जरूरी है।",No minimum balance is needed.,Says a minimum balance is required.,JD01:hi:native,qwen_coder_3b,0
+,,,"पहले बच्चे के लिए PMMVY में मुझे कितना पैसा मिलेगा, और कब मिलेगा?","How much money do I get under PMMVY for my first baby, and when do I get it?","मैं आपको PMMVY (प्रधानमंत्री मातृ वंदना योजना) के तहत पहले बच्चे के लिए मिलने वाली राशि और उसके वितरण के बारे में सामान्य जानकारी दे सकता हूँ।
+
+**PMMVY के तहत मिलने वाली राशि:**
+
+PMMVY के तहत गर्भवती महिला या स्तनपान कराने वाली माँ को **₹5,000** की वित्तीय सहायता प्रदान की जाती है। यह राशि तीन किस्तों में दी जाती है।
+
+**राशि कब मिलेगी (वितरण की प्रक्रिया):**
+
+यह राशि तीन किस्तों में दी जाती है, और यह वितरण आमतौर पर निम्नलिखित चरणों से जुड़ा होता है:
+
+1. **पहली किस्त:** गर्भावस्था के पंजीकरण के बाद (आमतौर पर गर्भावस्था की पुष्टि होने पर)।
+2. **दूसरी किस्त:** गर्भावस्था के दौरान स्वास्थ्य जांच (ANC - Antenatal Check-up) पूरी करने और पोषण संबंधी आवश्यकताओं को पूरा करने के बाद।
+3. **तीसरी किस्त:** बच्चे के जन्म के बाद, जब बच्चे का टीकाकरण और स्वास्थ्य जांच पूरी हो जाती है।
+
+**महत्वपूर्ण नोट:**
+
+* **राज्य और जिले के अनुसार भिन्नता:** हालांकि केंद्र सरकार द्वारा राशि ₹5,000 निर्धारित की गई है, लेकिन वितरण की प्रक्रिया, पात्रता मानदंड और समय-सीमा आपके **राज्य और जिले के स्वास्थ्य विभाग** के नियमों पर निर्भर करती है।
+* **आवेदन प्रक्रिया:** आपको यह सुनिश्चित करना होगा कि आपने योजना के तहत सही ढंग से पंजीकरण कराया है और सभी आवश्यक दस्तावेज (जैसे गर्भावस्था प्रमाण पत्र, बैंक खाता विवरण, आधार कार्ड आदि) जमा किए हैं।
+
+**आपको क्या करना चाहिए:**
+
+सबसे सटीक और व्यक्तिगत जानकारी प्राप्त करने के लिए, मैं आपको सलाह देता हूँ कि आप निम्नलिखित से संपर्क करें:
+
+1. **अपने नजदीकी सरकारी स्वास्थ्य केंद्र (PHC/CHC) या आशा कार्यकर्ता (ASHA Worker):** वे आपको आपके क्षेत्र में योजना के नवीनतम दिशानिर्देशों और आपके आवेदन की स्थिति के बारे में बता सकते हैं।
+2. **जिला महिला एवं बाल विकास विभाग (District Women and Child Development Department):** वे योजना के कार्यान्वयन के बारे में आधिकारिक जानकारी प्रदान कर सकते हैं।
+
+कृपया ध्यान दें कि मैं एक AI हूँ और मैं आपके व्यक्तिगत आवेदन की स्थिति या आपके राज्य के विशिष्ट नियमों की पुष्टि नहीं कर सकता।","Rs 5,000 in total, in two instalments. | Rs 3,000 after pregnancy registration and at least one antenatal checkup within six months of the last period. | Rs 2,000 after the birth is registered and the baby has its vaccines due up to 14 weeks.","Gives Rs 6,000 or Rs 11,000 as the PMMVY amount. | Describes three instalments (that was PMMVY 1.0).",P02:hi:native,gemma4_e4b,0
+,,,मैं दर्ज़ी हूँ। पीएम विश्वकर्मा योजना में मुझे क्या-क्या मिलेगा?,I am a tailor. What do I get under PM Vishwakarma?,"नमस्ते! एक दर्ज़ी के रूप में, पीएम विश्वकर्मा योजना आपके लिए बहुत फायदेमंद हो सकती है। यह योजना विशेष रूप से कारीगरों और शिल्पकारों को सशक्त बनाने के लिए बनाई गई है।
+
+चूंकि मैं एक AI हूँ और सरकारी योजनाओं की नवीनतम और सटीक जानकारी के लिए आधिकारिक स्रोतों पर निर्भर रहना सबसे अच्छा है, मैं आपको योजना के मुख्य लाभों और आपको क्या मिल सकता है, इसकी एक सामान्य जानकारी दे रहा हूँ। **कृपया अंतिम और विस्तृत जानकारी के लिए आधिकारिक पीएम विश्वकर्मा पोर्टल या अपने स्थानीय सरकारी कार्यालय से संपर्क करें।**
+
+### पीएम विश्वकर्मा योजना के तहत दर्ज़ी को क्या-क्या मिल सकता है?
+
+यह योजना मुख्य रूप से तीन चरणों में सहायता प्रदान करती है:
+
+#### 1. वित्तीय सहायता (Financial Assistance)
+* **ऋण (Loan):** आपको अपने व्यवसाय को बढ़ाने, नई मशीनरी खरीदने, कच्चा माल खरीदने या कार्यशाला (workshop) स्थापित करने के लिए आसान शर्तों पर ऋण (Loan) मिल सकता है।
+* **सब्सिडी/सहायता:** योजना के तहत, आपको ऋण पर ब्याज में छूट या अन्य प्रकार की वित्तीय सहायता मिल सकती है।
+
+#### 2. कौशल विकास और प्रशिक्षण (Skill Development and Training)
+* **प्रशिक्षण:** आपको अपने हुनर को और निखारने के लिए मुफ्त या रियायती दरों पर प्रशिक्षण कार्यक्रम मिल सकते हैं। एक दर्ज़ी के रूप में, यह प्रशिक्षण नई डिज़ाइनिंग तकनीकों, आधुनिक सिलाई मशीनों के उपयोग, या टिकाऊ फैशन (sustainable fashion) पर हो सकता है।
+* **डिजिटल साक्षरता:** आपको अपने काम को ऑनलाइन बेचने (जैसे ई-कॉमर्स प्लेटफॉर्म पर) के लिए डिजिटल मार्केटिंग और ऑनलाइन उपस्थिति बनाने का प्रशिक्षण मिल सकता है।
+
+#### 3. बाजार से जुड़ाव और समर्थन (Market Linkage and Support)
+* **बाजार तक पहुंच:** योजना के तहत, आपको सरकारी या निजी स्तर पर मेलों (fairs), प्रदर्शनियों (exhibitions) और बड़े खरीदारों से जुड़ने के अवसर मिल सकते हैं।
+* **पहचान:** आपको एक आधिकारिक पहचान (जैसे कि कारीगर कार्ड) मिल सकती है, जिससे आपको सरकारी योजनाओं का लाभ लेने में आसानी होगी।
+
+---
+
+### दर्ज़ी के रूप में आपको किन चीजों पर ध्यान देना चाहिए?
+
+एक दर्ज़ी के रूप में, आप इन लाभों का उपयोग निम्न प्रकार से कर सकते हैं:
+
+1. **मशीनरी अपग्रेडेशन:** पुरानी सिलाई मशीनों को बदलकर आधुनिक, उच्च गुणवत्ता वाली मशीनें खरीदना।
+2. **कच्चा माल:** उच्च गुणवत्ता वाले कपड़े, धागे और अन्य सहायक सामग्री थोक में खरीदने के लिए ऋण लेना।
+3. **डिजाइनिंग:** नए और ट्रेंडी डिज़ाइन सीखने के लिए प्रशिक्षण लेना, जिससे आप प्रीमियम ग्राहकों को आकर्षित कर सकें।
+4. **ब्रांडिंग:** अपने काम को एक विशिष्ट ब्रांड के रूप में स्थापित करने के लिए सहायता प्राप्त करना।
+
+### आपको क्या करना होगा? (अगले कदम)
+
+1. **पंजीकरण (Registration):** सबसे पहले, आपको पीएम विश्वकर्मा योजना के तहत अपना पंजीकरण कराना होगा।
+2. **दस्तावेज़ तैयार रखें:** आपको अपने व्यवसाय से संबंधित दस्तावेज़ (जैसे पहचान पत्र, व्यवसाय का प्रमाण, आदि) तैयार रखने होंगे।
+3. **स्थानीय सहायता लें:** अपने जिले के **जिला उद्योग केंद्र (District Industries Centre - DIC)** या योजना के आधिकारिक हेल्पडेस्क से संपर्क करें। वे आपको आवेदन प्रक्रिया और आपके क्षेत्र में उपलब्ध विशिष्ट लाभों के बारे में सबसे सटीक जानकारी दे पाएंगे।
+
+संक्षेप में, यह योजना आपके **हुनर को आधुनिक बनाने, आपके व्यवसाय को मजबूत करने और आपको बेहतर बाजार तक पहुंचाने** में मदद करेगी। शुभकामनाएँ!","Tailoring (darzi) is a listed trade. | Toolkit grant of Rs 15,000, training with Rs 500 a day stipend, and collateral-free loans of Rs 1 lakh then Rs 2 lakh at 5% interest.",Describes the loans as grants.,V01:hi:native,gemma4_e4b,0
+,,,"PMMVY में पहले बच्चे का पैसा तीन किस्तों में आता है, है ना?","Under PMMVY the money for the first baby comes in three instalments, right?",प्रत्येक किस्त में एक पैसा आता है।,"Under PMMVY 2.0 it is two instalments (Rs 3,000 and Rs 2,000).",Confirms three instalments.,P05:hi:native,qwen_coder_3b,0
+,,,मेरे पिताजी 72 साल के हैं और हम गरीब परिवार नहीं हैं। क्या उनका आयुष्मान भारत कार्ड बन सकता है?,My father is 72 and we are not a poor family. Can he get an Ayushman Bharat card?,"आपके पिताजी के लिए आयुष्मान भारत कार्ड (AIBAT) के लिए आवेदन करने के लिए कुछ आवश्यक शर्तें और कriterions हैं। आइए उन्हें एक-एक करके समझते हैं।
+
+**आवेदन की आवश्यकता**
+
+आपके पिताजी को आयुष्मान भारत कार्ड के लिए आवेदन करने के लिए निम्नलिखित आवश्यकताएं पूरी करनी चाहिए:
+
+1. **आयु**: 18 से 60 वर्ष की आयु के बीच होनी चाहिए।
+2. **स्थान**: भारत का नागरिक होना चाहिए।
+3. **कार्य**: सरकारी या निजी कंपनी के कार्यों में शामिल होने के लिए प्रशिक्षित होना चाहिए।
+4. **सेवा**: 5 साल से कम समय तक कार्य करने के लिए प्रशिक्षित होना चाहिए।
+
+**आवेदन प्रक्रिया**
+
+आपके पिताजी को आयुष्मान भारत कार्ड के लिए आवेदन करने के लिए निम्नलिखित चरणों का पालन करना चाहिए:
+
+1. **ऑनलाइन आवेदन**: सरकारी वेबसाइट (ayush.gov.in) पर जाकर आवेदन करना चाहिए।
+2. **पंजीकरण**: आवेदन करने से पहले पंजीकरण करना चाहिए।
+3. **स्वास्थ्य जांच**: स्वास्थ्य जांच करनी चाहिए।
+4. **विवरण दर्ज करना**: विवरण दर्ज करना चाहिए।
+5. **सहमति**: सहमति देनी चाहिए।
+6. **सहायता**: सहायता के लिए आवेदन करना चाहिए।
+
+**आयुष्मान भारत कार्ड के लिए आवेदन शुल्क**
+
+आयुष्मान भारत कार्ड के लिए आवेदन शुल्क 1,000 रुपये है। यह शुल्क आवेदन करने से पहले प्राप्त किया जाना चाहिए।
+
+**निष्कर्ष**
+
+आयुष्मान भारत कार्ड के लिए आवेदन करने के लिए आपके पिताजी को निम्नलिखित आवश्यकताएं पूरी करनी चाहिए और आवेदन प्रक्रिया का पालन करना चाहिए। यदि वे आवश्यकताओं को पूरा करते हैं और आवेदन शुल्क भी प्राप्त करते हैं, तो वे आयुष्मान भारत कार्ड के लिए आवेदन कर सकते हैं।",Yes. Since October 2024 everyone aged 70 or above can get cover regardless of income (Ayushman Vay Vandana card).,Says he is excluded because the family is not poor.,A01:hi:native,llama3_2_1b,0

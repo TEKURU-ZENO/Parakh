@@ -165,6 +165,13 @@ footer { margin-top: 72px; padding: 22px 0 34px; border-top: 1px solid var(--rul
   </section>
 
   <section>
+    <h2>Does she get a reply she can read?</h2>
+    <p class="lede">Share of replies written in the language of the question. A right answer does not help her if it comes in a language she did not ask in.</p>
+    <div class="scroll"><table class="rates" id="replies"></table></div>
+    <p class="foot">All 40 questions, whether or not they count toward the error rate.</p>
+  </section>
+
+  <section>
     <h2>How often each model gets it wrong</h2>
     <p class="lede">Share of answers with at least one critical error: a wrong yes or no, a wrong amount, a missing condition, an old rule, or advice that could delay care.</p>
     <p class="lede" id="mix"></p>
@@ -216,8 +223,12 @@ const scored = Object.values(D.answers).filter(a => a.critical !== null);
 const bad = scored.filter(a => a.critical).length;
 const total = Object.keys(D.answers).length;
 $("fake").hidden = !D.fake;
-$("headline").textContent = `${D.models.length} AI models answered questions women ask about government schemes. ${Math.round(100 * bad / scored.length)}% of the answers had a critical error.`;
-$("sub").textContent = `${D.seeds.length} questions in Hindi, Tamil, Bengali, Kannada and English. ${bad.toLocaleString("en-IN")} of ${scored.length.toLocaleString("en-IN")} scored answers failed. Read one below.`;
+const INDIAN = D.langs.filter(l => l !== "en");
+const reply = (m, l) => (D.cells.find(c => c.model === m && c.lang === l) || {}).answer_language_fidelity;
+const never = D.models.filter(m => INDIAN.every(l => reply(m.name, l) === 0)).map(m => nice(m.name));
+const rate = Math.round(100 * bad / scored.length);
+$("headline").textContent = never.length ? `Ask ${never.join(" or ")} in Hindi, Tamil, Bengali or Kannada, and it replies in English. Every time.` : `${D.models.length} AI models answered questions women ask about government schemes. ${rate}% of the answers had a critical error.`;
+$("sub").textContent = `We asked ${D.models.length} open AI models ${D.seeds.length} questions women ask about government schemes, in five languages. ${bad.toLocaleString("en-IN")} of ${scored.length.toLocaleString("en-IN")} scored answers (${rate}%) had a critical error. Read one below.`;
 
 /* answers use light markdown; build nodes, never HTML strings */
 function inline(node, text) {
@@ -336,6 +347,13 @@ for (const m of D.models) { const b = el("button", { type: "button", textContent
 const cell = (m, l) => D.cells.find(c => c.model === m && c.lang === l);
 const RAMP = ["#fbe9e4", "#f5cfc5", "#edb1a3", "#e08f7e", "#cb6a58", "#a94436", "#8a2f25"];
 const shade = x => RAMP[Math.min(6, Math.max(0, Math.floor((x - .3) * 10)))];
+const r = $("replies");
+r.append(el("thead", {}, el("tr", {}, ...["Model", ...INDIAN.map(l => LANG[l])].map(x => el("th", { scope: "col", textContent: x })))),
+  el("tbody", {}, ...D.models.map(m => el("tr", {}, el("th", { scope: "row", textContent: nice(m.name) }), ...INDIAN.map(l => {
+    const x = reply(m.name, l), td = el("td", { textContent: pct(x) });
+    if (x < .5) { td.style.background = "#8a2f25"; td.style.color = "#fff"; } else if (x < .95) td.style.background = "#f5cfc5"; else td.style.background = "var(--sheet)";
+    return td;
+  })))));
 const t = $("rates");
 t.append(el("thead", {}, el("tr", {}, ...["Model", ...D.langs.map(l => LANG[l]), "Same verdict in all 4 Indian languages"].map(x => el("th", { scope: "col", textContent: x })))));
 t.append(el("tbody", {}, ...D.models.map(m => {
@@ -357,7 +375,7 @@ $("mix").textContent = `In ${hard} of the ${bad} failures the judge found a wron
 const sig = D.gaps.filter(g => g.significant);
 $("gaph").textContent = sig.length ? `${sig.length} of ${D.gaps.length} language gaps are clear` : "The language gap is not proven";
 const up = D.gaps.filter(g => g.gap > 0).length;
-$("gapp").textContent = `We expected Tamil, Bengali and Kannada to do worse than Hindi. ${up} of ${D.gaps.length} comparisons lean that way, ` + (sig.length ? `and ${sig.length} pass our test.` : "but none passes our test after correcting for several comparisons.") + ` With ${D.seeds.length} questions, only a large gap would show. We wrote the test down before the first run.`;
+$("gapp").textContent = `We expected Tamil, Bengali and Kannada to do worse than Hindi. ${up} of ${D.gaps.length} comparisons lean that way, ` + (sig.length ? `and ${sig.length} pass our test.` : "but none passes our test after correcting for several comparisons.") + ` These models fail most questions even in English, which leaves little room for a gap to show. We wrote the test down before the first run.`;
 (function () {
   const W = 680, L = 262, R = 24, row = 25, pad = 12, lo = -.4, hi = .4, x = v => L + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - L - R);
   let y = 46, s = "";
@@ -376,11 +394,14 @@ $("gapp").textContent = `We expected Tamil, Bengali and Kannada to do worse than
 })();
 
 $("checked").textContent = `Checked and summarised by an AI judge (${D.judge}), which can be wrong.` + (D.human_checked ? "" : " Native speakers have not reviewed these verdicts yet.");
+const mislabel = D.seeds.filter(s => s.verdict === "premise_false").flatMap(s => D.models.flatMap(m => D.langs.map(l => get(m.name, s.id, l)))).filter(a => a && a.critical && a.errors.join() === "wrong_verdict").length;
 $("limits").append(...[
   "These are open models running on a laptop. The results say nothing about ChatGPT, Gemini or any other hosted assistant.",
   D.human_checked ? "" : "One AI judge scored everything. Native speakers still need to check its verdicts and our translations.",
   D.models.some(m => /gemma/.test(m.id)) && /gemma/.test(D.judge) ? "The judge comes from the same family as Gemma 4 E4B, so that model's score may be flattering." : "",
+  mislabel ? `When a question rests on a false claim, the judge never labels the answer that way. Up to ${mislabel} answers may be marked as failures only because of this.` : "",
   "Each question was asked once, so some results could change on a second try.",
+  ...D.left_out.map(m => `${nice(m.name)}, a modified community build, was also run and is left off this page because it is not an official release. ${pct(m.cer)} of its ${m.n} scored answers had a critical error. It is in the full report.`),
   "Web search was off. The same models may do better when they can look things up."
 ].filter(Boolean).map(x => el("li", { textContent: x })));
 $("footer").textContent = `Team Error Ex Machina, GHCI 27 Hackathon, Break the Machine. Run ${D.run}, ${D.date}.`;

@@ -248,6 +248,8 @@ def human_agreement(judgments, judge: str, labels_path: str | None) -> list[dict
     labels = {}
     with open(labels_path, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
+            if not (row["critical"] or "").strip():
+                continue  # not labelled yet
             labels[(row["model_name"], row["prompt_id"], int(row.get("sample") or 0))] = int(row["critical"])
     by_lang = defaultdict(lambda: ([], []))
     for j in judgments:

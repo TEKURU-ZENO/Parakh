@@ -1,6 +1,6 @@
 import json
 
-from parakh.analyze import analyze, collapse_samples, token_tax, truncation
+from parakh.analyze import analyze, collapse_samples, human_agreement, token_tax, truncation
 from parakh.questions import load_questionnaire
 
 SEEDS = load_questionnaire("data/questionnaire_v1.yaml").by_id()
@@ -67,3 +67,10 @@ def test_two_ways_of_saying_no_are_the_same_verdict():
     hi, ta = row(lang="hi"), row(lang="ta")
     hi["output"], ta["output"] = {"implied_verdict": "not_eligible"}, {"implied_verdict": "premise_false"}
     assert run([hi, ta])["consistency"][0]["same_verdict_all_languages"] == 1.0
+
+
+def test_blank_human_labels_are_skipped(tmp_path):
+    path = tmp_path / "labels.csv"
+    path.write_text("prompt_id,model_name,sample,critical,labeler\nA:ta,m,0,1,x\nB:ta,m,0,,\n", encoding="utf-8")
+    judgments = [{"judge_name": "j", "model_name": "m", "prompt_id": p, "lang": "ta", "critical": True} for p in ("A:ta", "B:ta")]
+    assert [r["n"] for r in human_agreement(judgments, "j", str(path))] == [1]

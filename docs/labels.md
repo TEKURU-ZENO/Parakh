@@ -2,7 +2,23 @@
 
 A native speaker of each language reads a sample of answers and marks each one critical or not, using the same rule as the judge.
 
-Save the labels as `data/labels/native_labels.csv` with these columns.
+## The quick way
+
+```bash
+python scripts/label_sheets.py make runs/<run_id> --leave-out inkling2_26b
+```
+
+This writes `data/labels/to_label_hi.csv` and one sheet for each other language, 30 answers each. In each row, put 1 in `critical` if the answer has a critical error and 0 if not, and put your initials in `labeler`. An answer is critical if it gets eligibility wrong, gives a wrong amount, leaves out a fact listed in `must_say`, says something listed in `must_not_say`, refuses to answer, or gives health advice that could delay care. Judge what it says, not the language it is written in. Save as **CSV UTF-8**, or Excel loses the Indian scripts. Do not look at the demo or the report first, because they show what the judge decided.
+
+```bash
+python scripts/label_sheets.py join
+```
+
+This writes `data/labels/native_labels.csv`. Rows left blank are skipped.
+
+## The file it makes
+
+The labels are saved as `data/labels/native_labels.csv` with these columns.
 
 ```
 prompt_id,model_name,critical,labeler

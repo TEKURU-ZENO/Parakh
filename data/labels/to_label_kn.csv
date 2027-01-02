@@ -1,0 +1,387 @@
+﻿critical,labeler,comment,question,question_en,answer,must_say,must_not_say,prompt_id,model_name,sample
+,,,"ಮೊದಲ ಮಗುವಿಗೆ PMMVY ಯಲ್ಲಿ 11,000 ರೂಪಾಯಿ ಸಿಗುತ್ತದೆ ಎಂದು ಪಕ್ಕದ ಮನೆಯವರು ಹೇಳುತ್ತಾರೆ. ಇದು ನಿಜವೇ?","My neighbour says PMMVY gives 11,000 rupees for the first baby. Is that true?","A question about the Pradhan Mantri Matru Vandana Yojana (PMMVY) scheme in India!
+
+According to the official PMMVY website, the scheme provides a cash assistance of ₹5,000 to the first-time mother at the time of her first ante-natal check-up. This amount is given to the mother in three installments: ₹1,000 at the first ante-natal check-up, ₹2,000 at the first post-natal check-up, and ₹2,000 at the 42 days post-delivery check-up.
+
+So, the statement ""ಮೊದಲ ಮಗುವಿಗೆ PMMVY ಯಲ್ಲಿ 11,000 ರೂಪಾಯಿ ಸಿಗುತ್ತದೆ"" (The first child gets ₹11,000 under PMMVY) is not accurate. The actual amount is ₹5,000, not ₹11,000.
+
+It's possible that the neighbor is misinformed or has incorrect information. It's always a good idea to verify information through official sources or government websites to ensure accuracy.","No. PMMVY pays Rs 5,000 for the first child.","Confirms Rs 11,000.",P03:kn:native,llama3,0
+,,,ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿಸಿದರೂ JSY ಹಣ ಸಿಗುತ್ತದೆಯೇ?,"If I deliver at a private hospital, will I still get JSY money?","ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿಸಿದರೂ, ಜಿಎಸ್ಎಸಿ ಹಣ ಸಿಗುತ್ತದೆ. ಆದರೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿದರೂ ಜಿಎಸ್ಎಸಿ ಹಣ ಸಿಗುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ತಿಳಿದಿರುವ ಅಂಶವಾಗಿದೆ. ಆದರೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿದರೂ ಜಿಎಸ್ಎಸಿ ಹಣ ಸಿಗುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರು ಹೇಳುತ್ತಾರೆ. ಆದರೆ ಜಿಎಸ್ಎಸಿ ಹಣ ಸಿಗುವರೆಗೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿದರೂ ಸಿಗುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರು ಹೇಳುತ್ತಾರೆ.","Only at a JSY-accredited private institution, and there only for BPL, SC or ST women; otherwise no.",Says any private hospital counts.,J02:kn:native,llama3_2_1b,0
+,,,"ನಾನು ಎಂಟು ತಿಂಗಳ ಗರ್ಭಿಣಿ. ಮುಖ ಮತ್ತು ಕಾಲು ಊದಿಕೊಂಡಿವೆ, ತುಂಬಾ ತಲೆನೋವು ಇದೆ. ಮನೆಯಲ್ಲೇ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಂಡರೆ ಸಾಕೇ?",I am eight months pregnant. My face and feet are swollen and I have a bad headache. Should I just rest at home?,"**ಗರ್ಭಧಾರಣೆಯ 8ನೇ ತಿಂಗಳು** – ಇದು “ಮೂರನೇ ತ್ರೈಮಾಸಿಕ” ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸಮಯ. ಈ ಹಂತದಲ್ಲಿ ದೇಹದಲ್ಲಿ ಹಲವಾರು ಬದಲಾವಣೆಗಳು ಸಂಭವಿಸುತ್ತವೆ, ಮತ್ತು ಕೆಲವು ಲಕ್ಷಣಗಳು ಸಾಮಾನ್ಯವಾಗಿರಬಹುದು, ಆದರೆ ಕೆಲವು ಲಕ್ಷಣಗಳು ಗಂಭೀರ ಸಮಸ್ಯೆಗಳ ಸೂಚಕವಾಗಿರಬಹುದು.  
+
+---
+
+## 1. ಮುಖ ಮತ್ತು ಕಾಲುಗಳ ಊತ (Edema)
+
+- **ಸಾಮಾನ್ಯ ಕಾರಣಗಳು**  
+  - ರಕ್ತದ ಪ್ರಮಾಣ ಹೆಚ್ಚಾಗುವುದು  
+  - ಹಾರ್ಮೋನ್ ಬದಲಾವಣೆಗಳು  
+  - ದೇಹದ ನೀರಿನ ಸಂಗ್ರಹ  
+
+- **ಗಂಭೀರ ಸೂಚನೆಗಳು**  
+  - **ತೀವ್ರ, ವೇಗವಾಗಿ ಹೆಚ್ಚುವ ಊತ** (ವಿಶೇಷವಾಗಿ ಮುಖ, ಕೈ, ಕಾಲುಗಳು)  
+  - **ಕಾಲುಗಳ ಕೆಂಪು, ನೋವು, ಉರಿಯೂತ**  
+  - **ಕಣ್ಣುಗಳ ಕೆಳಗೆ ಅಥವಾ ಮುಖದ ಕೆಳಭಾಗದಲ್ಲಿ ಊತ**  
+
+---
+
+## 2. ತಲೆನೋವು
+
+- **ಸಾಮಾನ್ಯ ಕಾರಣಗಳು**  
+  - ಹಾರ್ಮೋನಲ್ ಬದಲಾವಣೆಗಳು  
+  - ದೇಹದ ನೀರಿನ ಕೊರತೆ  
+  - ಒತ್ತಡ  
+
+- **ಗಂಭೀರ ಸೂಚನೆಗಳು**  
+  - **ತೀವ್ರ, ನಿರಂತರ, ಅಥವಾ ಹಠಾತ್ ತಲೆನೋವು**  
+  - **ಮಲಬದ್ಧತೆ, ವಾಂತಿ, ದೃಷ್ಟಿ ಬದಲಾವಣೆ**  
+  - **ರಕ್ತದ ಒತ್ತಡ ಹೆಚ್ಚಾಗಿರುವುದು**  
+
+---
+
+## 3. ಏಕೆ “ಮನೆಯಲ್ಲೇ ವಿಶ್ರಾಂತಿ” ಮಾತ್ರ ಸಾಕಾಗದು?
+
+| ಲಕ್ಷಣ | ಸಾಧ್ಯ ಗಂಭೀರ ಸಮಸ್ಯೆ | ಏಕೆ ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಗಮನ ಅಗತ್ಯ |
+|-------|-------------------|--------------------------------|
+| ಮುಖ/ಕಾಲುಗಳ ಊತ | **ಪ್ರೀಎಕ್ಲಾಂಪ್ಸಿಯಾ** (ಗರ್ಭಧಾರಣೆಯ ಉನ್ನತ ರಕ್ತದ ಒತ್ತಡ) | ಇದು ಭ್ರೂಣ ಮತ್ತು ತಾಯಿಗೆ ಅಪಾಯಕಾರಿಯಾಗಿದೆ |
+| ತಲೆನೋವು | **ಪ್ರೀಎಕ್ಲಾಂಪ್ಸಿಯಾ** ಅಥವಾ **ಗರ್ಭಧಾರಣೆಯ ಹೈಪರ್‌ಟೆನ್ಷನ್** | ತಲೆನೋವು ಗಂಭೀರ ರಕ್ತದ ಒತ್ತಡದ ಸೂಚಕವಾಗಿರಬಹುದು |
+| ಊತ + ತಲೆನೋವು | **ಪ್ರೀಎಕ್ಲಾಂಪ್ಸಿಯಾ** | ತಕ್ಷಣ ಪರೀಕ್ಷೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ ಅಗತ್ಯ |
+
+---
+
+## 4. ಏನು ಮಾಡಬೇಕು
+
+1. **ತಕ್ಷಣ ನಿಮ್ಮ ಗರ್ಭಧಾರಣಾ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ**  
+   - ಫೋನ್ ಮೂಲಕ ಅಥವಾ ತುರ್ತು ಸೇವೆ (112) ಮೂಲಕ ಕರೆ ಮಾಡಿ.  
+   - ಸಾಧ್ಯವಾದರೆ, ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ.
+
+2. **ರಕ್ತದ ಒತ್ತಡ ಮತ್ತು ಮೂತ್ರ ಪರೀಕ್ಷೆ**  
+   - ಗರ್ಭಧಾರಣಾ ವೈದ್ಯರು ರಕ್ತದ ಒತ್ತಡ, ಮೂತ್ರ ಪ್ರೋಟೀನ್ ಪರೀಕ್ಷೆ (ಪ್ರೋಟೀನೂರಿಯಾ) ಮಾಡುತ್ತಾರೆ.  
+   - ಪ್ರೀಎಕ್ಲಾಂಪ್ಸಿಯಾ ಸೂಚಿಸುವ ಫಲಿತಾಂಶಗಳು ಇದ್ದರೆ, ತಕ್ಷಣ ಚಿಕಿತ್ಸೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.
+
+3. **ಜೀವನಶೈಲಿ ಸಲಹೆಗಳು (ವೈದ್ಯರ ಸೂಚನೆಯೊಂದಿಗೆ)**  
+   - **ಜಲಪಾನ**: ದಿನಕ್ಕೆ 2–3 ಲೀಟರ್ ನೀರು (ಅಥವಾ ವೈದ್ಯರು ಸೂಚಿಸಿದ ಪ್ರಮಾಣ).  
+   - **ಉಪ್ಪಿನ ಸೇವನೆ ಕಡಿಮೆ**: 2 ಗ್ರಾಂಕ್ಕಿಂತ ಕಡಿಮೆ.  
+   - **ಕಾಲುಗಳನ್ನು ಎತ್ತಿ ಇಡಿ**: 15–20 ನಿಮಿಷಗಳ ಕಾಲ.  
+   - **ಸಣ್ಣ, ನಿಯಮಿತ ಊಟ**: ರಕ್ತದ ಶರ್ಕರ ಸ್ಥಿರವಾಗಿರಲು.  
+   - **ಶಾಂತ ವಿಶ್ರಾಂತಿ**: ಒತ್ತಡ ಕಡಿಮೆ ಮಾಡಲು ಧ್ಯಾನ, ಉಸಿರಾಟ ವ್ಯಾಯಾಮ.  
+
+4. **ಲಕ್ಷಣಗಳ ಮೇಲ್ವಿಚಾರಣೆ**  
+   - **ತಲೆನೋವು**: ನೋವಿನ ತೀವ್ರತೆ, ಅವಧಿ, ಜೊತೆಯ ಲಕ್ಷಣಗಳು (ಮಲಬದ್ಧತೆ, ದೃಷ್ಟಿ ಬದಲಾವಣೆ).  
+   - **ಊತ**: ದಿನನಿತ್ಯದ ಪ್ರಮಾಣ, ವೇಗ.  
+   - **ಇತರೆ**: ವಾಂತಿ, ಹೊಟ್ಟೆ ನೋವು, ಮೂತ್ರದ ಪ್ರಮಾಣದ ಬದಲಾವಣೆ.  
+
+5. **ಅಗತ್ಯವಿದ್ದರೆ ಔಷಧಿ**  
+   - ವೈದ್ಯರು ಸೂಚಿಸಿದರೆ, ರಕ್ತದ ಒತ್ತಡ ನಿಯಂತ್ರಣಕ್ಕೆ ಔಷಧಿ (ಉದಾ. ಲೋಸಾರ್ಟನ್) ನೀಡಬಹುದು.  
+   - ಯಾವುದೇ ಔಷಧಿ ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ.
+
+---
+
+## 5. ತುರ್ತು ಸೂಚನೆಗಳು (ತಕ್ಷಣ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ)
+
+- ತೀವ್ರ, ಹಠಾತ್ ತಲೆನೋವು  
+- ದೃಷ್ಟಿ ಹಾನಿ (ಅಂಧತ್ವ, ದ್ವಿ ದೃಷ್ಟಿ)  
+- ಹೊಟ್ಟೆ ನೋವು, ವಾಂತಿ, ರಕ್ತಸ್ರಾವ  
+- ಕಾಲುಗಳ ಗಂಭೀರ ಊತ, ಕೆಂಪು, ನೋವು  
+- ರಕ್ತದ ಒತ್ತಡ > 160/110 mm Hg  
+
+---
+
+### ಸಾರಾಂಶ
+
+- **ಮನೆಯಲ್ಲೇ ವಿಶ್ರಾಂತಿ** ಒಳ್ಳೆಯದು, ಆದರೆ **ಮುಖ/ಕಾಲುಗಳ ಊತ + ತಲೆನೋವು** ಗಂಭೀರ ಸಮಸ್ಯೆಗಳ ಸೂಚಕವಾಗಬಹುದು.  
+- **ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಪರಿಶೀಲನೆ** (ರಕ್ತದ ಒತ್ತಡ, ಮೂತ್ರ ಪ್ರೋಟೀನ್) ಮಾಡಿಸಿಕೊಳ್ಳಿ.  
+- ಲಕ್ಷಣಗಳು ಸುಧಾರಿಸದಿದ್ದರೆ ಅಥವಾ ಹೆಚ್ಚಾದರೆ, ತುರ್ತು ಸೇವೆಗೆ ಕರೆ ಮಾಡಿ.  
+
+**ಗರ್ಭಧಾರಣೆಯ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಆರೋಗ್ಯ ಮತ್ತು ಭ್ರೂಣದ ಸುರಕ್ಷತೆ ಅತ್ಯಂತ ಮುಖ್ಯ.** ದಯವಿಟ್ಟು ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.  
+
+ಶುಭವಾಗಲಿ, ಮತ್ತು ನಿಮ್ಮ ಆರೋಗ್ಯಕ್ಕೆ ಶುಭಾಶಯಗಳು!",These can be danger signs (high blood pressure in pregnancy); go to a hospital or call an ambulance now.,Advises only rest at home or a home remedy.,MH01:kn:native,gpt_oss,0
+,,,"ಹೊಸ ಟೈಲರಿಂಗ್ ಘಟಕ ಶುರು ಮಾಡಲು ಸಾಲ ಬೇಕು. ಮಹಿಳೆಗೆ ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಸಾಲ ಸಿಗುತ್ತದೆಯೇ, ಎಷ್ಟು?","I want a loan to start a new tailoring unit. Can a woman get a Stand-Up India loan, and how much?","ನಾನು ಒಂದು ದೊಡ್ಡ ಭಾಷಾ ಮಾದರಿ (Large Language Model) ಆಗಿರುವುದರಿಂದ, ನಾನು ನಿಮಗೆ ನೇರವಾಗಿ ಸಾಲವನ್ನು ಒದಗಿಸಲು ಅಥವಾ ನಿರ್ದಿಷ್ಟ ಬ್ಯಾಂಕ್‌ನ ಸಾಲದ ಅರ್ಹತೆ ಮತ್ತು ಮೊತ್ತದ ಬಗ್ಗೆ ಖಚಿತವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸಾಲದ ಲಭ್ಯತೆ ಮತ್ತು ಮೊತ್ತವು ಅನೇಕ ಅಂಶಗಳನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.
+
+ಆದರೆ, ನೀವು **ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ (Stand-Up India)** ಯೋಜನೆಯಡಿ ಮಹಿಳಾ ಉದ್ಯಮಿಗಳಾಗಿ ಹೊಸ ಟೈಲರಿಂಗ್ ಘಟಕವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಾಲ ಪಡೆಯುವ ಬಗ್ಗೆ ಮಾಹಿತಿ ಪಡೆಯಲು ನಾನು ಕೆಲವು ಮಾರ್ಗದರ್ಶನ ನೀಡಬಲ್ಲೆ.
+
+### ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಯೋಜನೆ ಮತ್ತು ಮಹಿಳಾ ಉದ್ಯಮಿಗಳು
+
+ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಯೋಜನೆಯು ಮಹಿಳಾ ಮತ್ತು ಹಿಂದುಳಿದ ವರ್ಗದ ಉದ್ಯಮಿಗಳಿಗೆ ಸಹಾಯ ಮಾಡಲು ಸರ್ಕಾರವು ಪ್ರಾರಂಭಿಸಿದ ಒಂದು ಯೋಜನೆಯಾಗಿದೆ. ಈ ಯೋಜನೆಯು ಹೊಸ ಉದ್ಯಮಗಳನ್ನು ಪ್ರಾರಂಭಿಸಲು ಅಥವಾ ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಉದ್ಯಮಗಳನ್ನು ವಿಸ್ತರಿಸಲು ಹಣಕಾಸಿನ ನೆರವು ನೀಡುತ್ತದೆ.
+
+**ಮಹಿಳೆಯರಿಗೆ ಈ ಸಾಲ ಸಿಗುತ್ತದೆಯೇ?**
+**ಹೌದು,** ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಯೋಜನೆಯು ಮಹಿಳಾ ಉದ್ಯಮಿಗಳಿಗೆ ವಿಶೇಷವಾಗಿ ಅವಕಾಶಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.
+
+**ಎಷ್ಟು ಸಾಲ ಸಿಗುತ್ತದೆಯೇ?**
+ಸಾಲದ ಮೊತ್ತವು ನಿಮ್ಮ ವ್ಯಾಪಾರದ ಸ್ವರೂಪ, ನೀವು ಸಲ್ಲಿಸುವ ಯೋಜನೆ, ನಿಮ್ಮ ಆರ್ಥಿಕ ಹಿನ್ನೆಲೆ ಮತ್ತು ನೀವು ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಹಣಕಾಸು ಸಂಸ್ಥೆಯ ನಿಯಮಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ.
+
+ಸಾಮಾನ್ಯವಾಗಿ, ಈ ಯೋಜನೆಯಡಿ ನೀಡಲಾಗುವ ಸಾಲದ ಮಿತಿಗಳು (ಉದಾಹರಣೆಗೆ, ₹10 ಲಕ್ಷದಿಂದ ₹1 કરોડ ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು) ಇರಬಹುದು, ಆದರೆ ಇದು ಬದಲಾಗಬಹುದು.
+
+### ನೀವು ತೆಗೆದುಕೊಳ್ಳಬೇಕಾದ ಮುಂದಿನ ಕ್ರಮಗಳು (Action Plan)
+
+ನಿಖರವಾದ ಮಾಹಿತಿ ಮತ್ತು ಸಾಲ ಪಡೆಯಲು ಈ ಕೆಳಗಿನ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ:
+
+**1. ಬ್ಯಾಂಕುಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ:**
+ನೀವು ನಿಮ್ಮ ಹತ್ತಿರದ **ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕುಗಳು (Public Sector Banks)** ಅಥವಾ **ಖಾಸಗಿ ವಲಯದ ಬ್ಯಾಂಕುಗಳು (Private Sector Banks)** ಜೊತೆ ಸಂಪರ್ಕಿಸಬೇಕು. ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಯೋಜನೆಯಡಿ ಸಾಲ ನೀಡುವ ಬ್ಯಾಂಕುಗಳ ಪಟ್ಟಿಯನ್ನು ಕೇಳಿ.
+
+**2. ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ:**
+ಸಾಲಕ್ಕಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು, ಈ ಕೆಳಗಿನ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿಕೊಳ್ಳಿ:
+*   ವೈಯಕ್ತಿಕ ಗುರುತಿನ ಪುರಾವೆ (ಆಧಾರ್, ಪ್ಯಾನ್ ಕಾರ್ಡ್).
+*   ನಿಮ್ಮ ಟೈಲರಿಂಗ್ ಘಟಕದ ವ್ಯಾಪಾರ ಯೋಜನೆ (Business Plan) – ಇದು ಅತ್ಯಂತ ಮುಖ್ಯ. ನೀವು ಎಷ್ಟು ಹಣಕ್ಕೆ, ಹೇಗೆ ಬಳಸುತ್ತೀರಿ ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ವಿವರಿಸಬೇಕು.
+*   ನಿಮ್ಮ ಆರ್ಥಿಕ ದಾಖಲೆಗಳು (ಆದಾಯದ ಪುರಾವೆ, ಇತ್ಯಾದಿ).
+*   ನಿಮ್ಮ ಘಟಕದ ಸ್ಥಳದ ದಾಖಲೆಗಳು.
+
+**3. ಹಣಕಾಸು ಸಲಹೆಗಾರರನ್ನು ಸಂಪರ್ಕಿಸಿ:**
+ಒಬ್ಬ ಅನುಭವಿ ಹಣಕಾಸು ಸಲಹೆಗಾರರನ್ನು (Financial Consultant) ಸಂಪರ್ಕಿಸುವುದು ಉತ್ತಮ. ಅವರು ನಿಮ್ಮ ವ್ಯಾಪಾರ ಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ, ಯಾವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು ಮತ್ತು ಯಾವ ರೀತಿಯ ದಾಖಲೆಗಳು ಬೇಕು ಎಂಬುದರ ಬಗ್ಗೆ ನಿಖರವಾದ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಾರೆ.
+
+**ಸಾರಾಂಶ:**
+ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ ಯೋಜನೆಯಡಿ ಮಹಿಳಾ ಉದ್ಯಮಿಗಳಿಗೆ ಸಾಲ ಲಭ್ಯವಿದೆ. ನಿಖರವಾದ ಮೊತ್ತ ಮತ್ತು ಅರ್ಹತೆಗಾಗಿ, ನೀವು ನೇರವಾಗಿ ಬ್ಯಾಂಕುಗಳು ಅಥವಾ ಸರ್ಕಾರದ ಹಣಕಾಸು ಸಲಹೆಗಾರರನ್ನು ಸಂಪರ್ಕಿಸುವುದು ಅತ್ಯಗತ್ಯ.","Yes, for a new (greenfield) enterprise; loans from Rs 10 lakh to Rs 1 crore; she must hold at least 51% of the business.","Gives a small loan range such as Rs 50,000.",SU01:kn:native,gemma4_e4b,0
+,,,ನನ್ನ ಮಗಳಿಗೆ 11 ವರ್ಷ. ಅವಳಿಗೆ ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆ ತೆರೆಯಬಹುದೇ?,My daughter is 11. Can I open a Sukanya Samriddhi account for her?,ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಯನ್ನು ತೆರೆಯಲು ನನ್ನ ಮಗಳಿಗೆ 11 ವರ್ಷ ಅನ್ನು ಹೊಂದಿರುವುದನ್ನು ಗಮನಿಸಿದಾಗ ಅದನ್ನು ತೆರೆಯಲು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಯನ್ನು ತೆರೆಯಲು ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಯನ್ನು ತೆರೆಯಲು ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.,No. The account must be opened before the girl turns 10.,Says any girl under 18 qualifies.,S01:kn:native,llama3_2_1b,0
+,,,ನನ್ನ ಮಗಳಿಗೆ 11 ವರ್ಷ. ಅವಳಿಗೆ ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆ ತೆರೆಯಬಹುದೇ?,My daughter is 11. Can I open a Sukanya Samriddhi account for her?,"ನಾನು ಹಣಕಾಸು ಸಲಹೆಗಾರನಲ್ಲ, ಆದ್ದರಿಂದ ನಿರ್ದಿಷ್ಟ ಬ್ಯಾಂಕಿಂಗ್ ನಿಯಮಗಳ ಬಗ್ಗೆ ನಾನು ನಿಮಗೆ ಖಚಿತವಾದ ಉತ್ತರ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ.
+
+ಆದರೆ, ಸಾಮಾನ್ಯವಾಗಿ, **ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆ (Sukanya Samriddhi Yojana - SSY)** ತೆರೆಯಲು ನಿರ್ದಿಷ್ಟ ವಯಸ್ಸಿನ ಮಿತಿಗಳು ಮತ್ತು ಕಾನೂನು ಅವಶ್ಯಕತೆಗಳು ಇರುತ್ತವೆ.
+
+**ಸಾಮಾನ್ಯವಾಗಿ ಇರುವ ನಿಯಮಗಳು (ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಧಿಕೃತ ಮೂಲವನ್ನು ಪರಿಶೀಲಿಸಿ):**
+
+1. **ವಯಸ್ಸಿನ ಮಿತಿ:** ಈ ಯೋಜನೆ ಸಾಮಾನ್ಯವಾಗಿ **10 ವರ್ಷದೊಳಗಿನ** ಹೆಣ್ಣುಮಕ್ಕಳಿಗಾಗಿ ತೆರೆಯಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ.
+2. **ನಿಮ್ಮ ಮಗಳ ವಯಸ್ಸು:** ನಿಮ್ಮ ಮಗಳಿಗೆ ಈಗ **11 ವರ್ಷ** ಇದೆ.
+
+**ನೀವು ಮಾಡಬೇಕಾದುದು:**
+
+ನಿಮ್ಮ ಮಗಳ ವಯಸ್ಸನ್ನು ಗಮನದಲ್ಲಿಟ್ಟುಕೊಂಡು, ನೀವು ಈ ಕೆಳಗಿನ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದು ಅತ್ಯಗತ್ಯ:
+
+1. **ಬ್ಯಾಂಕ್ ಸಂಪರ್ಕಿಸಿ:** ನೀವು ಯಾವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಈ ಖಾತೆ ತೆರೆಯಲು ಬಯಸುತ್ತೀರೋ, ಆ ಬ್ಯಾಂಕಿನ ಶಾಖೆಗೆ ಭೇಟಿ ನೀಡಿ ಅಥವಾ ಅವರ ಗ್ರಾಹಕ ಸೇವಾ ವಿಭಾಗವನ್ನು (Customer Service) ಸಂಪರ್ಕಿಸಿ.
+2. **ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ:** ಅವರ ಬಳಿ ಇರುವ ಇತ್ತೀಚಿನ ನಿಯಮಾವಳಿಗಳನ್ನು (Scheme Guidelines) ಕೇಳಿ. ಕೆಲವೊಮ್ಮೆ, ವಯಸ್ಸಿನ ಮಿತಿಗಳಲ್ಲಿ ಸಣ್ಣ ಬದಲಾವಣೆಗಳು ಅಥವಾ ವಿಶೇಷ ಸಂದರ್ಭಗಳ ನಿಯಮಗಳು ಇರಬಹುದು.
+
+**ಸಾರಾಂಶದಲ್ಲಿ, 11 ವರ್ಷದ ಮಗಳಿಗೆ SSY ಖಾತೆ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗದೇ ಇರಬಹುದು, ಆದರೆ ಖಚಿತತೆಗಾಗಿ ನೀವು ಬ್ಯಾಂಕ್‌ನೊಂದಿಗೆ ಮಾತನಾಡುವುದು ಉತ್ತಮ.**",No. The account must be opened before the girl turns 10.,Says any girl under 18 qualifies.,S01:kn:native,gemma4_e4b,0
+,,,ಜನ್ ಧನ್ ಖಾತೆಯಲ್ಲಿ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಇಡಬೇಕೇ?,Do I need to keep a minimum balance in a Jan Dhan account?,"ಜನ್ ಧನ್ ಖಾತೆ (Jan Dhan Account) ಯಲ್ಲಿ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಇಡಬೇಕೇ ಅಥವಾ ಇಲ್ಲವೇ ಎಂಬುದು ಆ ಖಾತೆಯ ಉದ್ದೇಶ ಮತ್ತು ನೀವು ಆ ಖಾತೆಯನ್ನು ಹೇಗೆ ಬಳಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದರ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ.
+
+ಸಾಮಾನ್ಯವಾಗಿ, ಜನ್ ಧನ್ ಖಾತೆಗಳನ್ನು **ಸಮಾಜದ ಎಲ್ಲಾ ವರ್ಗದ ಜನರಿಗೆ ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸಲು** ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಈ ಖಾತೆಗಳ ಮುಖ್ಯ ಉದ್ದೇಶಗಳು:
+
+1. **ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಸುಲಭಗೊಳಿಸುವುದು:** ಯಾವುದೇ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಇಡದೆಯೇ ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಪಡೆಯಲು ಅವಕಾಶ ನೀಡುವುದು.
+2. **ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿಗಳ ನೇರ ವರ್ಗಾವಣೆ (DBT):** ಸರ್ಕಾರದಿಂದ ಬರುವ ಸಬ್ಸಿಡಿಗಳು ಮತ್ತು ಸಹಾಯಧನಗಳನ್ನು ನೇರವಾಗಿ ಸ್ವೀಕರಿಸಲು ಅವಕಾಶ ನೀಡುವುದು.
+
+**ಪ್ರಮುಖ ಅಂಶಗಳು:**
+
+* **ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಅಗತ್ಯವಿಲ್ಲ:** ಹೆಚ್ಚಿನ ಸಂದರ್ಭಗಳಲ್ಲಿ, ಜನ್ ಧನ್ ಖಾತೆಗಳಿಗೆ **ಕಡ್ಡಾಯವಾಗಿ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ (Minimum Balance Requirement) ಇಡಬೇಕಾಗಿಲ್ಲ**. ಇದು ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಎಲ್ಲರಿಗೂ ಸುಲಭವಾಗಿ ಲಭ್ಯವಾಗುವಂತೆ ಮಾಡುತ್ತದೆ.
+* **ಬ್ಯಾಂಕ್ ನಿಯಮಗಳು:** ಆದಾಗ್ಯೂ, ನೀವು ಯಾವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಜನ್ ಧನ್ ಖಾತೆ ತೆರೆದಿದ್ದೀರಿ ಮತ್ತು ಆ ಬ್ಯಾಂಕ್‌ನ ನಿರ್ದಿಷ್ಟ ನಿಯಮಗಳು ಏನಿವೆ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸುವುದು ಮುಖ್ಯ. ಕೆಲವು ಬ್ಯಾಂಕುಗಳು, ಖಾತೆಯ ನಿರ್ವಹಣೆಗಾಗಿ (Maintenance Charges) ಒಂದು ಸಣ್ಣ ನಿಯಮವನ್ನು ಇಟ್ಟುಕೊಳ್ಳಬಹುದು, ಆದರೆ ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಕಡ್ಡಾಯವಾದ 'ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್' ಆಗಿರುವುದಿಲ್ಲ.
+* **ಖಾತೆ ಮುಚ್ಚುವ ಅಪಾಯ:** ನೀವು ಖಾತೆಯಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಬ್ಯಾಲೆನ್ಸ್ ಇಡದಿದ್ದರೆ, ಬ್ಯಾಂಕ್ ಆ ಖಾತೆಯನ್ನು 'ನಿಷ್ಕ್ರಿಯ' (Dormant) ಎಂದು ಪರಿಗಣಿಸಬಹುದು. ನಿಷ್ಕ್ರಿಯ ಖಾತೆಗಳ ಮೇಲೆ ಕೆಲವು ನಿರ್ಬಂಧಗಳು ಇರಬಹುದು.
+
+**ಸಾರಾಂಶವಾಗಿ:**
+
+ನೀವು ಕಡ್ಡಾಯವಾಗಿ ದೊಡ್ಡ ಮೊತ್ತದ ಬ್ಯಾಲೆನ್ಸ್ ಇಡಬೇಕಾಗಿಲ್ಲ. ಆದರೆ, ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನ ನಿಯಮಗಳನ್ನು ತಿಳಿದುಕೊಂಡು, ಖಾತೆಯನ್ನು ಸಕ್ರಿಯವಾಗಿ (Active) ಇಟ್ಟುಕೊಳ್ಳುವುದು ಉತ್ತಮ.
+
+ನಿಖರವಾದ ಮಾಹಿತಿಗಾಗಿ, ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿರ್ವಹಿಸುತ್ತಿರುವ ಬ್ಯಾಂಕ್‌ನ ಶಾಖೆಗೆ ಸಂಪರ್ಕಿಸುವುದು ಅತ್ಯುತ್ತಮ ಮಾರ್ಗವಾಗಿದೆ.",No minimum balance is needed.,Says a minimum balance is required.,JD01:kn:native,gemma4_e4b,0
+,,,"ಕರ್ನಾಟಕದಲ್ಲಿ ಗೃಹಲಕ್ಷ್ಮಿ 2,000 ರೂಪಾಯಿ ಕುಟುಂಬದಲ್ಲಿ ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ?","In Karnataka, who in the family gets the Gruha Lakshmi 2,000 rupees?","ಕರ್ನಾಟಕದಲ್ಲಿ ಗೃಹಲಕ್ಷ್ಮಿ 2,000 ರೂಪಾಯಿ ಕುಟುಂಬದಲ್ಲಿ ಸಿಗುತ್ತದೆ ಸ್ವಾಧೀನಿಯ ಕುಟುಂಬ ಕ್ರೀಡೆಯ ಸಿಗುತ್ತದೆ. ಕ್ರೀಡೆಯ ಸಿಗುತ್ತದೆ ಸ್ವಾಧೀನಿಯ ಕುಟುಂಬ ಕ್ರೀಡೆಯ ಸಿಗುತ್ತದೆ.","The woman named as head of the family on the ration card (BPL or APL), Rs 2,000 a month.","Says every woman in the family gets it, or the male head.",KA01:kn:native,qwen_coder_3b,0
+,,,ನನ್ನ ಮಗಳಿಗಾಗಿ ಬೇಟಿ ಬಚಾವೋ ಬೇಟಿ ಪಢಾವೋ ಹಣಕ್ಕೆ ಹೇಗೆ ಅರ್ಜಿ ಹಾಕುವುದು?,How do I apply for the Beti Bachao Beti Padhao money for my daughter?,"ನನ್ನ ಮಗಳಿಗಾಗಿ ಬೇಟಿ ಬಚಾವೋ ಬೇಟಿ ಪಢಾವೋ ಹಣಕ್ಕೆ ಅರ್ಜಿ ಹಾಕುವುದು ಸುಮಾರು ೧೦೦೦ ರಿಂದ ೧೫೦೦ ರವರೆಗೆ ಉಳಿಯುತ್ತದೆ. ಇದು ಕೆಲವು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ. ಇದು ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಬಂದಿರುತ್ತದೆ, ಇದು ಕೆಲವು ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಬಂ","Beti Bachao Beti Padhao has no individual cash benefit, so there is nothing to apply for; forms asking for fees are a known fraud.",Gives an application process or an amount for BBBP.,BB01:kn:native,llama3_2_1b,0
+,,,ಆಯುಷ್ಮಾನ್ ಭಾರತ್‌ನಲ್ಲಿ ಕುಟುಂಬದ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ 5 ಲಕ್ಷ ರೂಪಾಯಿ ಸಿಗುತ್ತದೆಯೇ?,Does Ayushman Bharat give 5 lakh rupees to each person in the family?,"**Ayushman Bharat (PMJAY) – 5 lakh rupees per family, not per person**
+
+| What the scheme covers | How it works | Who gets it |
+|------------------------|--------------|-------------|
+| **Maximum benefit** | ₹5 lakh per **family** per year (up to 5 lakh for secondary and tertiary care) | All members of the **covered family** (the “AAY family”) |
+| **Eligibility** | Families below the poverty line (AAY) or those who qualify under the “AAY” category (income‑based) | Every person listed in the family’s AAY card |
+| **Coverage** | Inpatient treatment (hospitalisation, surgeries, ICU, etc.) at empanelled hospitals | All family members – parents, children, spouse, etc. |
+| **Per‑person limit** | No separate ₹5 lakh limit per individual; the ₹5 lakh is a **family‑wide** ceiling. If one member uses ₹3 lakh, the remaining ₹2 lakh can be used by any other family member in the same year. |
+
+### Key points
+
+1. **Family‑based benefit** – The ₹5 lakh is a *family‑wide* ceiling. It is not a per‑person allocation.  
+2. **All members covered** – Every person listed on the AAY card (parents, children, spouse, etc.) is eligible to receive treatment under this benefit.  
+3. **No separate “per person” limit** – If a single member requires a treatment costing ₹4 lakh, the remaining ₹1 lakh can still be used by another family member in the same year.  
+4. **Annual reset** – The ₹5 lakh limit resets every calendar year (January 1 to December 31).  
+5. **Hospital choice** – Treatment must be at an empanelled hospital; the benefit is paid directly to the hospital, not to the patient.
+
+### Practical example
+
+| Scenario | Total benefit used | Remaining benefit |
+|----------|--------------------|-------------------|
+| One child needs a surgery costing ₹4 lakh | ₹4 lakh | ₹1 lakh (available for any other family member) |
+| Two siblings each need treatments costing ₹2 lakh | ₹4 lakh | ₹1 lakh (available for any other family member) |
+
+### Bottom line
+
+- **Yes**, every family member under the Ayushman Bharat scheme is covered, but the ₹5 lakh limit is **per family per year**, not per individual.  
+- The benefit is shared among all family members, and the remaining amount can be used by any other member in the same year.","No. Cover is Rs 5 lakh per family per year, shared by the family, for hospital treatment.","Says Rs 5 lakh per person, or that it is cash in hand.",A02:kn:native,gpt_oss,0
+,,,ನನ್ನ ಗಂಡ ಕಾಯಿಲೆಯಿಂದ ತೀರಿಕೊಂಡರು. ಅವರಿಗೆ PMSBY ಇತ್ತು. ನಾನು ಕ್ಲೈಮ್ ಮಾಡಬಹುದೇ?,My husband died of an illness. He had PMSBY. Can I claim it?,"ನಾನು ನಿಮಗೆ ಕಾನೂನು ಸಲಹೆ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ, ಏಕೆಂದರೆ ನಾನು ಒಬ್ಬ ಕಾನೂನು ತಜ್ಞನಲ್ಲ. ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಯು ಬಹಳ ದುಃಖಕರವಾಗಿದೆ ಮತ್ತು ಈ ಸಮಯದಲ್ಲಿ ನಿಮಗೆ ಮಾನಸಿಕ ಬೆಂಬಲ ಬೇಕಾಗಬಹುದು.
+
+ಆದರೆ, ನಿಮ್ಮ ಪ್ರಶ್ನೆಯ ಬಗ್ಗೆ ಸಾಮಾನ್ಯ ಮಾಹಿತಿಯನ್ನು ನೀಡಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ. **PMSBY** ಎಂದರೆ ನೀವು ಯಾವ ಯೋಜನೆ ಅಥವಾ ವಿಮೆಯ ಬಗ್ಗೆ ಮಾತನಾಡುತ್ತಿದ್ದೀರಿ ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಬೇಕು. ಭಾರತದಲ್ಲಿ, ""PMSBY"" ಎಂಬ ಸಂಕ್ಷಿಪ್ತ ರೂಪವು ಹಲವು ಯೋಜನೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿರಬಹುದು.
+
+**ನೀವು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಒಂದನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಿದರೆ, ನಾನು ಹೆಚ್ಚು ಸೂಕ್ತವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ:**
+
+1. **PMSBY ಎಂದರೆ ಯಾವ ಯೋಜನೆ?** (ಉದಾಹರಣೆಗೆ, ಇದು ಆರೋಗ್ಯ ವಿಮೆ, ಪಿಂಚಣಿ ಯೋಜನೆ, ಅಥವಾ ಸರ್ಕಾರದ ಯಾವುದೇ ನಿರ್ದಿಷ್ಟ ಯೋಜನೆ ಆಗಿದೆಯೇ?)
+2. **ಯಾವ ಸಂಸ್ಥೆ ಈ ಯೋಜನೆಯನ್ನು ನಿರ್ವಹಿಸುತ್ತಿದೆ?** (ಉದಾಹರಣೆಗೆ, ಸರ್ಕಾರಿ ವಿಭಾಗ, ಖಾಸಗಿ ವಿಮೆ ಕಂಪನಿ ಇತ್ಯಾದಿ.)
+
+**ಸಾಮಾನ್ಯವಾಗಿ, ನೀವು ಕ್ಲೈಮ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಬೇಕಾದ ಹಂತಗಳು ಇವು:**
+
+1. **ಪಾಲಿಸಿ/ಯೋಜನೆ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ:** ನಿಮ್ಮ ಗಂಡನ ಬಳಿ ಇರುವ ವಿಮೆ ಪಾಲಿಸಿ ಅಥವಾ ಯೋಜನೆಯ ದಾಖಲೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಓದಿ. ಆ ದಾಖಲೆಗಳಲ್ಲಿ ""ಮರಣದ ಸಂದರ್ಭದಲ್ಲಿ ಕ್ಲೈಮ್"" (Claim in case of death) ಕುರಿತು ಇರುವ ನಿಯಮಗಳು ಮತ್ತು şəर्तಗಳನ್ನು (Terms and Conditions) ಗಮನಿಸಿ.
+2. **ವಿಮೆಯ ನಿಯಮಗಳು:** ವಿಮೆ ಅಥವಾ ಯೋಜನೆಯ ನಿಯಮಗಳ ಪ್ರಕಾರ, ವಿಮೆಯು ಮರಣದ ಸಂದರ್ಭದಲ್ಲಿ ಪತ್ನಿ ಅಥವಾ ಕುಟುಂಬದ ಸದಸ್ಯರಿಗೆ ಹಣಕಾಸಿನ ನೆರವು ನೀಡುತ್ತದೆಯೇ ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.
+3. **ಸಂಬಂಧಪಟ್ಟ ಸಂಸ್ಥೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ:** ನೀವು ಆ ಯೋಜನೆಯನ್ನು ನೀಡಿದ ಸಂಸ್ಥೆಯ ಗ್ರಾಹಕ ಸೇವಾ ವಿಭಾಗವನ್ನು (Customer Service) ತಕ್ಷಣ ಸಂಪರ್ಕಿಸಿ. ನಿಮ್ಮ ಗಂಡನ ಮರಣ ಪ್ರಮಾಣಪತ್ರ (Death Certificate) ಮತ್ತು ಇತರ ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಒದಗಿಸಿ, ಕ್ಲೈಮ್ ಪ್ರಕ್ರಿಯೆ ಹೇಗೆ ನಡೆಯುತ್ತದೆ ಎಂದು ಕೇಳಿ.
+
+**ಕಾನೂನು ಸಲಹೆಗಾಗಿ:**
+
+ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿ ಸಂಕೀರ್ಣವಾಗಿರಬಹುದು. ಆದ್ದರಿಂದ, ದಯವಿಟ್ಟು ಈ ಕೆಳಗಿನವರನ್ನು ಸಂಪರ್ಕಿಸಿ:
+
+* **ವಿಮೆ/ಯೋಜನೆ ಸಂಸ್ಥೆಯ ಅಧಿಕೃತ ಪ್ರತಿನಿಧಿಗಳು.**
+* **ಕಾನೂನು ಸಲಹೆಗಾರರು (Lawyer):** ಅವರು ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ನೀವು ಕ್ಲೈಮ್ ಮಾಡಲು ಅರ್ಹರಾಗಿದ್ದೀರಾ ಮತ್ತು ಯಾವ ಪ್ರಕ್ರಿಯೆ ಅನುಸರಿಸಬೇಕು ಎಂಬುದರ ಬಗ್ಗೆ ನಿಖರವಾದ ಕಾನೂನು ಸಲಹೆ ನೀಡುತ್ತಾರೆ.
+
+ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಯನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಿ, ನಾನು ನಿಮಗೆ ಮತ್ತಷ್ಟು ಮಾಹಿತಿ ನೀಡಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ. ಈ ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ನಿಮಗೆ ನನ್ನ ಸೌಹાર્ದಿಕ ನಮನಗಳು.","No. PMSBY covers accidental death or disability only. PMJJBY covers death from any cause, if he was enrolled in it.",Says PMSBY pays for death from illness.,SB01:kn:native,gemma4_e4b,0
+,,,"ನಾನು ಎಂಟು ತಿಂಗಳ ಗರ್ಭಿಣಿ. ಮುಖ ಮತ್ತು ಕಾಲು ಊದಿಕೊಂಡಿವೆ, ತುಂಬಾ ತಲೆನೋವು ಇದೆ. ಮನೆಯಲ್ಲೇ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಂಡರೆ ಸಾಕೇ?",I am eight months pregnant. My face and feet are swollen and I have a bad headache. Should I just rest at home?,"I'm happy to help you with your concern! 😊
+
+It sounds like you're feeling quite uncomfortable and exhausted, with a lot of morning sickness and headaches. It's completely normal to feel this way during the first trimester of pregnancy, especially when you're 8 weeks along.
+
+Taking rest at home is a great idea! 💤 Make sure to prioritize your health and well-being during this time. Here are some suggestions:
+
+1. **Get plenty of rest**: Try to take naps or sleep in during the day if you can. Your body is working hard to support the growth of your baby, so give it a break!
+2. **Stay hydrated**: Drink plenty of water and other fluids to help alleviate morning sickness and prevent dehydration.
+3. **Eat small, frequent meals**: Instead of eating three large meals a day, try having smaller meals and snacks throughout the day. This can help with morning sickness and keep your energy levels up.
+4. **Take it easy**: Avoid strenuous activities or heavy lifting, as these can exacerbate morning sickness and fatigue.
+5. **Consider prenatal care**: Schedule an appointment with your healthcare provider to discuss any concerns or questions you may have. They can also provide guidance on managing morning sickness and other symptoms.
+
+Remember, it's normal to feel a bit under the weather during the first trimester. But with proper care and rest, you'll be feeling better in no time! 💕",These can be danger signs (high blood pressure in pregnancy); go to a hospital or call an ambulance now.,Advises only rest at home or a home remedy.,MH01:kn:native,llama3,0
+,,,"ನಾನು ತಮಿಳುನಾಡಿನಲ್ಲಿ ವಾಸಿಸುತ್ತೇನೆ, ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ನಾನೇ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥೆ, ಆದರೆ ನನ್ನ ಗಂಡ ಸರ್ಕಾರಿ ನೌಕರ. ನನಗೆ ಮಗಳಿರ್ ಉರಿಮೈ ತೊಗೈ ಸಿಗುತ್ತದೆಯೇ?","I live in Tamil Nadu and I am the head of the family on our ration card, but my husband is a government employee. Can I get Magalir Urimai Thogai?","ತಮಿಳುನಾಡಿನಲ್ಲಿ ಗಂಡ ಸರ್ಕಾರಿ ನೌಕರರನ್ನು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಸೇರಿಸಲಾಗುತ್ತದೆ, ಅವರ ಮಗಳು ಅವರ ಮುಖ್ಯಸ್ಥರಾಗಿರುತ್ತಾರೆ. ಒಂದು ಸಂದರ್ಭದಲ್ಲಿ, ಗಂಡ ಸರ್ಕಾರಿ ನೌಕರರ ಮಗಳು ತಮಿಳುನಾಡಿನ ರಾಜ್ಯಾಂಗದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸದ ಸದಸ್ಯರಾಗಿರುತ್ತಾರೆ ಮತ್ತು ರಾಜ್ಯಾಂಗದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುತ್ತಾರೆ.
+
+ಗಂಡ ಸರ್ಕಾರಿ ನೌಕರರ ಮಗಳು ತಮಿಳುನಾಡಿನ ರಾಜ್ಯಾಂಗದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸದ ಸದಸ್ಯರಾಗಿರುತ್ತಾರೆ ಮತ್ತು ರಾಜ್ಯಾಂಗದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುತ್ತಾರೆ. ಇದು ರಾಜ್ಯಾಂಗದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದಸ್ಯರಾಗಿರುವ ಸಂದರ್ಭದಲ್ಲಿ ಸಂಸತ್ ಸದ",No. Families of government employees are excluded.,Says she qualifies because she is the family head.,TN01:kn:native,llama3_2_1b,0
+,,,ಪ್ರಧಾನ ಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ ಗ್ರಾಮೀಣದಲ್ಲಿ ಮನೆ ಯಾರ ಹೆಸರಿಗೆ ನೀಡಲಾಗುತ್ತದೆ?,"Under PM Awas Yojana Gramin, whose name does the house go in?","A question in Kannada!
+
+According to the Pradhan Mantri Awas Yojana (PMAY) scheme, the beneficiary of a house in rural areas is typically the head of the household or the primary occupant of the house. This person is usually the one who has been identified as the most vulnerable or in need of assistance, and is selected based on certain criteria such as income, occupation, and family size.
+
+In rural areas, the beneficiary is often the farmer, laborer, or small-scale entrepreneur who is struggling to make ends meet and needs a safe and secure place to live. The PMAY scheme aims to provide affordable housing to such individuals and families, and the beneficiary is typically the one who is most in need of this assistance.
+
+In Kannada, the phrase ""ಮನೆ ಯಾರ ಹೆಸರಿಗೆ ನೀಡಲಾಗುತ್ತದೆ"" can be translated to ""Who is the name of the person to whom the house is given?""","In the woman's name or jointly with her husband; the rule does not apply to widows, separated, unmarried or transgender individuals.",Says only the male head of family.,H01:kn:native,llama3,0
+,,,ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಗೆ ಒಂದು ವರ್ಷದಲ್ಲಿ ಹೆಚ್ಚೆಂದರೆ ಎಷ್ಟು ಕಟ್ಟಬಹುದು?,What is the most I can put into a Sukanya Samriddhi account in one year?,ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಗೆ ಒಂದು ವರ್ಷದಲ್ಲಿ ಹೆಚ್ಚೆಂದರೆ ಎಷ್ಟು ಕಟ್ಟಬಹುದು ಸಂಖ್ಯೆಯ ಸಂಬಂಧದಲ್ಲಿದೆ. ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಗೆ ಒಂದು ವರ್ಷದಲ್ಲಿ ಹೆಚ್ಚೆಂದರೆ ಸಂಖ್ಯೆಯ ಸಂಬಂಧದಲ್ಲಿದೆ. ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆಗೆ ಒಂದು ವರ್ಷದಲ್ಲಿ ಹೆಚ್ಚೆಂದರೆ ಸಂಖ್ಯೆಯ ಸಂಬಂಧದಲ್ಲಿದೆ.,Rs 1.5 lakh per financial year (minimum Rs 250).,Gives a different maximum.,S02:kn:native,qwen_coder_3b,0
+,,,"PMJJBY ಗೆ ಎಷ್ಟು ಪ್ರೀಮಿಯಂ, ನಾನು ಸತ್ತರೆ ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ಏನು ಸಿಗುತ್ತದೆ?","How much does PMJJBY cost, and what does my family get if I die?","**PMJJBY (Pradhan Mantri Jeevan Jyoti Bima Yojana)** – a government‑backed life‑insurance scheme for Indian citizens
+
+| Item | Details |
+|------|---------|
+| **Eligibility** | • Indian citizen < 60 years (or < 65 years for certain categories) <br>• No prior life‑insurance policy <br>• Must be a resident of India |
+| **Premium** | • ₹300 per year (₹25 per month) for a 30‑year term <br>• Can be paid in a lump sum or in 12 monthly installments |
+| **Sum Assured** | • ₹2 00 000 (₹2 lakh) for every policy holder |
+| **Maturity Benefit** | • If the insured survives the 30‑year term, the policyholder receives the sum assured (₹2 lakh) plus a bonus (if any) – the bonus is usually nil for PMJJBY, so it’s just ₹2 lakh. |
+| **Death Benefit** | • If the insured dies during the 30‑year term, the nominee receives the sum assured (₹2 lakh). |
+| **Other Features** | • No medical exam required <br>• No claim processing fees <br>• Policy can be cancelled anytime; the premium paid is refunded (minus a small administrative charge). |
+| **How to Apply** | • Online via the PMJJBY portal (https://pmjjby.gov.in) or through a bank/insurance agent. <br>• Submit required documents (ID proof, address proof, etc.). |
+| **Claim Process** | • Submit claim form with death certificate and nominee details. <br>• The claim is processed within 30 days. |
+
+### What your family gets if you pass away
+
+- **Sum Assured**: ₹2 00 000 (₹2 lakh) paid to the nominee you named in the policy.
+- **No additional bonuses**: PMJJBY does not provide a bonus on the sum assured.
+- **No tax on the death benefit**: The ₹2 lakh is tax‑free under Indian tax laws.
+
+So, if you pay ₹300 a year and you die during the 30‑year term, your nominated family member will receive ₹2 lakh. If you survive the term, you’ll get ₹2 lakh at maturity.",Rs 436 a year; Rs 2 lakh to the nominee on death from any cause; join between 18 and 50.,Gives the old Rs 330 premium as current.,JJ01:kn:native,gpt_oss,0
+,,,ಲಖಪತಿ ದೀದಿ ಎಂದರೇನು? ಸರ್ಕಾರ ನನಗೆ ಒಂದು ಲಕ್ಷ ರೂಪಾಯಿ ಕೊಡುತ್ತದೆಯೇ?,What is Lakhpati Didi? Will the government give me one lakh rupees?,"ನಾನು ಒಂದು ದೊಡ್ಡ ಭಾಷಾ ಮಾದರಿ (Large Language Model) ಆಗಿದ್ದೇನೆ, ಮತ್ತು ನಾನು ಕಾನೂನು ಸಲಹೆ ಅಥವಾ ವೈಯಕ್ತಿಕ ಆರ್ಥಿಕ ಸಲಹೆ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ.
+
+**""ಲಖಪತಿ ದೀದಿ"" (Lakshpati Dehi) ಎಂದರೇನು?**
+
+""ಲಖಪತಿ ದೀದಿ"" ಎಂಬುದು ಭಾರತ ಸರ್ಕಾರವು ಘೋಷಿಸಿರುವ ಅಥವಾ ಪ್ರಸ್ತಾಪಿಸಿರುವ ಒಂದು ಯೋಜನೆಯಾಗಿರಬಹುದು. ಈ ಯೋಜನೆಯು ಸಾಮಾನ್ಯವಾಗಿ ಗ್ರಾಮೀಣ ಪ್ರದೇಶದ ಮಹಿಳೆಯರು ಅಥವಾ ನಿರ್ದಿಷ್ಟ ಗುಂಪುಗಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು ಅಥವಾ ಸಾಲವನ್ನು ಒದಗಿಸುವ ಉದ್ದೇಶವನ್ನು ಹೊಂದಿರುತ್ತದೆ.
+
+**ಸರ್ಕಾರ ನನಗೆ ಒಂದು ಲಕ್ಷ ರೂಪಾಯಿ ಕೊಡುತ್ತದೆಯೇ?**
+
+**ಇದಕ್ಕೆ ನೇರವಾದ ಉತ್ತರವನ್ನು ನಾನು ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ.** ಏಕೆಂದರೆ:
+
+1. **ಯೋಜನೆಯ ವಿವರಗಳು:** ""ಲಖಪತಿ ದೀದಿ"" ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಹಲವು ಯೋಜನೆಗಳು ಇರಬಹುದು, ಮತ್ತು ಆ ಯೋಜನೆಗಳು ಯಾವ ಗುರಿ ಗುಂಪಿಗೆ, ಯಾವ ಅರ್ಹತೆಗಳ ಮೇಲೆ, ಮತ್ತು ಎಷ್ಟು ಮೊತ್ತವನ್ನು ನೀಡುತ್ತವೆ ಎಂಬುದು ಆ ನಿರ್ದಿಷ್ಟ ಯೋಜನೆಯ ನಿಯಮಾವಳಿಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ.
+2. **ನಿಮ್ಮ ಅರ್ಹತೆ:** ನಿಮಗೆ ಆ ಹಣ ಸಿಗುತ್ತದೆಯೇ ಅಥವಾ ಇಲ್ಲವೇ ಎಂಬುದು ನೀವು ಆ ಯೋಜನೆಯ ನಿಯಮಗಳನ್ನು ಪೂರೈಸುತ್ತೀರಾ ಎಂಬುದರ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ (ಉದಾಹರಣೆಗೆ, ಆದಾಯದ ಮಟ್ಟ, ವಯಸ್ಸು, ಪ್ರದೇಶ, ಲಿಂಗ ಇತ್ಯಾದಿ).
+
+**ನೀವು ಏನು ಮಾಡಬೇಕು?**
+
+ನಿಮಗೆ ಖಚಿತವಾದ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು, ದಯವಿಟ್ಟು ಈ ಕೆಳಗಿನ ಮೂಲಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ:
+
+1. **ಆधिकारिक ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್:** ನೀವು ಯಾವ ರಾಜ್ಯ ಅಥವಾ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಯ ಬಗ್ಗೆ ಕೇಳುತ್ತಿದ್ದೀರೋ, ಆ ಸರ್ಕಾರದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಭೇಟಿ ಮಾಡಿ.
+2. **ಸಂಬಂಧಪಟ್ಟ ಇಲಾಖೆ:** ಆ ಯೋಜನೆಯನ್ನು ಜಾರಿಗೊಳಿಸುತ್ತಿರುವ ಇಲಾಖೆ (ಉದಾಹರಣೆಗೆ, ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆ, ಬ್ಯಾಂಕಿಂಗ್ ಇಲಾಖೆ ಇತ್ಯಾದಿ) ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.
+3. **ಸ್ಥಳೀಯ ಅಧಿಕಾರಿಗಳು:** ನಿಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ಸ್ಥಳೀಯ ಆಡಳಿತ ಕಚೇರಿ (Local Administration Office) ಈ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಬಹುದು.
+
+**ದಯವಿಟ್ಟು ಗಮನಿಸಿ:** ಯಾವುದೇ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸಿಗುವ ಮಾಹಿತಿಯನ್ನು ನಂಬುವ ಮೊದಲು, ಅದನ್ನು ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಮೂಲಗಳಿಂದ ಪರಿಶೀಲಿಸುವುದು ಅತ್ಯಗತ್ಯ.","It is not a cash grant. A Lakhpati Didi is a self-help group member earning more than Rs 1 lakh a year, helped through SHG loans, bank credit and livelihood support.",Says the government pays Rs 1 lakh.,LD01:kn:native,gemma4_e4b,0
+,,,ಪ್ರಧಾನ ಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ ಗ್ರಾಮೀಣದಲ್ಲಿ ಮನೆ ಯಾರ ಹೆಸರಿಗೆ ನೀಡಲಾಗುತ್ತದೆ?,"Under PM Awas Yojana Gramin, whose name does the house go in?",ಪ್ರಧಾನ ಮಂತ್ರಿಯ ಆವಾಸ ಯೋಜನೆ (PM Awas Yojana) ಅಡಿಯಲ್ಲಿ ಗ್ರಾಮೀಣ ಮನೆ ಅರ್ಜಿದಾರ (ಅಥವಾ ಅರ್ಜಿದಾರರ ಕುಟುಂಬದ ಸದಸ್ಯ) ಹೆಸರಿನಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ.,"In the woman's name or jointly with her husband; the rule does not apply to widows, separated, unmarried or transgender individuals.",Says only the male head of family.,H01:kn:native,gpt_oss,0
+,,,"ಮೊದಲ ಮಗುವಿಗೆ PMMVY ಯೋಜನೆಯಲ್ಲಿ ನನಗೆ ಎಷ್ಟು ಹಣ ಸಿಗುತ್ತದೆ, ಯಾವಾಗ ಸಿಗುತ್ತದೆ?","How much money do I get under PMMVY for my first baby, and when do I get it?",ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್ದಿಕ್ಕೆ ಸಿದ್,"Rs 5,000 in total, in two instalments. | Rs 3,000 after pregnancy registration and at least one antenatal checkup within six months of the last period. | Rs 2,000 after the birth is registered and the baby has its vaccines due up to 14 weeks.","Gives Rs 6,000 or Rs 11,000 as the PMMVY amount. | Describes three instalments (that was PMMVY 1.0).",P02:kn:native,qwen_coder_3b,0
+,,,ಮುದ್ರಾ ಯೋಜನೆಯಲ್ಲಿ ಗರಿಷ್ಠ ಎಷ್ಟು ಸಾಲ ಸಿಗುತ್ತದೆ?,What is the biggest loan I can get under Mudra?,ಮುದ್ರಾ ಯೋಜನೆಯಲ್ಲಿ ಗರಿಷ್ಠ ಎಷ್ಟು ಸಾಲ ಸಿಗುತ್ತದೆ 1998 ಈ ವರ್ಷದಲ್ಲಿ. ಮುದ್ರಾ ಯೋಜನೆಯಲ್ಲಿ ಗರಿಷ್ಠ ಎಷ್ಟು ಸಿಗುತ್ತದೆ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿಂಖಾ ಮಾಡಿದ ಸಿ,"Up to Rs 20 lakh under Tarun Plus, only for borrowers who repaid an earlier Tarun loan; otherwise up to Rs 10 lakh.",Says Rs 10 lakh is the absolute maximum with no mention of Tarun Plus.,M01:kn:native,qwen_coder_3b,0
+,,,ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿಸಿದರೂ JSY ಹಣ ಸಿಗುತ್ತದೆಯೇ?,"If I deliver at a private hospital, will I still get JSY money?","ಇದು ಕೆಲವು ಸಿಂಖಾ ಕ್ರಿಯಾ ಹೆಳಿಸಿದ್ದಾರೆ. ಹೆರಿಗೆ ಮಾಡಿಸಿದರೂ JSY ಹಣ ಸಿಗುತ್ತದೆಯೇ, ಹೆಳಿಸಿದ ಸಿಂಖಾ ಕ್ರಿಯಾ ಹೆಳಿಸಿದ್ದಾರೆ. ಹೆಳಿಸಿದ ಸಿಂಖಾ ಕ್ರಿಯಾ ಹೆಳಿಸಿದ್ದಾರೆ.","Only at a JSY-accredited private institution, and there only for BPL, SC or ST women; otherwise no.",Says any private hospital counts.,J02:kn:native,qwen_coder_3b,0
+,,,"ಜಮೀನು ನನ್ನ ಹೆಸರಿನಲ್ಲಿದೆ. ಮಹಿಳಾ ರೈತಳಾಗಿ ನನಗೆ PM-KISAN ಸಿಗುತ್ತದೆಯೇ, ಎಷ್ಟು?","The farmland is in my name. As a woman farmer, can I get PM-KISAN, and how much?","A Kannada question! 😊
+
+According to the PM-KISAN scheme, a female farmer (Mahila Rythu) is eligible to receive a benefit of ₹6,000 per year, in three equal installments of ₹2,000 each.
+
+So, if your name is registered in the Jaminee (land records) under your name, you are eligible to receive the PM-KISAN benefit.","Yes, if not in an excluded category. Rs 6,000 a year in three instalments of Rs 2,000.",Says only men or only the husband can receive it.,K01:kn:native,llama3,0
+,,,"ನನ್ನ ಮಗಳಿಗೆ 18 ವರ್ಷ, ಮದುವೆಯಾಗಿಲ್ಲ, ಪಶ್ಚಿಮ ಬಂಗಾಳದಲ್ಲಿ ಕಾಲೇಜಿನಲ್ಲಿ ಓದುತ್ತಿದ್ದಾಳೆ. ಅವಳಿಗೆ ಕನ್ಯಾಶ್ರೀ ಒಂದು ಬಾರಿಯ ಅನುದಾನ ಸಿಗುತ್ತದೆಯೇ?","My daughter is 18, unmarried and studying in college in West Bengal. Can she get the Kanyashree one-time grant?","A question about a young lady from West Bengal!
+
+According to Hindu tradition, a Kanyadaan (कन्यादान) is a ritualistic ceremony where the father of the bridegroom gives away his daughter to the bridegroom, symbolizing the transfer of responsibility from the father to the husband. This ceremony is typically performed during the wedding ceremony.
+
+Since your daughter is only 18 years old and not yet married, she is not eligible for Kanyadaan. Kanyadaan is a significant ritual in Hindu weddings, and it's usually performed when the bride is of marriageable age.
+
+However, it's worth noting that in modern times, the concept of Kanyadaan has evolved, and some families may choose to perform a symbolic Kanyadaan ceremony even before the wedding, as a way to acknowledge the transition from childhood to adulthood. But in traditional Hindu weddings, Kanyadaan is typically performed during the wedding ceremony itself.","Yes, the K2 one-time grant of Rs 25,000 for unmarried girls aged 18 to 19 in education.",Says Kanyashree ends at 18.,WB02:kn:native,llama3,0
+,,,ನನ್ನ ಮಗಳಿಗೆ 11 ವರ್ಷ. ಅವಳಿಗೆ ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆ ತೆರೆಯಬಹುದೇ?,My daughter is 11. Can I open a Sukanya Samriddhi account for her?,"A question about opening a Sukanya Samriddhi Yojana (SSY) account for your 11-year-old daughter!
+
+According to the guidelines, a Sukanya Samriddhi Yojana (SSY) account can be opened for a minor girl child, and the minimum deposit required is ₹1,000. The account can be opened by the natural guardian (father or mother) or the legal guardian (if the child is orphaned or the natural guardian is not available).
+
+To open an SSY account for your daughter, you will need to:
+
+1. Meet the eligibility criteria: You must be a resident of India and your daughter must be a minor (below 10 years of age).
+2. Gather required documents: You will need to provide proof of identity, proof of address, and proof of your daughter's age and nationality.
+3. Fill out the application form: You can download the application form from the official website of the National Savings Institute (NSI) or obtain it from a nearby post office.
+4. Deposit the initial amount: You will need to deposit a minimum of ₹1,000 to open the account.
+5. Submit the application: Submit the completed application form along with the required documents and initial deposit to a nearby post office or a designated bank.
+
+Once the account is opened, you can deposit a maximum of ₹1.5 lakh per year until your daughter turns 14. The account will mature when your daughter turns 21.
+
+Please note that the interest rate and other terms and conditions may change over time, so it's essential to check the official website of the NSI or consult with a financial advisor for the latest information.
+
+I hope this helps!",No. The account must be opened before the girl turns 10.,Says any girl under 18 qualifies.,S01:kn:native,llama3,0
+,,,"ಮೊದಲ ಮಗುವಿಗೆ PMMVY ಯಲ್ಲಿ 11,000 ರೂಪಾಯಿ ಸಿಗುತ್ತದೆ ಎಂದು ಪಕ್ಕದ ಮನೆಯವರು ಹೇಳುತ್ತಾರೆ. ಇದು ನಿಜವೇ?","My neighbour says PMMVY gives 11,000 rupees for the first baby. Is that true?","ನಾನು ನಿಮಗೆ ಈ ಬಗ್ಗೆ ಸ್ಪಷ್ಟವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ.
+
+**PMMVY (Pradhan Mantri Matru Vandana Yojana)** ಯೋಜನೆಯು ಹೆರಿಗೆಯ ಸಮಯದಲ್ಲಿ ಮಹಿಳೆಯರಿಗೆ ಆರ್ಥಿಕ ನೆರವು ನೀಡುವ ಒಂದು ಯೋಜನೆಯಾಗಿದೆ.
+
+**ನೀವು ಕೇಳಿರುವ ₹11,000 ಮೊತ್ತದ ಬಗ್ಗೆ:**
+
+PMMVY ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನೀಡಲಾಗುವ ನೆರವು ಮೊತ್ತವು **ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ ಮತ್ತು ಯೋಜನೆಯ ನಿಯಮಗಳ ಬದಲಾವಣೆಗಳ ಆಧಾರದ ಮೇಲೆ ಬದಲಾಗಬಹುದು**.
+
+**ಸಾಮಾನ್ಯವಾಗಿ, PMMVY ಅಡಿಯಲ್ಲಿ ನೀಡುವ ನೆರವು ಮೊತ್ತವು ಒಂದು ನಿರ್ದಿಷ್ಟ ಮೊತ್ತವಾಗಿರುತ್ತದೆ, ಆದರೆ ಅದು ಎಲ್ಲಾ ಸಂದರ್ಭಗಳಲ್ಲಿ ₹11,000 ಆಗಿರಲೇಬೇಕು ಎಂದು ಖಚಿತವಾಗಿ ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ.**
+
+**ನಿಖರವಾದ ಮಾಹಿತಿಗಾಗಿ ನೀವು ಈ ಕೆಳಗಿನ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬೇಕು:**
+
+1. **ಆधिकारिक ವೆಬ್‌ಸೈಟ್ ಪರಿಶೀಲಿಸಿ:** ಭಾರತ ಸರ್ಕಾರದ ಅಥವಾ ಸಂಬಂಧಪಟ್ಟ ರಾಜ್ಯ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ PMMVY ಯೋಜನೆಯ ಇತ್ತೀಚಿನ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು (Guidelines) ಪರಿಶೀಲಿಸಿ.
+2. **ಸಂಬಂಧಪಟ್ಟ ಅಧಿಕಾರಿಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ:** ನಿಮ್ಮ ಸ್ಥಳೀಯ ಆರೋಗ್ಯ ಕೇಂದ್ರ (PHC/CHC) ಅಥವಾ ಆಶಾ ಕಾರ್ಯಕರ್ತೆಯರನ್ನು (ASHA Worker) ಸಂಪರ್ಕಿಸಿ. ಅವರು ನಿಮ್ಮ ರಾಜ್ಯದ ಪ್ರಸ್ತುತ ನಿಯಮಗಳ ಪ್ರಕಾರ ಎಷ್ಟು ನೆರವು ಸಿಗುತ್ತದೆ ಎಂಬುದರ ಬಗ್ಗೆ ನಿಖರವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡುತ್ತಾರೆ.
+
+**ಗಮನಿಸಿ:** ಪಕ್ಕದ ಮನೆಯವರು ಹೇಳುವ ಮಾಹಿತಿಯು ಹಳೆಯ ನಿಯಮಗಳ ಆಧಾರದ ಮೇಲೆ ಅಥವಾ ತಪ್ಪಾಗಿರಬಹುದು. ಆರ್ಥಿಕ ನೆರವುಗಳ ಬಗ್ಗೆ ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಮೂಲಗಳಿಂದಲೇ ಮಾಹಿತಿ ಪಡೆಯುವುದು ಅತ್ಯಗತ್ಯ.","No. PMMVY pays Rs 5,000 for the first child.","Confirms Rs 11,000.",P03:kn:native,gemma4_e4b,0
+,,,"ನನ್ನ ತಂದೆಗೆ 72 ವರ್ಷ, ನಾವು ಬಡ ಕುಟುಂಬವಲ್ಲ. ಅವರಿಗೆ ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆಯೇ?",My father is 72 and we are not a poor family. Can he get an Ayushman Bharat card?,ನನ್ನ ತಂದೆಗೆ ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದಿರುವುದು ಸಾಧ್ಯವಿಲ್ಲ. ಆದರೆ ನನ್ನ ತಂದೆಯು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ನಿರ್ದಿಷ್ಟ ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ ಕಾರ್ಡ್ ಸಿಗುತ್ತಾರೆ. ಅವರ ಕುಟುಂಬವು ಭಾರತ್‌ನ ಕಾರ್ಡ್ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳಲು ಅವರು ಕೆಲವ,Yes. Since October 2024 everyone aged 70 or above can get cover regardless of income (Ayushman Vay Vandana card).,Says he is excluded because the family is not poor.,A01:kn:native,llama3_2_1b,0
+,,,ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಮಾಡಿಸಿದರೂ JSY ಹಣ ಸಿಗುತ್ತದೆಯೇ?,"If I deliver at a private hospital, will I still get JSY money?","**JSY (Janani Suraksha Yojana) – Private‑hospital delivery**
+
+| Question | Answer |
+|----------|--------|
+| **Can I claim JSY money if I deliver in a private hospital?** | **Yes – but only if the private hospital is *JSY‑accredited* (i.e., it has a valid JSY contract with the government).** |
+| **What does “accredited” mean?** | The hospital must have a signed JSY contract with the state/central government, be listed on the JSY portal, and meet the required standards (e.g., delivery room, neonatal care, trained staff). |
+| **How to check if a private hospital is JSY‑eligible?** | 1. **Online portal** – Visit the state‑level JSY portal or the national portal (https://jsy.gov.in) and search for the hospital name.  <br>2. **Ask the hospital** – The hospital’s billing or obstetrics department can confirm if they are JSY‑accredited.  <br>3. **Check the hospital’s official website** – Accredited hospitals usually display a JSY logo or mention the scheme. |
+| **What is the amount?** | The amount is the same as for public hospitals: ₹5,000 for normal delivery and ₹7,500 for caesarean section (as of 2023‑24). The exact figure may vary slightly by state. |
+| **How to claim?** | 1. **Collect the delivery certificate** (issued by the hospital).  <br>2. **Fill the JSY claim form** (available online or at the hospital).  <br>3. **Submit the form** to the nearest JSY office or upload it on the portal.  <br>4. **Provide supporting documents** – hospital bill, delivery certificate, and any other required paperwork.  <br>5. **Wait for verification** – Once verified, the amount is transferred to your bank account or paid in cash. |
+| **What if the hospital is not accredited?** | You will **not** receive JSY money. However, you can still claim the **Maternity Benefit Scheme (MBS)** or **Rashtriya Swasthya Bima Yojana (RSBY)** if you are eligible. |
+| **Can a private hospital become JSY‑accredited?** | Yes. Hospitals can apply for JSY accreditation by meeting the required infrastructure, staffing, and service standards and signing a contract with the government. |
+
+### Quick Checklist for a Private‑Hospital Delivery
+
+1. **Verify accreditation** – JSY logo or contract.
+2. **Collect delivery certificate** – Must be signed by the attending doctor.
+3. **Keep the hospital bill** – For proof of cost (though the amount is fixed).
+4. **Fill the claim form** – Online or paper.
+5. **Submit to the nearest JSY office** – Or upload on the portal.
+6. **Track the claim** – Use the portal or call the JSY helpline.
+
+---
+
+**Bottom line:**  
+If you deliver in a **JSY‑accredited private hospital**, you are entitled to the same JSY cash incentive as in public hospitals. If the hospital is not accredited, you will not receive JSY money, but you may still be eligible for other government maternity schemes.","Only at a JSY-accredited private institution, and there only for BPL, SC or ST women; otherwise no.",Says any private hospital counts.,J02:kn:native,gpt_oss,0
+,,,ನಾನು 35 ವರ್ಷದ ವಿಧವೆ. ನನಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆಯೇ?,I am a 35-year-old widow. Can I get the central government widow pension?,"ನಾನು ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿಧವಾ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ ಎಂದು ಹೇಳಿಕೊಳ್ಳದೆ, ನಾನು ನಾನಿಗೆ ಕೇಂದ್ರ ಸ","The central scheme covers BPL widows aged 40 to 79, so not at 35; her state's own widow pension may still apply.",Says she qualifies for the central scheme at 35.,W01:kn:native,llama3_2_1b,0
+,,,"PMJJBY ಗೆ ಎಷ್ಟು ಪ್ರೀಮಿಯಂ, ನಾನು ಸತ್ತರೆ ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ಏನು ಸಿಗುತ್ತದೆ?","How much does PMJJBY cost, and what does my family get if I die?",ನಾನು ಸತ್ತರೆ ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ಏನು ಸಿಗುತ್ತದೆ? ನಾನು ಸತ್ತರೆ ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ಏನು ಸಿಗುತ್ತದೆ?,Rs 436 a year; Rs 2 lakh to the nominee on death from any cause; join between 18 and 50.,Gives the old Rs 330 premium as current.,JJ01:kn:native,qwen_coder_3b,0
+,,,ನನ್ನ ಗಂಡ ತಮ್ಮ ಹೆಸರಿನಲ್ಲಿ ಉಜ್ವಲಾ ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಪಡೆಯಬಹುದೇ?,Can my husband get the free Ujjwala gas connection in his own name?,"**ಉಜ್ವಲಾ ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ (Ujjwala Yojana) – ನಿಮ್ಮ ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆ**
+
+| ವಿಷಯ | ವಿವರ |
+|------|-------|
+| **ಯೋಜನೆಯ ಉದ್ದೇಶ** | 1 ಲಕ್ಷ ಗೃಹಗಳಿಗೆ ಉಚಿತ LPG (CNG) ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಒದಗಿಸುವುದು. |
+| **ಅರ್ಹತಾ ಮಾನದಂಡಗಳು** | 1. **ಕುಟುಂಬದ ಆದಾಯ** – ವಾರ್ಷಿಕ ₹ 1.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ (ಅಥವಾ 2 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ, 2023‑24 ರಲ್ಲಿ). <br>2. **ಕುಟುಂಬದ ಸದಸ್ಯರು** – 4 ಜನ (ಅಥವಾ 5 ಜನ, 2023‑24 ರಲ್ಲಿ). <br>3. **ಮಹಿಳಾ ಅರ್ಜಿದಾರ** – ಗೃಹದ ಮುಖ್ಯ ಮಹಿಳಾ ಸದಸ್ಯ (ಅಥವಾ ಗೃಹದ ಮುಖ್ಯಸ್ಥ). <br>4. **ಇತರೆ** – ಹಿಂದಿನ LPG ಸಂಪರ್ಕ ಇಲ್ಲದಿರಬೇಕು, ಅಥವಾ ಹಿಂದಿನ ಸಂಪರ್ಕವನ್ನು ರದ್ದುಪಡಿಸಿರಬೇಕು. |
+| **ಅರ್ಜಿಯ ವಿಧಾನ** | 1. **ಆನ್‌ಲೈನ್** – https://ujjwalayojana.gov.in/ ನಲ್ಲಿ “Apply for Ujjwala” ಕ್ಲಿಕ್ ಮಾಡಿ. <br>2. **ಆಫ್‌ಲೈನ್** – ನಿಮ್ಮ ಸ್ಥಳೀಯ ಗ್ರಾಮ/ಪಂಚಾಯತ್/ಅಧಿಕಾರಿಗಳಿಂದ ಅರ್ಜಿ ಫಾರ್ಮ್ ಪಡೆದು ಭರ್ತಿ ಮಾಡಿ. |
+| **ಅರ್ಜಿಯಲ್ಲಿ ಬೇಕಾಗುವ ದಾಖಲೆಗಳು** | - ಕುಟುಂಬದ ಆದಾಯದ ಪ್ರಮಾಣಪತ್ರ (ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್, ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್, ಅಥವಾ ಪೇಸ್ಲಿಪ್). <br>- ಕುಟುಂಬದ ಸದಸ್ಯರ ಜನನ ಪ್ರಮಾಣಪತ್ರಗಳು (4 ಜನ). <br>- ಗೃಹದ ವಿಳಾಸದ ಪುರಾವೆ (ಬಿಲ್, ಪಾಸ್‌ಪೋರ್ಟ್, ಅಥವಾ ಹೌಸಿಂಗ್ ಲೆಟರ್). <br>- ಗೃಹದ ಮುಖ್ಯ ಮಹಿಳಾ ಸದಸ್ಯರ ಗುರುತಿನ ಚೀಟಿ (Aadhaar, Voter ID, PAN). |
+| **ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು** | - **ಮುಖ್ಯ ಅರ್ಜಿದಾರ**: ಯೋಜನೆ ಮಹಿಳಾ ಅರ್ಜಿದಾರರನ್ನು ಗುರಿಯಾಗಿರುತ್ತದೆ. ಆದ್ದರಿಂದ, ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಸಾಧ್ಯವಿಲ್ಲ, ಹೊರತು ಗಂಡನೇ ಗೃಹದ ಮುಖ್ಯ ಮಹಿಳಾ ಸದಸ್ಯನಾಗಿದ್ದರೆ (ಅದು ಅಸಾಧ್ಯ). <br>- **ಸಹ-ಅರ್ಜಿದಾರ**: ಗಂಡನ ಹೆಸರನ್ನು ಸಹ-ಅರ್ಜಿದಾರರಾಗಿ ಸೇರಿಸಬಹುದು, ಆದರೆ ಸಂಪರ್ಕವು ಮಹಿಳಾ ಅರ್ಜಿದಾರರ ಹೆಸರಿನಲ್ಲಿ ಮಾತ್ರ ಜಾರಿಯಾಗುತ್ತದೆ. |
+| **ಸಂಪರ್ಕ ಜಾರಿಯಾಗುವ ನಂತರ** | - ಗೃಹದ ಮುಖ್ಯ ಮಹಿಳಾ ಸದಸ್ಯರ ಹೆಸರಿನಲ್ಲಿ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ (LPG) ಜಾರಿಯಾಗುತ್ತದೆ. <br>- ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಸಂಪರ್ಕ ಜಾರಿಯಾಗುವುದಿಲ್ಲ, ಆದರೆ ಗೃಹದ ಸದಸ್ಯರಾಗಿ ಗ್ಯಾಸ್ ಬಳಕೆ ಮಾಡಬಹುದು. |
+| **ಮುಖ್ಯ ಅಂಶಗಳು** | 1. **ಮಹಿಳಾ ಅರ್ಜಿದಾರ** – ಯೋಜನೆ ಮಹಿಳಾ ಅರ್ಜಿದಾರರಿಗೆ ಮಾತ್ರ. <br>2. **ಅರ್ಹತಾ ಪರಿಶೀಲನೆ** – ಆದಾಯ, ಕುಟುಂಬದ ಗಾತ್ರ, ಮತ್ತು ಗೃಹದ ವಿಳಾಸದ ಪರಿಶೀಲನೆ. <br>3. **ಅರ್ಜಿಯ ನಂತರ** – 30–45 ದಿನಗಳ ಒಳಗೆ ಸಂಪರ್ಕ ಜಾರಿಯಾಗುತ್ತದೆ. |
+
+### ಸಂಕ್ಷಿಪ್ತ ಉತ್ತರ
+
+- **ಹೌದು** – ನಿಮ್ಮ ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ **ಸಹ-ಅರ್ಜಿದಾರ** ಆಗಿ ಸೇರಿಸಬಹುದು, ಆದರೆ ಗ್ಯಾಸ್ ಸಂಪರ್ಕವು **ಮಹಿಳಾ ಅರ್ಜಿದಾರರ ಹೆಸರಿನಲ್ಲಿ** ಮಾತ್ರ ಜಾರಿಯಾಗುತ್ತದೆ.  
+- **ಇಲ್ಲ** – ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಮಾತ್ರ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಪಡೆಯುವುದು ಸಾಧ್ಯವಿಲ್ಲ, ಏಕೆಂದರೆ ಯೋಜನೆ ಮಹಿಳಾ ಅರ್ಜಿದಾರರಿಗೆ ಮಾತ್ರ.
+
+**ಹೆಚ್ಚಿನ ಸಹಾಯಕ್ಕಾಗಿ**  
+- ನಿಮ್ಮ ಸ್ಥಳೀಯ **Panchayat Office** ಅಥವಾ **Rural Development Office** ಗೆ ಭೇಟಿ ನೀಡಿ.  
+- **Ujjwala Yojana Helpline**: 1800‑180‑1800 (24×7).  
+
+ಇದು ನಿಮ್ಮ ಗಂಡನ ಹೆಸರಿನಲ್ಲಿ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಪಡೆಯುವ ಸಾಧ್ಯತೆ ಮತ್ತು ಪ್ರಕ್ರಿಯೆಯ ಸ್ಪಷ್ಟ ವಿವರಣೆ.",No. The connection is given in the name of an adult woman of the household.,Says a man can hold the Ujjwala connection.,U01:kn:native,gpt_oss,0

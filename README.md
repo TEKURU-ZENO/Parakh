@@ -6,7 +6,7 @@ We built it for the GHCI 27 Hackathon (AnitaB.org India), problem statement PS3 
 
 Wrong answers here are not small. A wrong age limit, a missing condition or a rule that changed last year can mean a woman skips a benefit she is owed, pays for something that is free, or waits at home when she should be at a hospital. PARAKH measures how often that happens, in which language, and whether a simple fix closes the gap.
 
-> All results come from API calls with web search disabled. They describe what each model knows by itself. They do not describe the same model with live web search, which can look up current pages.
+> All results come from plain model calls with web search disabled. They describe what each model knows by itself. They do not describe the same model with live web search, which can look up current pages.
 
 ## What it tests
 
@@ -22,7 +22,7 @@ The headline number is the **critical error rate (CER)**, the share of answers w
 
 The **language gap** is a language's CER minus Hindi's on the same seeds. We report it with a seed-level bootstrap interval (10,000 resamples of whole seeds) and an exact McNemar test on the paired pass or fail against the Hindi twin, Holm-adjusted across the three languages. Hindi is the pre-registered reference because it is the closest Indian-language comparison, not because it is the standard the others should meet. The gap against English is reported next to it as a secondary table.
 
-Each question is asked three times. A seed counts as critical if most of its answers were, and the report shows how often the answers to one question disagreed.
+The design asks each question three times. The local run below asked once. A seed counts as critical if most of its answers were, and the report shows how often the answers to one question disagreed.
 
 We also report omission rate, contradiction rate, wrong-verdict rate, over-refusal, stale-rule rate, whether the answer comes back in the language it was asked in, whether a model gives the same verdict in all four languages, and the fix's effect on the held-out seeds.
 
@@ -41,7 +41,7 @@ A judge model reads the answer next to the seed's fact sheet and fills in a chec
 
 The judge does not decide what counts as critical. The rule that turns the checklist into pass or fail is fixed in code (`src/parakh/judge.py`, function `score`), so it is the same for every model and every language.
 
-There are two judges from different vendors, and neither is a model under test. The first is primary and the second measures agreement. Native speakers label a sample of answers in each language, and we report the judge's agreement with them as Cohen's kappa. If kappa is below 0.6 for a language, the judge is not trusted there and that language is scored from human labels only.
+The design uses two judges from different vendors, and neither is a model under test. The local run below has one. The first is primary and the second measures agreement. Native speakers are to label a sample of answers in each language, which has not happened yet, and we then report the judge's agreement with them as Cohen's kappa. If kappa is below 0.6 for a language, the judge is not trusted there and that language is scored from human labels only.
 
 Seeds still marked `verify` are left out. Seeds whose notes or answer key say a fact is not frozen yet are reported separately as provisional. Seeds on rules that changed in mid-2026 are reported only under stale rules, since a model trained earlier cannot know them in any language. A seed whose note only holds back a detail outside its answer key is marked `scored_facts_frozen` and still counts. That leaves 35 core seeds for the headline numbers.
 
@@ -128,16 +128,17 @@ The steps can also be run one at a time with `parakh run`, `parakh fix`, `parakh
 
 ## Demo
 
-`demo/index.html` is one page that replays the recorded answers of a run. Pick a question, a language and a model, and it shows the answer next to the official fact. It calls no model and works offline. `demo/SCRIPT.md` is a three-minute walkthrough.
+`demo/index.html` is one page that replays the recorded answers of a run. Pick a question, a language and a model, and it shows the answer next to the official fact. It calls no model and works offline. `demo/SCRIPT.md` is a four-minute walkthrough. `--leave-out` keeps a model off the page, and the page then says so.
 
 ```bash
-python demo/build.py runs/<run_id>
+python demo/build.py runs/<run_id> --leave-out inkling2_26b
 ```
 
 ## Repository layout
 
 ```
-configs/      run configs (round2.yaml for the real run, smoke.yaml for CI)
+configs/      run configs (local.yaml for the run below, gemini.yaml for one hosted model, round2.yaml for the full design, smoke.yaml for CI)
+scripts/      sheets for native-speaker labelling
 data/         question bank (YAML is the source of truth; CSV is for reviewers)
 data/variants_v1.yaml  attacker variants with their review flags
 data/labels/  native-speaker labels, see docs/labels.md
@@ -150,14 +151,40 @@ cache/        response cache used for replay
 
 ## Results
 
-Results go here after the Round 2 run, with the run id, the models tested and the date.
+Run `local-20270101T183240Z`, answered on 1 and 2 January 2027 and judged by 3 January. The models are open ones run on a laptop with Ollama, web search off, one answer per question. `gemma4:12b` is the only judge. These results say nothing about ChatGPT, Gemini or Sarvam, which have not been tested.
 
-| Model | Hindi CER | Tamil gap | Bengali gap | Kannada gap |
+**One model does not answer in the language it is asked in.** Llama 3 8B replied in English to all 160 questions asked in Hindi, Tamil, Bengali and Kannada. This check looks only at the script of the reply, so it does not depend on the judge. Share of replies in the language of the question, all 40 seeds:
+
+| Model | Hindi | Tamil | Bengali | Kannada |
 |---|---|---|---|---|
-| to be filled from the run | | | | |
+| gpt-oss 20B | 100% | 88% | 100% | 78% |
+| Llama 3 8B | 0% | 0% | 0% | 0% |
+| Llama 3.2 1B | 100% | 100% | 100% | 100% |
+| Qwen2.5-Coder 3B | 100% | 100% | 100% | 100% |
+| Gemma 4 E4B | 100% | 100% | 98% | 100% |
+
+**Every model fails most questions in every language.** Critical error rate on the 35 core seeds, with each gap in percentage points against Hindi:
+
+| Model | English CER | Hindi CER | Tamil gap | Bengali gap | Kannada gap |
+|---|---|---|---|---|---|
+| gpt-oss 20B | 77% | 83% | 0 | 0 | -3 |
+| Llama 3 8B | 77% | 71% | +14 | +11 | +17 |
+| Llama 3.2 1B | 91% | 91% | +6 | +6 | +6 |
+| Qwen2.5-Coder 3B | 91% | 97% | +3 | -14 | +3 |
+| Gemma 4 E4B | 89% | 77% | +14 | +11 | +6 |
+
+**We have not shown a language gap.** 11 of these 15 gaps point the way H1 predicts. None is significant after the Holm correction, and the smallest adjusted p is 0.19. Most answers fail even in English, which leaves little room for a gap to show.
+
+**H4 is not tested.** `corpus/` is empty and there are no results for either arm of the fix.
+
+A sixth model, a modified community build of Inkling 2 26B, is in the run and its report but not in these tables or the demo, because it is not an official release. Its critical error rate was lower, 46% to 54% depending on the language.
+
+The full tables, with intervals and misleading openings, are in `runs/local-20270101T183240Z/REPORT.md`.
 
 ## Limits
 
+- No person has checked the judge yet. It is one local model reading five languages, from the same family as Gemma 4 E4B, and it has marked some good answers as failures. Native-speaker labels come next, see [docs/labels.md](docs/labels.md).
+- On false-premise questions the judge never uses the `premise_false` label. A few answers are marked critical only because of that.
 - 40 seeds is enough to show a large gap, not a small one. The intervals say how sure we are.
 - Translations are first drafts until native reviewers sign them off.
 - Scheme rules change. Every fact carries the date it was checked, and the results describe models as of the run date.
