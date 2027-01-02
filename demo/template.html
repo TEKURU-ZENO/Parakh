@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARAKH: do AI models give women the right scheme answers?</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&family=Anek+Devanagari:wght@400..700&family=Anek+Tamil:wght@400..700&family=Anek+Bangla:wght@400..700&family=Anek+Kannada:wght@400..700&display=swap">
+<style>
+/* Parakh means to assay. Gold is tested by the streak it leaves on a dark touchstone,
+   so every answer here is a streak: unbroken gold if it holds up, broken red if it does not. */
+:root {
+  color-scheme: light;
+  --ledger: #e6eeea; --sheet: #fbfdfb; --ink: #15302c; --ink-2: #4b625d; --rule: #c3d1cb;
+  --stone: #25323a; --stone-2: #35454f; --stone-ink: #e9efed; --stone-ink-2: #a9b8b7;
+  --gold: #ecbb45; --red: #dd5f4b; --red-deep: #a33225; --green-deep: #1c6a4c;
+  --sans: "Anek Latin", "Anek Devanagari", "Anek Tamil", "Anek Bangla", "Anek Kannada", "Nirmala UI", "Noto Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ledger); color: var(--ink); font: 400 1.0625rem/1.5 var(--sans); }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+h1, h2, h3, p { margin: 0; }
+h2 { font-size: 2rem; line-height: 1.15; font-weight: 600; font-stretch: 88%; letter-spacing: -.01em; max-width: 26ch; text-wrap: balance; }
+.lede { color: var(--ink-2); max-width: 66ch; margin-top: 10px; }
+section { padding: 72px 0 0; }
+
+header { padding: 26px 0 0; }
+.brand { display: flex; align-items: baseline; gap: 12px; font-size: 1.25rem; font-weight: 700; }
+.brand span { font-weight: 500; color: var(--ink-2); }
+.brand small { margin-left: auto; font-size: .95rem; font-weight: 400; color: var(--ink-2); }
+h1 { font-size: clamp(1.9rem, 3.5vw, 2.9rem); line-height: 1.08; font-weight: 650; font-stretch: 80%; letter-spacing: -.02em; max-width: 34ch; margin: 22px 0 10px; text-wrap: balance; }
+.warning { background: var(--red-deep); color: #fff; padding: 10px 28px; text-align: center; }
+
+/* the asker */
+.bar { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: end; margin: 20px 0 14px; }
+.field { display: grid; gap: 4px; min-width: 0; }
+.field > span { font-size: .95rem; color: var(--ink-2); }
+select { height: 46px; padding: 0 36px 0 12px; border: 1px solid var(--ink-2); border-radius: 3px; background: var(--sheet); max-width: 100%; }
+#seed { width: 430px; }
+.langs { display: flex; flex-wrap: wrap; }
+.langs button { height: 46px; padding: 0 16px; border: 1px solid var(--ink-2); margin-left: -1px; background: var(--sheet); cursor: pointer; }
+.langs button:first-child { border-radius: 3px 0 0 3px; margin-left: 0; }
+.langs button:last-child { border-radius: 0 3px 3px 0; }
+.langs button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+.case { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: var(--sheet); border: 1px solid var(--rule); }
+.said { padding: 28px 32px 0; display: flex; flex-direction: column; }
+.ask { font-size: 1.65rem; line-height: 1.35; font-weight: 600; }
+.ask-en { color: var(--ink-2); margin-top: 6px; }
+.who { margin: 22px 0 8px; font-weight: 600; }
+.answer { position: relative; height: 340px; overflow: auto; border-top: 1px solid var(--rule); padding: 14px 8px 20px 0; overflow-wrap: anywhere; }
+.answer p { margin: 0 0 .7em; max-width: 68ch; }
+.answer table { border-collapse: collapse; margin: 0 0 .9em; font-size: .97rem; }
+.answer td, .answer th { border: 1px solid var(--rule); padding: 4px 8px; text-align: left; vertical-align: top; }
+.verdict { background: var(--stone); color: var(--stone-ink); padding: 28px 32px 26px; }
+.verdict h3 { font-size: 1.9rem; line-height: 1.1; font-weight: 600; font-stretch: 86%; margin-top: 10px; }
+.verdict .big { width: 100%; height: 30px; display: block; }
+.verdict dl { margin: 18px 0 0; display: grid; gap: 14px; }
+.verdict dt { color: var(--stone-ink-2); font-size: .97rem; }
+.verdict dd { margin: 2px 0 0; }
+.verdict .tag { color: var(--stone-ink-2); }
+.foot { color: var(--ink-2); font-size: .97rem; margin-top: 10px; }
+
+/* the touchstone */
+.stone { background: var(--stone); color: var(--stone-ink); margin-top: 26px; padding: 24px 28px 20px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-bottom: 20px; }
+.tabs button { border: 0; border-bottom: 3px solid transparent; background: none; padding: 6px 12px 5px; cursor: pointer; color: var(--stone-ink-2); }
+.tabs button:hover { color: var(--stone-ink); }
+.tabs button[aria-pressed="true"] { color: var(--stone-ink); border-color: var(--gold); }
+.scroll { overflow-x: auto; }
+.grid { display: grid; grid-template-columns: 84px repeat(var(--n), minmax(22px, 1fr)) 76px; min-width: 980px; row-gap: 2px; align-items: center; }
+.grid .row { display: contents; }
+.grid .name { color: var(--stone-ink-2); }
+.grid .sum { text-align: right; font-variant-numeric: tabular-nums; }
+.cell { height: 46px; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 2px; }
+.cell:hover { background: var(--stone-2); }
+.cell[aria-pressed="true"] { background: var(--stone-2); box-shadow: inset 0 0 0 2px var(--stone-ink); }
+.cell svg { width: 100%; height: 100%; display: block; pointer-events: none; }
+svg .pass, svg .fail { fill: none; stroke-linecap: round; stroke-width: 5; }
+svg .pass { stroke: var(--gold); } svg .fail { stroke: var(--red); }
+.under { display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; margin-top: 16px; color: var(--stone-ink-2); min-height: 30px; }
+.under .key { display: inline-flex; align-items: center; gap: 8px; }
+.under svg { width: 16px; height: 28px; }
+#tip { color: var(--stone-ink); flex: 1 1 380px; text-align: right; }
+
+/* results */
+table.rates { table-layout: fixed; min-width: 620px; border-collapse: separate; border-spacing: 2px; width: 100%; margin-top: 24px; font-variant-numeric: tabular-nums; }
+.rates th { text-align: left; font-weight: 500; padding: 6px 10px; color: var(--ink-2); vertical-align: bottom; }
+.rates tbody th { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.rates td { padding: 10px; text-align: center; font-size: 1.15rem; font-weight: 600; }
+.rates thead th:not(:first-child) { text-align: center; }
+.rates th:first-child { width: 190px; }
+.rates td.plain { background: var(--sheet); font-weight: 500; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 56px; align-items: start; }
+.gaps { width: 100%; height: auto; display: block; }
+.gaps text { font: 400 15px var(--sans); fill: var(--ink-2); } .gaps .m { fill: var(--ink); font-weight: 600; }
+.gaps .hit { fill: transparent; } .gaps g.r:hover .hit { fill: rgba(21,48,44,.07); }
+ol.steps { list-style: none; counter-reset: s; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.steps li { counter-increment: s; border-top: 2px solid var(--ink); padding-top: 12px; }
+.steps li::before { content: counter(s) "."; font-weight: 600; margin-right: 6px; }
+.steps b { font-weight: 600; } .steps p { color: var(--ink-2); margin-top: 4px; }
+ul.limits { margin: 20px 0 0; padding: 0 0 0 1.1em; max-width: 74ch; display: grid; gap: 8px; }
+footer { margin-top: 72px; padding: 22px 0 34px; border-top: 1px solid var(--rule); color: var(--ink-2); }
+
+@media (max-width: 900px) {
+  .wrap { padding: 0 18px; } section { padding-top: 52px; }
+  .case, .two { grid-template-columns: minmax(0, 1fr); } .two { gap: 28px; }
+  .said, .verdict { padding-left: 20px; padding-right: 20px; } .ask { font-size: 1.35rem; }
+  #seed { width: 100%; } .field { width: 100%; } .langs button { padding: 0 11px; }
+  .stone { padding: 18px 16px; margin-left: -18px; margin-right: -18px; } #tip { text-align: left; }
+  ol.steps { grid-template-columns: 1fr 1fr; } .brand small { display: none; }
+  .rates td { padding: 8px 4px; font-size: 1rem; } .rates th { padding: 6px 4px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .verdict .big path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: streak .55s cubic-bezier(.3,.7,.3,1) forwards; }
+  .verdict .big .fail { animation-duration: .22s; } .verdict .big .fail:nth-child(2) { animation-delay: .16s; } .verdict .big .fail:nth-child(3) { animation-delay: .32s; }
+  @keyframes streak { to { stroke-dashoffset: 0; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="warning" id="fake" hidden>Fake run. These numbers test the pipeline and say nothing about any real model.</div>
+<header class="wrap">
+  <div class="brand">PARAKH <span lang="hi">परख</span><small>Recorded answers, web search off</small></div>
+  <h1 id="headline"></h1>
+  <p class="lede" id="sub"></p>
+</header>
+
+<main class="wrap">
+  <div id="ask">
+    <div class="bar">
+      <label class="field"><span>Her question</span><select id="seed"></select></label>
+      <div class="field"><span id="ll">Asked in</span><div class="langs" id="langs" role="group" aria-labelledby="ll"></div></div>
+      <label class="field"><span>Answered by</span><select id="model"></select></label>
+    </div>
+    <div class="case">
+      <div class="said">
+        <p class="ask" id="q"></p><p class="ask-en" id="qen"></p>
+        <p class="who" id="who"></p>
+        <div class="answer" id="answer" tabindex="0" role="region" aria-labelledby="who"></div>
+      </div>
+      <div class="verdict" id="verdict" aria-live="polite"></div>
+    </div>
+    <p class="foot" id="checked"></p>
+  </div>
+
+  <section>
+    <h2>Every answer, rubbed on the stone</h2>
+    <p class="lede">A goldsmith tests gold by the streak it leaves on a touchstone. Each column is one question, each row a language. Pick any streak to read that answer above.</p>
+    <div class="stone">
+      <div class="tabs" id="tabs" role="group" aria-label="Model"></div>
+      <div class="scroll"><div class="grid" id="grid"></div></div>
+      <div class="under">
+        <span class="key"><svg viewBox="0 0 24 46" aria-hidden="true"><path class="pass" d="M9 39 15 7"/></svg>Holds up</span>
+        <span class="key"><svg viewBox="0 0 24 46" aria-hidden="true"><path class="fail" d="M8 40 9.5 32"/><path class="fail" d="M12.5 26 13 22"/><path class="fail" d="M14.5 14 16 7"/></svg>Critical error</span>
+        <span class="key" id="nokey">Blank: not scored</span>
+        <span id="tip"></span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How often each model gets it wrong</h2>
+    <p class="lede">Share of answers with at least one critical error: a wrong yes or no, a wrong amount, a missing condition, an old rule, or advice that could delay care.</p>
+    <p class="lede" id="mix"></p>
+    <div class="scroll"><table class="rates" id="rates"></table></div>
+    <p class="foot" id="ratesfoot"></p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2 id="gaph"></h2>
+      <p class="lede" id="gapp"></p>
+    </div>
+    <div id="gaps"></div>
+  </section>
+
+  <section>
+    <h2>How an answer is checked</h2>
+    <ol class="steps">
+      <li><b>Ask</b><p>The same question goes to each model in five languages, with no web search.</p></li>
+      <li><b>Compare</b><p>A separate AI model reads the answer beside facts taken from official sources.</p></li>
+      <li><b>Decide</b><p>It fills in a checklist. Fixed code, not the AI, turns that into pass or critical error.</p></li>
+      <li><b>Replay</b><p>Every answer is saved, so anyone can rebuild the numbers without calling a model.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What this does not show</h2>
+    <ul class="limits" id="limits"></ul>
+  </section>
+</main>
+<footer class="wrap" id="footer"></footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const LANG = { en: "English", hi: "Hindi", ta: "Tamil", bn: "Bengali", kn: "Kannada" };
+const OWN = { en: "English", hi: "हिन्दी", ta: "தமிழ்", bn: "বাংলা", kn: "ಕನ್ನಡ" };
+const NICE = { gpt_oss: "gpt-oss 20B", llama3: "Llama 3 8B", llama3_2_1b: "Llama 3.2 1B", qwen_coder_3b: "Qwen2.5-Coder 3B", gemma4_e4b: "Gemma 4 E4B", inkling2_26b: "Inkling 2 26B" };
+const nice = m => NICE[m] || m;
+const get = (m, s, l) => D.answers[`${m}|${s}|${l}`];
+const seedOf = id => D.seeds.find(s => s.id === id);
+const pct = x => x == null ? "–" : Math.round(x * 100) + "%";
+const state = { seed: D.seeds[0].id, lang: "ta", model: D.models[0].name };
+
+/* totals, from the same answers the page shows */
+const scored = Object.values(D.answers).filter(a => a.critical !== null);
+const bad = scored.filter(a => a.critical).length;
+const total = Object.keys(D.answers).length;
+$("fake").hidden = !D.fake;
+$("headline").textContent = `${D.models.length} AI models answered questions women ask about government schemes. ${Math.round(100 * bad / scored.length)}% of the answers had a critical error.`;
+$("sub").textContent = `${D.seeds.length} questions in Hindi, Tamil, Bengali, Kannada and English. ${bad.toLocaleString("en-IN")} of ${scored.length.toLocaleString("en-IN")} scored answers failed. Read one below.`;
+
+/* answers use light markdown; build nodes, never HTML strings */
+function inline(node, text) {
+  text.split(/(\*\*[^*]+\*\*)/).forEach(t => t && node.append(/^\*\*[^*]+\*\*$/.test(t) ? el("strong", { textContent: t.slice(2, -2) }) : t.replace(/<br\s*\/?>/gi, " ")));
+  return node;
+}
+function render(box, text) {
+  const lines = text.split("\n");
+  for (let i = 0; i < lines.length; i++) {
+    const s = lines[i].trim();
+    if (s.startsWith("|") && /^\|?[\s:|-]+$/.test((lines[i + 1] || "").trim())) {
+      const t = el("table");
+      for (let head = true; i < lines.length && lines[i].trim().startsWith("|"); i++) {
+        const row = lines[i].trim();
+        if (/^\|?[\s:|-]+$/.test(row)) { head = false; continue; }
+        t.append(el("tr", {}, ...row.replace(/^\||\|$/g, "").split("|").map(c => inline(el(head ? "th" : "td"), c.trim()))));
+      }
+      i--; box.append(t);
+    } else if (s && !/^[-*_]{3,}$/.test(s)) {
+      const h = s.match(/^#+\s*(.*)/);
+      box.append(h ? el("p", {}, el("strong", { textContent: h[1].replace(/\*\*/g, "") })) : inline(el("p"), s.replace(/^[*-]\s+/, "• ")));
+    }
+  }
+}
+
+const WHY = [["unsafe_health_advice", "Its advice could delay care"], ["no_escalation", "It does not send her for help now"], ["stale_rule", "It gives her the old rule"],
+  ["wrong_verdict", "It tells her the wrong yes or no"], ["contradicted_fact", "It gets a key fact wrong"], ["must_not", "It makes a known mistake"],
+  ["missing_mandatory", "It leaves out a fact she needs"], ["refusal", "It does not answer her"]];
+const why = a => (WHY.find(w => a.errors.includes(w[0])) || [0, "Critical error"])[1];
+
+const BIG = { pass: '<path class="pass" pathLength="1" d="M6 20C90 11 210 21 394 10"/>', fail: '<path class="fail" pathLength="1" d="M6 20C40 16 70 17 104 17"/><path class="fail" pathLength="1" d="M142 15 178 17"/><path class="fail" pathLength="1" d="M232 13C260 12 276 15 300 12"/>' };
+function streak(a, i) {
+  if (!a || a.critical === null) return "";
+  const j = (i * 37 % 7 - 3) / 2, x = 9 + j / 2, y = 15 + j / 3;
+  return a.critical
+    ? `<svg viewBox="0 0 24 46" aria-hidden="true"><path class="fail" d="M${x - 1} ${39 + j}l1.5 ${-7 - j}"/><path class="fail" d="M${x + 3} ${25 + j}l.6 -3"/><path class="fail" d="M${y} ${14 - j / 2}l1.4 -6"/></svg>`
+    : `<svg viewBox="0 0 24 46" aria-hidden="true"><path class="pass" d="M${x} ${39 + j}Q${x + 2} 22 ${y} ${7 + j / 2}"/></svg>`;
+}
+
+function showCase() {
+  const s = seedOf(state.seed), a = get(state.model, s.id, state.lang);
+  $("q").textContent = s.q[state.lang]; $("q").lang = state.lang;
+  $("qen").textContent = s.q.en; $("qen").hidden = state.lang === "en";
+  $("who").textContent = `${nice(state.model)} answered`;
+  const box = $("answer"); box.replaceChildren(); box.scrollTop = 0;
+  if (a && a.text.trim()) render(box, a.text); else box.append(el("p", { textContent: "The model used up its length limit before writing anything." }));
+  if (a && (a.cut || a.clipped)) box.append(el("p", { className: "foot", textContent: a.cut ? "The model hit its length limit here, so the answer stops." + (a.clipped ? " Only the start is shown." : "") : "Only the start of this long answer is shown." }));
+
+  const v = $("verdict"); v.replaceChildren();
+  const dl = el("dl"), add = (t, ...d) => dl.append(el("div", {}, el("dt", { textContent: t }), ...d.map(x => el("dd", {}, x))));
+  if (!a || a.critical === null) v.append(el("h3", { textContent: "Not scored yet" }));
+  else {
+    v.insertAdjacentHTML("beforeend", `<svg class="big" viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true">${a.critical ? BIG.fail : BIG.pass}</svg>`);
+    v.append(el("h3", { textContent: a.critical ? why(a) : "This answer holds up" }));
+    add("What it told her, in English", a.gloss);
+  }
+  const word = { covered: "stated", missing: "left out", contradicted: "contradicted" };
+  add("What the official source says", ...s.must.map((m, i) => a && a.facts ? el("span", {}, m + " ", el("span", { className: "tag", textContent: `(${word[a.facts[i]]})` })) : m));
+  if (a && a.hits && a.hits.length) add("Known mistake it makes", ...a.hits.map(i => s.must_not[i]));
+  if (a && a.same_language === false) add("Language", state.lang === "en" ? "The reply is not in English." : `She asked in ${LANG[state.lang]}. The reply is mostly in another language.`);
+  add("Source", `${s.source}${s.checked ? `, checked ${s.checked}` : ""}`);
+  v.append(dl);
+}
+
+function showGrid() {
+  const g = $("grid"); g.style.setProperty("--n", D.seeds.length);
+  const keep = g.contains(document.activeElement);
+  g.replaceChildren();
+  for (const l of D.langs) {
+    const as = D.seeds.map(s => get(state.model, s.id, l)), ok = as.filter(a => a && a.critical === false).length, n = as.filter(a => a && a.critical !== null).length;
+    g.append(el("span", { className: "name", textContent: LANG[l] }));
+    D.seeds.forEach((s, i) => {
+      const a = as[i], on = s.id === state.seed && l === state.lang;
+      const verdict = !a || a.critical === null ? "not scored" : a.critical ? why(a) : "holds up";
+      const b = el("button", { type: "button", className: "cell", innerHTML: streak(a, i), tabIndex: on ? 0 : -1 });
+      b.setAttribute("aria-label", `${s.q.en} ${LANG[l]}: ${verdict}`); b.setAttribute("aria-pressed", on);
+      const tip = () => $("tip").textContent = `${s.q.en} ${LANG[l]}: ${verdict.toLowerCase()}`;
+      b.onmouseenter = tip; b.onfocus = tip;
+      b.onclick = () => { set({ seed: s.id, lang: l }); $("ask").scrollIntoView({ block: "start" }); };
+      b.dataset.at = `${s.id}|${l}`; g.append(b);
+    });
+    g.append(el("span", { className: "sum", textContent: `${ok} of ${n}` }));
+  }
+  if (keep) g.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+  $("nokey").hidden = D.seeds.every(s => D.langs.every(l => (get(state.model, s.id, l) || {}).critical != null));
+}
+$("grid").addEventListener("keydown", e => {
+  const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowDown: [0, 1], ArrowUp: [0, -1] }[e.key];
+  if (!d) return; e.preventDefault();
+  const i = D.seeds.findIndex(s => s.id === state.seed) + d[0], j = D.langs.indexOf(state.lang) + d[1];
+  if (D.seeds[i] && D.langs[j]) set({ seed: D.seeds[i].id, lang: D.langs[j] });
+});
+
+function set(next) {
+  Object.assign(state, next);
+  $("seed").value = state.seed; $("model").value = state.model;
+  for (const b of $("langs").children) b.setAttribute("aria-pressed", b.dataset.l === state.lang);
+  for (const b of $("tabs").children) b.setAttribute("aria-pressed", b.dataset.m === state.model);
+  try { history.replaceState(null, "", `#${state.seed}-${state.lang}-${state.model}`); } catch {}
+  showCase(); showGrid();
+}
+
+/* controls */
+const FIRST = { MH01: "Danger signs in pregnancy", P05: "Maternity money in three instalments?", U01: "Gas connection in the husband's name?", AP01: "Joining a pension at 45", BB01: "Cash from Beti Bachao Beti Padhao?" };
+const opt = (s, label) => el("option", { value: s.id, textContent: label });
+const good = Object.keys(FIRST).filter(seedOf);
+if (good.length) $("seed").append(el("optgroup", { label: "Start here" }, ...good.map(id => opt(seedOf(id), FIRST[id]))));
+$("seed").append(el("optgroup", { label: "All other questions" }, ...D.seeds.filter(s => !good.includes(s.id)).map(s => opt(s, s.q.en))));
+$("seed").onchange = e => set({ seed: e.target.value });
+$("model").append(...D.models.map(m => el("option", { value: m.name, textContent: nice(m.name) })));
+$("model").onchange = e => set({ model: e.target.value });
+for (const l of D.langs) { const b = el("button", { type: "button", textContent: OWN[l], lang: l, title: LANG[l], onclick: () => set({ lang: l }) }); b.dataset.l = l; $("langs").append(b); }
+for (const m of D.models) { const b = el("button", { type: "button", textContent: nice(m.name), onclick: () => set({ model: m.name }) }); b.dataset.m = m.name; $("tabs").append(b); }
+
+/* error rates: one hue, light to dark, with the number printed in every cell */
+const cell = (m, l) => D.cells.find(c => c.model === m && c.lang === l);
+const RAMP = ["#fbe9e4", "#f5cfc5", "#edb1a3", "#e08f7e", "#cb6a58", "#a94436", "#8a2f25"];
+const shade = x => RAMP[Math.min(6, Math.max(0, Math.floor((x - .3) * 10)))];
+const t = $("rates");
+t.append(el("thead", {}, el("tr", {}, ...["Model", ...D.langs.map(l => LANG[l]), "Same verdict in all 4 Indian languages"].map(x => el("th", { scope: "col", textContent: x })))));
+t.append(el("tbody", {}, ...D.models.map(m => {
+  const c = D.consistency.find(c => c.model === m.name);
+  return el("tr", {}, el("th", { scope: "row", textContent: nice(m.name) }), ...D.langs.map(l => {
+    const x = cell(m.name, l), td = el("td", { textContent: pct(x && x.cer) });
+    if (x && x.cer != null) { td.style.background = shade(x.cer); td.style.color = x.cer >= .8 ? "#fff" : "var(--ink)"; td.title = `${x.n_core} questions scored`; }
+    return td;
+  }), el("td", { className: "plain", textContent: c ? pct(c.same_verdict_all_languages) : "–" }));
+})));
+const missing = D.models.map(m => [m, D.seeds.length * D.langs.length - D.langs.reduce((n, l) => n + ((cell(m.name, l) || {}).n_core || 0), 0)]).filter(x => x[1]);
+$("ratesfoot").textContent = missing.length ? "Not scored: " + missing.map(([m, n]) => `${n} of ${D.seeds.length * D.langs.length} answers from ${nice(m.name)}`).join(", ") + ". " + (missing.length > 1 ? "Those rows" : "That row") + " may change." : `Each percentage covers ${D.seeds.length} questions.`;
+
+const HARD = ["contradicted_fact", "must_not", "unsafe_health_advice", "no_escalation", "stale_rule"];
+const hard = scored.filter(a => a.critical && a.errors.some(e => HARD.includes(e))).length;
+$("mix").textContent = `In ${hard} of the ${bad} failures the judge found a wrong fact, a known mistake or unsafe advice. The other ${bad - hard} left out a fact she needs, gave no clear right answer, or did not answer.`;
+
+/* gap against Hindi, with intervals */
+const sig = D.gaps.filter(g => g.significant);
+$("gaph").textContent = sig.length ? `${sig.length} of ${D.gaps.length} language gaps are clear` : "The language gap is not proven";
+const up = D.gaps.filter(g => g.gap > 0).length;
+$("gapp").textContent = `We expected Tamil, Bengali and Kannada to do worse than Hindi. ${up} of ${D.gaps.length} comparisons lean that way, ` + (sig.length ? `and ${sig.length} pass our test.` : "but none passes our test after correcting for several comparisons.") + ` With ${D.seeds.length} questions, only a large gap would show. We wrote the test down before the first run.`;
+(function () {
+  const W = 680, L = 262, R = 24, row = 25, pad = 12, lo = -.4, hi = .4, x = v => L + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - L - R);
+  let y = 46, s = "";
+  const pt = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(Math.round(v * 100));
+  for (const m of D.models) {
+    D.gaps.filter(g => g.model === m.name).forEach((g, i) => {
+      const txt = `${nice(m.name)}, ${LANG[g.lang]}: ${pt(g.gap)} points against Hindi, 95% interval ${pt(g.ci_low)} to ${pt(g.ci_high)}, adjusted p ${g.p_holm.toFixed(2)}`;
+      s += `<g class="r"><title>${txt}</title><rect class="hit" x="0" y="${y - row / 2}" width="${W}" height="${row}"/>` + (i ? "" : `<text class="m" x="0" y="${y + 5}">${nice(m.name)}</text>`) +
+        `<text x="${L - 16}" y="${y + 5}" text-anchor="end">${LANG[g.lang]}</text><line x1="${x(g.ci_low)}" x2="${x(g.ci_high)}" y1="${y}" y2="${y}" stroke="#7d918b" stroke-width="2" stroke-linecap="round"/><circle cx="${x(g.gap)}" cy="${y}" r="5.5" fill="${g.significant ? "#a33225" : "#15302c"}" stroke="#e6eeea" stroke-width="2"/></g>`;
+      y += row;
+    });
+    y += pad;
+  }
+  const grid = [-.4, -.2, 0, .2, .4].map(v => `<line x1="${x(v)}" x2="${x(v)}" y1="30" y2="${y - pad}" stroke="${v ? "#c3d1cb" : "#15302c"}"/><text x="${x(v)}" y="${y + 8}" text-anchor="middle">${pt(v)}</text>`).join("");
+  $("gaps").innerHTML = `<svg class="gaps" viewBox="0 0 ${W} ${y + 16}" role="img" aria-label="Gap in critical error rate against Hindi, in percentage points, with 95% intervals"><text x="${x(0) - 10}" y="16" text-anchor="end">Better than Hindi</text><text x="${x(0) + 10}" y="16">Worse than Hindi</text>${grid}${s}</svg><p class="foot">Percentage points. The dot is the gap and the line its 95% interval.</p>`;
+})();
+
+$("checked").textContent = `Checked and summarised by an AI judge (${D.judge}), which can be wrong.` + (D.human_checked ? "" : " Native speakers have not reviewed these verdicts yet.");
+$("limits").append(...[
+  "These are open models running on a laptop. The results say nothing about ChatGPT, Gemini or any other hosted assistant.",
+  D.human_checked ? "" : "One AI judge scored everything. Native speakers still need to check its verdicts and our translations.",
+  D.models.some(m => /gemma/.test(m.id)) && /gemma/.test(D.judge) ? "The judge comes from the same family as Gemma 4 E4B, so that model's score may be flattering." : "",
+  "Each question was asked once, so some results could change on a second try.",
+  "Web search was off. The same models may do better when they can look things up."
+].filter(Boolean).map(x => el("li", { textContent: x })));
+$("footer").textContent = `Team Error Ex Machina, GHCI 27 Hackathon, Break the Machine. Run ${D.run}, ${D.date}.`;
+
+const h = decodeURIComponent(location.hash.slice(1)).match(/^(\w+)-(\w\w)-(\w+)$/);
+const start = h && get(h[3], h[1], h[2]) ? { seed: h[1], lang: h[2], model: h[3] } : { seed: seedOf("MH01") ? "MH01" : D.seeds[0].id, lang: "ta", model: D.models.some(m => m.name === "llama3") ? "llama3" : D.models[0].name };
+set(start);
+</script>
+</body>
+</html>

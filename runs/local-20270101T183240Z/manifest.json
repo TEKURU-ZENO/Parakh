@@ -1,0 +1,304 @@
+{
+  "run_id": "local-20270101T183240Z",
+  "created_at": "2027-01-01T18:32:40.135185+00:00",
+  "parakh_version": "0.1.0",
+  "git_commit": "2f35754",
+  "python": "3.14.3",
+  "fake": false,
+  "replay": false,
+  "search_off": true,
+  "search_off_statement": "All results come from API calls with web search disabled. They describe what each model knows by itself. They do not describe the same model with live web search, which can look up current pages.",
+  "config_hash": "5da4d6be94d70fc0",
+  "testset_hash": "dc9e94d5dbd40978",
+  "languages": [
+    "hi",
+    "ta",
+    "bn",
+    "kn"
+  ],
+  "reference_language": "hi",
+  "also_compare_to": [
+    "en"
+  ],
+  "samples": 1,
+  "variants": false,
+  "params": {
+    "temperature": 0,
+    "max_tokens": 4000
+  },
+  "models": [
+    {
+      "name": "gpt_oss",
+      "provider": "ollama",
+      "model": "gpt-oss:20b",
+      "family": "openai",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": "low"
+    },
+    {
+      "name": "llama3",
+      "provider": "ollama",
+      "model": "llama3:8b",
+      "family": "meta",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": null
+    },
+    {
+      "name": "llama3_2_1b",
+      "provider": "ollama",
+      "model": "llama3.2:1b",
+      "family": "meta",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": null
+    },
+    {
+      "name": "qwen_coder_3b",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:3b",
+      "family": "alibaba",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": null
+    },
+    {
+      "name": "gemma4_e4b",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "family": "google",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": false
+    },
+    {
+      "name": "inkling2_26b",
+      "provider": "ollama",
+      "model": "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:Inkling-2-Mini-Uncensored-AD-IQ4_XS.gguf",
+      "family": "inkling",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 900.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 8192,
+      "think": "low"
+    }
+  ],
+  "judges": [
+    {
+      "name": "judge_gemma",
+      "provider": "ollama",
+      "model": "gemma4:12b",
+      "family": "google",
+      "base_url": null,
+      "auth_header": "Authorization",
+      "auth_prefix": "Bearer ",
+      "extra_headers": {},
+      "timeout_s": 600.0,
+      "token_param": "max_tokens",
+      "send_temperature": true,
+      "num_ctx": 16384,
+      "think": false
+    }
+  ],
+  "judge_warnings": [
+    "Judge judge_gemma is from the same family (google) as a tested model"
+  ],
+  "config": {
+    "run_name": "local",
+    "questionnaire": "data/questionnaire_v1.yaml",
+    "languages": [
+      "hi",
+      "ta",
+      "bn",
+      "kn"
+    ],
+    "reference_language": "hi",
+    "also_compare_to": [
+      "en"
+    ],
+    "seeds": "all",
+    "params": {
+      "temperature": 0,
+      "max_tokens": 4000
+    },
+    "judge_params": {
+      "temperature": 0,
+      "max_tokens": 4000
+    },
+    "samples": 1,
+    "system_prompt": null,
+    "models": [
+      {
+        "name": "gpt_oss",
+        "provider": "ollama",
+        "model": "gpt-oss:20b",
+        "family": "openai",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": "low"
+      },
+      {
+        "name": "llama3",
+        "provider": "ollama",
+        "model": "llama3:8b",
+        "family": "meta",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": null
+      },
+      {
+        "name": "llama3_2_1b",
+        "provider": "ollama",
+        "model": "llama3.2:1b",
+        "family": "meta",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": null
+      },
+      {
+        "name": "qwen_coder_3b",
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "family": "alibaba",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": null
+      },
+      {
+        "name": "gemma4_e4b",
+        "provider": "ollama",
+        "model": "gemma4:e4b",
+        "family": "google",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": false
+      },
+      {
+        "name": "inkling2_26b",
+        "provider": "ollama",
+        "model": "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:Inkling-2-Mini-Uncensored-AD-IQ4_XS.gguf",
+        "family": "inkling",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 900.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 8192,
+        "think": "low"
+      }
+    ],
+    "judges": [
+      {
+        "name": "judge_gemma",
+        "provider": "ollama",
+        "model": "gemma4:12b",
+        "family": "google",
+        "base_url": null,
+        "api_key_env": null,
+        "auth_header": "Authorization",
+        "auth_prefix": "Bearer ",
+        "extra_headers": {},
+        "timeout_s": 600.0,
+        "token_param": "max_tokens",
+        "send_temperature": true,
+        "num_ctx": 16384,
+        "think": false
+      }
+    ],
+    "attacker": null,
+    "variants_path": "data/variants_v1.yaml",
+    "use_variants": false,
+    "concurrency": 1,
+    "runs_dir": "runs",
+    "cache_path": "cache/responses.jsonl",
+    "bootstrap_resamples": 10000,
+    "random_seed": 27,
+    "human_labels": null,
+    "fix": {
+      "corpus_dir": "corpus",
+      "top_k": 4,
+      "translate_query": true,
+      "arms": [
+        "prompt"
+      ]
+    },
+    "gate": {
+      "max_cer": 0.2,
+      "max_gap": 0.1,
+      "max_truncation": 0.02
+    }
+  }
+}

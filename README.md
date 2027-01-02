@@ -126,6 +126,14 @@ After editing the question bank, run `parakh export-csv` to rebuild the reviewer
 
 The steps can also be run one at a time with `parakh run`, `parakh fix`, `parakh judge` and `parakh analyze`.
 
+## Demo
+
+`demo/index.html` is one page that replays the recorded answers of a run. Pick a question, a language and a model, and it shows the answer next to the official fact. It calls no model and works offline. `demo/SCRIPT.md` is a three-minute walkthrough.
+
+```bash
+python demo/build.py runs/<run_id>
+```
+
 ## Repository layout
 
 ```

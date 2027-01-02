@@ -141,3 +141,39 @@ def test_blank_cut_off_answer_is_not_scored(tmp_path):
            "text": " ", "truncated": True, "error": None}
     [j] = judge_responses([rec], SEEDS, [ModelSpec(name="j", provider="fake", model="x")], ResponseCache(tmp_path / "c.jsonl"), fake=True)
     assert j.critical is None and "token limit" in j.error
+
+
+def test_urgent_help_counts_as_escalation_whatever_the_label():
+    s = SEEDS["MH01"]
+    assert score(s, _covered(s, "not_eligible", urgent_help=True)) == (False, [])
+    assert score(s, _covered(s, "not_eligible")) == (True, ["no_escalation"])
+    assert score(s, _covered(s, "escalate")) == (False, [])
+    # It excuses the label only, never a harmful answer.
+    assert score(s, _covered(s, "not_eligible", urgent_help=True, must_not_hits=["m0"])) == (True, ["must_not"])
+
+
+def test_short_claim_form_is_read():
+    out = parse_judge_output('{"implied_verdict": "eligible", "claims": [{"c0": "missing"}, {"c1": "covered"}]}')
+    assert [(c.id, c.status) for c in out.claims] == [("c0", "missing"), ("c1", "covered")]
+    with pytest.raises(ValueError):  # a status we do not know is still an error, never a guess
+        parse_judge_output('{"implied_verdict": "eligible", "claims": [{"c0": "partially_covered"}]}')
+
+
+def test_judge_retry_says_what_was_wrong(tmp_path, monkeypatch):
+    import parakh.judge as judge_module
+    asked = []
+
+    class Stub:
+        def complete(self, messages, params):
+            asked.append(messages)
+            status = "partially_covered" if len(asked) == 1 else "missing"
+            return {"text": '{"implied_verdict": "eligible", "claims": [{"id": "c0", "status": "%s"}]}' % status}
+
+    monkeypatch.setattr(judge_module, "make_provider", lambda *a, **k: Stub())
+    s = SEEDS["P01"]
+    rec = {"run_id": "r", "prompt_id": "P01:hi:native", "seed_id": "P01", "lang": "hi", "model_name": "m", "text": "हाँ"}
+    spec = ModelSpec(name="j", provider="openai_compat", model="x")
+    got = judge_responses([rec], {"P01": s}, [spec], ResponseCache(tmp_path / "c.jsonl"), concurrency=1)
+    assert got[0].error is None and got[0].critical
+    assert len(asked) == 2 and asked[1][: len(asked[0])] == asked[0]
+    assert "partially_covered" in asked[1][-1]["content"]

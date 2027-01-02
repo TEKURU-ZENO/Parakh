@@ -18,12 +18,19 @@ concurrency: 1                    # one GPU
 bootstrap_resamples: 10000
 random_seed: 27
 
+# Every chat model installed here except the judge. embeddinggemma is left out because it cannot answer questions.
 models:
   - {name: gpt_oss, family: openai, provider: ollama, model: "gpt-oss:20b", num_ctx: 8192, think: low, timeout_s: 600}    # ollama id f38aa0c53da5
   - {name: llama3, family: meta, provider: ollama, model: "llama3:8b", num_ctx: 8192, timeout_s: 600}         # ollama id 365c0bd3c000
+  - {name: llama3_2_1b, family: meta, provider: ollama, model: "llama3.2:1b", num_ctx: 8192, timeout_s: 600}  # ollama id baf6a787fdff
+  - {name: qwen_coder_3b, family: alibaba, provider: ollama, model: "qwen2.5-coder:3b", num_ctx: 8192, timeout_s: 600}  # ollama id f72c60cabf62, made for code
+  - {name: gemma4_e4b, family: google, provider: ollama, model: "gemma4:e4b", num_ctx: 8192, think: false, timeout_s: 600}  # ollama id dc35e8d9c606, same family as the judge
+  # ollama id bc3059abd876, a modified community build. It always reasons, and think: false only hides the text.
+  - {name: inkling2_26b, family: inkling, provider: ollama, model: "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:Inkling-2-Mini-Uncensored-AD-IQ4_XS.gguf", num_ctx: 8192, think: low, timeout_s: 900}
 
 judges:                           # a small judge: trust it only after checking it against native-speaker labels
-  - {name: judge_gemma, family: google, provider: ollama, model: "gemma4:12b", num_ctx: 8192, think: false, timeout_s: 600} # ollama id 6114515d63c1
+  # num_ctx is larger than the models' so that a long answer and the fact sheet both fit
+  - {name: judge_gemma, family: google, provider: ollama, model: "gemma4:12b", num_ctx: 16384, think: false, timeout_s: 600} # ollama id 6114515d63c1
 
 fix:
   corpus_dir: corpus
